@@ -1,7 +1,5 @@
 
-If the connexion to mosquitto is ok you should see on the serial monitor of the arduino IDE "connected" & "subscription OK to home/commands/#"
-Gateway user guide
-RF gateway
+## RF gateway
 Send data by MQTT to convert it on RF signal 
     mosquitto_pub -t home/commands/MQTTto433 -m 1315156
 
@@ -34,7 +32,7 @@ RF supported protocols
 If you don’t want to use special parameters for RF just publish your data into “home/commands/MQTTto433”
 
 
-## ## ## IR gateway
+## ##IR gateway
 If you already subscribed to 
     mosquitto_sub -t home/# -v
 And press your IR remote control in front of the receiver led you should see the following message for example:
