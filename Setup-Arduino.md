@@ -55,9 +55,9 @@ Define your mqtt server and network parameters into the USER PARAMETERS section 
 
 `#else // for arduino + W5100`
 
-  `const byte mac[] = {  **0xDE, 0xED, 0xAB, 0xFE, 0x23, 0x21 **}; //W5100 ethernet shield mac adress`
+  `const byte mac[] = {  0xDE, 0xED, 0xAB, 0xFE, 0x23, 0x21 }; //W5100 ethernet shield mac adress`
 
-  `const byte ip[] = { **192, 168, 1, 99** }; //W5100 ethernet shield ip adress`
+  `const byte ip[] = { 192, 168, 1, 99 }; //W5100 ethernet shield ip adress`
 
 `#endif`
 
