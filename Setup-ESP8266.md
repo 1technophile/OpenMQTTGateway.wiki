@@ -18,28 +18,39 @@ Software
 
 ### Hardware setup
 Connect data pin:
-IR_RECEIVER_PIN to pin D4
-IR_EMITTER_PIN to pin D5
-RF_EMITTER_PIN to pin D2
-RF_RECEIVER_PIN to pin D1
+* IR_RECEIVER_PIN to pin D4
+* IR_EMITTER_PIN to pin D5
+* RF_EMITTER_PIN to pin D2
+* RF_RECEIVER_PIN to pin D1
 Vcc pin of the emitters and the receivers to a 5V supply source
 Ground pins of the emitters and the receivers to the ground of the supply source.
-Software setup
-Define your mqtt server and network parameters into the USER PARAMETERS section of the file User_config.h
-`/*----------------------------USER PARAMETERS-----------------------------*/`
+### Software setup
+Define your mqtt server and network parameters into the USER PARAMETERS section of the file **User_config.h**
+
 `/*-------------DEFINE YOUR MQTT & NETWORK PARAMETERS BELOW----------------*/`
+
 `//MQTT Parameters definition`
+
 `#define mqtt_server "192.168.1.17"`
+
 `#define mqtt_user "your_username" // not compulsory only if your broker needs authentication`
+
 `#define mqtt_password "your_password" // not compulsory only if your broker needs authentication`
 
 `// Update these with values suitable for your network.`
+
 `#ifdef ESP8266 // for nodemcu, weemos and esp8266`
+
   `#define wifi_ssid "wifi_name"`
+
   `#define wifi_password "password"`
+
 `#else // for arduino + W5100`
+
   `const byte mac[] = {  0xDE, 0xED, 0xAB, 0xFE, 0x23, 0x21 }; //W5100 ethernet shield mac adress`
+
   `const byte ip[] = { 192, 168, 1, 99 }; //W5100 ethernet shield ip adress`
+
 `#endif`
 
 Upload the sketch to your ESP8266 and open the serial monitor with a speed set to 115200.
