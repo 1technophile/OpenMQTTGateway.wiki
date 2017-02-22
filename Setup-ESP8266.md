@@ -57,3 +57,4 @@ Define your mqtt server and network parameters into the USER PARAMETERS section 
 Upload the sketch to your ESP8266 and open the serial monitor with a speed set to 115200.
 Launch or verify that you mosquitto broker is up and running
 
+If the connexion to mosquitto is ok you should see on the serial monitor of the arduino IDE "connected" & "subscription OK to home/commands/#"
