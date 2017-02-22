@@ -32,7 +32,7 @@ RF supported protocols
 If you don’t want to use special parameters for RF just publish your data into “home/commands/MQTTto433”
 
 
-## ##IR gateway
+##IR gateway
 If you already subscribed to 
     mosquitto_sub -t home/# -v
 And press your IR remote control in front of the receiver led you should see the following message for example:
