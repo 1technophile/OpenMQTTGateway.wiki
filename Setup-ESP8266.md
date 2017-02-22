@@ -24,6 +24,7 @@ Connect data pin:
 * RF_RECEIVER_PIN to pin D1
 Vcc pin of the emitters and the receivers to a 5V supply source
 Ground pins of the emitters and the receivers to the ground of the supply source.
+
 ### Software setup
 Define your mqtt server and network parameters into the USER PARAMETERS section of the file **User_config.h**
 
