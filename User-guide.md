@@ -5,11 +5,13 @@ Send data by MQTT to convert it on RF signal
 
 Arduino IDE serial data received when publishing data by MQTT
 
-
+![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_serial1.jpg)
 
 We see that the Arduino receive the value 1315156 on the MQTT subject "MQTTto433" and send the data by RF
 
 Arduino IDE serial data received when receiving data by 433Mhz
+
+![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_serial2.jpg)
 
 MQTT subject follow from command line:
     sudo mosquitto_sub -t home/# -v
@@ -37,7 +39,9 @@ If you already subscribed to
     mosquitto_sub -t home/# -v
 And press your IR remote control in front of the receiver led you should see the following message for example:
 
-home/sensors/ir 3609272523
+_home/sensors/ir 3609272523_
+
+![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_serial3.jpg)
 
 You can take this code and try to reproduce it with the gateway. With the IR gateway you need to put on the topic the protocol you want to use to send the signal, the different protocols implemented are the following, the MQTT keyword to include is between "":
 “IR_G"
