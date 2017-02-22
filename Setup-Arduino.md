@@ -1,4 +1,3 @@
-# Setting up the gateway
 ## Arduino + W5100
 ### Prerequisites
 Hardware
