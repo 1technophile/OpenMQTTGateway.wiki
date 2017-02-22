@@ -1,11 +1,11 @@
-Not able to send or receive RF or IR → Verify your power supply voltage with a multimeter, it should be 5V (can be 12V for FS1000A emitter),  please note that on NodeMCU V3 the Vin does not supply 5V contrary to NodeMCU V1
+### Not able to send or receive RF or IR 
+→ Verify your power supply voltage with a multimeter, it should be 5V (can be 12V for FS1000A emitter),  please note that on NodeMCU V3 the Vin does not supply 5V contrary to NodeMCU V1
 
-Exception seen on serial monitor:
+### Exception seen on serial monitor:
 Hey I got a callback 
 malloc
 memcpy
 7
 Exception (2):
-
 
 → You are not using the last update of ESP8266 into board manager, go to your Arduino IDE and update it, should be at least 2.3.0
