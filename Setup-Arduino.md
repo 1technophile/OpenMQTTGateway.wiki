@@ -19,21 +19,24 @@ Software
 * An MQTT broker (like mosquitto)
 
 
-### Hardware setup
+## Hardware setup
+
 Connect data pin:
-IR_RECEIVER_PIN to pin D2
-IR_EMITTER_PIN to pin D9
-RF_EMITTER_PIN to pin D4
-RF_RECEIVER_PIN to pin D3
-Vcc pin of the emitters and the receivers to a 5V supply source
-Ground pins of the emitters and the receivers to the ground of the supply source.
-Software setup
+* IR_RECEIVER_PIN to pin D2
+* IR_EMITTER_PIN to pin D9
+* RF_EMITTER_PIN to pin D4
+* RF_RECEIVER_PIN to pin D3
+Vcc pin of the emitters and the receivers to a 5V supply source Ground pins of the emitters and the receivers to the ground of the supply source.
+
+## Software setup
 IMPORTANT NOTE: On arduino UNO comment the following line
 `````#define IR_USE_TIMER2 `````
-and uncomment #define IR_USE_TIMER1 
-on library <library>IRremote/IRremoteInt.h so as to free pin D3 for RF_RECEIVER_PIN
+and uncomment 
+`#define IR_USE_TIMER1 `
+into the library <library>IRremote/IRremoteInt.h so as to free pin D3 for RF_RECEIVER_PIN
 
-Define your mqtt server and network parameters into the USER PARAMETERS section of the file User_config.h
+Define your mqtt server and network parameters into the USER PARAMETERS section of the file **User_config.h**
+
 `/*----------------------------USER PARAMETERS-----------------------------*/`
 `/*-------------DEFINE YOUR MQTT & NETWORK PARAMETERS BELOW----------------*/`
 `//MQTT Parameters definition`
