@@ -37,8 +37,8 @@ into the library <library>IRremote/IRremoteInt.h so as to free pin D3 for RF_REC
 
 Define your mqtt server and network parameters into the USER PARAMETERS section of the file **User_config.h**
 
-`/*----------------------------USER PARAMETERS-----------------------------*/`
-`/*-------------DEFINE YOUR MQTT & NETWORK PARAMETERS BELOW----------------*/`
+`/*----------------------------USER PARAMETERS-----------------------------*/
+/*-------------DEFINE YOUR MQTT & NETWORK PARAMETERS BELOW----------------*/`
 `//MQTT Parameters definition`
 `#define mqtt_server "192.168.1.17"`
 `#define mqtt_user "your_username" // not compulsory only if your broker needs authentication`
