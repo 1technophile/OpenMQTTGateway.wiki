@@ -26,6 +26,8 @@ Vcc pin of the emitters and the receivers to a 5V supply source
 Ground pins of the emitters and the receivers to the ground of the supply source.
 
 ### Software setup
+Download the code with all the files
+
 Define your mqtt server and network parameters into the USER PARAMETERS section of the file **User_config.h**
 
 `/*-------------DEFINE YOUR MQTT & NETWORK PARAMETERS BELOW----------------*/`
@@ -54,7 +56,7 @@ Define your mqtt server and network parameters into the USER PARAMETERS section 
 
 `#endif`
 
-Upload the sketch to your ESP8266 and open the serial monitor with a speed set to 115200.
+Upload the sketch OpenMQTTGateway.ino to your ESP8266 and open the serial monitor with a speed set to 115200.
 Launch or verify that you mosquitto broker is up and running
 
 If the connexion to mosquitto is ok you should see on the serial monitor of the arduino IDE "connected" & "subscription OK to home/commands/#"
