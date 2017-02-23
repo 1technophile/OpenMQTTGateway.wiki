@@ -62,7 +62,7 @@ Define your mqtt server and network parameters into the USER PARAMETERS section 
 
 `#endif`
 
-Upload the sketch OpenMQTTGateway.ino to your ESP8266 and open the serial monitor with a speed set to **115200**.
+Upload the sketch OpenMQTTGateway.ino to your Arduino and open the serial monitor with a speed set to **115200**.
 
 Launch or verify that you mosquitto broker is up and running
 
