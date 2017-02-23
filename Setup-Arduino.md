@@ -26,6 +26,8 @@ Connect data pin:
 * RF_RECEIVER_PIN to pin D3
 Vcc pin of the emitters and the receivers to a 5V supply source Ground pins of the emitters and the receivers to the ground of the supply source.
 
+IMPORTANT NOTE: This setup uses an output pin to drive the RF transciever's Vcc and assumes/requires that your transciever can handle the full 5V that most Arduino output pins deliver.  Using this setup against a transciever built for 3.3V (e.g., RF1100SE/CC110) without a level shifter or other voltage reducer will potentially overload and destroy your transceiver.
+
 ## Software setup
 Download the code with all the files and put them on a folder named OpenMQTTGateway. Open the file OpenMQTTGateway.ino
 
