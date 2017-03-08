@@ -55,6 +55,7 @@ You can take this code and try to reproduce it with the gateway. With the IR gat
 * “IR_DISH"
 * “IR_Sharp"
 * “IR_SAMSUNG"
+* “IR_RC5"
 
 For example if I want to send a command to a sony TV you can use the following command:
 
