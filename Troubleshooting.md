@@ -1,5 +1,6 @@
 ### Not able to send or receive RF or IR 
 → Verify your power supply voltage with a multimeter, it should be 5V (can be 12V for FS1000A emitter),  please note that on NodeMCU V3 the Vin does not supply 5V contrary to NodeMCU V1
+Regarding the IR led emitter you can replace it with a normal led and see if it light on when you send an mqtt command
 
 ### Exception seen on serial monitor:
 Hey I got a callback 
