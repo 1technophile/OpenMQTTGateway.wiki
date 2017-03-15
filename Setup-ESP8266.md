@@ -13,7 +13,7 @@ Software
 * IRremote_ESP8266 library
 * Pubsubclient library
 * ESP8266WiFi library
-* Arduino IDE 1.8.1 or higher with doard manager esp8266 2.3.0 or higher
+* Arduino IDE 1.8.1 or higher with board manager esp8266 2.3.0 or higher
 * An MQTT broker (like mosquitto)
 
 ### Hardware setup
