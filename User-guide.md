@@ -1,7 +1,28 @@
 
 ## RF gateway
-Send data by MQTT to convert it on RF signal 
-    mosquitto_pub -t home/commands/MQTTto433 -m 1315156
+### Receiving data from RF signal
+
+Subscribe to the base topic "home" with mosquitto:
+
+`    sudo mosquitto_sub -t home/# -v`
+
+And you will see :
+
+`home/433toMQTT 1312084 `
+
+`home/433toMQTTAdvanced Value 1312084 Bit 24 Delay 319 Protocol 1`
+
+`home/433toMQTT 1312095`
+
+`home/433toMQTTAdvanced Value 1312095 Bit 24 Delay 319 Protocol 1`
+
+The 433toMQTTAdvanced subject values enables you to know which protocol and pulselength to use, in this case protocol 1 is the RCSwitch default and Delay 319 is close to 350 the default we don"t need to specify pulselength and procotol when sending commands.
+If the procotol was not 1 and the delay far from 320 you will have to specify these parameters when sending (see below).
+
+### Send data by MQTT to convert it on RF signal 
+    `mosquitto_pub -t home/commands/MQTTto433 -m 1315156`
+
+This command will send by RF the code 1315156 and use the default parameters (protocol 1, delay 350)
 
 Arduino IDE serial data received when publishing data by MQTT
 
@@ -12,11 +33,6 @@ We see that the Arduino receive the value 1315156 on the MQTT subject "MQTTto433
 Arduino IDE serial data received when receiving data by 433Mhz
 
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_serial2.jpg)
-
-MQTT subject follow from command line:
-    sudo mosquitto_sub -t home/# -v
-home/433toMQTT 1312084 
-home/433toMQTT 1312095
 
 For RF if you want to use a different RCswitch protocol put inside your topic 433_2, 2 representing the protocol you want to use.
 
@@ -42,7 +58,7 @@ If you already subscribed to
 `mosquitto_sub -t home/# -v`
 And press your IR remote control in front of the receiver led you should see the following message for example:
 
-_home/sensors/ir 3609272523_
+`home/sensors/ir 3609272523`
 
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_serial3.jpg)
 
@@ -59,7 +75,7 @@ You can take this code and try to reproduce it with the gateway. With the IR gat
 
 For example if I want to send a command to a sony TV you can use the following command:
 
-`````mosquitto_pub -t home/commands/IR_Sony -m 3609272523`````
+`mosquitto_pub -t home/commands/IR_Sony -m 3609272523`
 
 The code after the -m represent the value you want to send.
 
