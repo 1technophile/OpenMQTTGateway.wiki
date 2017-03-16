@@ -6,7 +6,7 @@ Subscribe to the base topic "home" with mosquitto:
 
 `    sudo mosquitto_sub -t home/# -v`
 
-And you will see :
+Generate your RF signals by pressing a remote button or other and you will see :
 
 `home/433toMQTT 1312084 `
 
