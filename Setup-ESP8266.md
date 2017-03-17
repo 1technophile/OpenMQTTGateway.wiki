@@ -1,7 +1,7 @@
 ## ESP8266
 ### Prerequisites
 Hardware
-* ESP8266, NodeMCU V1 (tested), NodeMCU V3(tested), Wemos D1 mini (tested)
+* ESP8266, NodeMCU V1 (tested), NodeMCU V3(tested) or Wemos D1 mini (tested)
 * 433Mhz Receiver XD RF 5V and transmitter FS1000A 
 * an infrared diode for emitting
 * a transistor 2N2222
