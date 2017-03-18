@@ -3,10 +3,10 @@ On the sitemap file just add a normal switch like below :
 Switch item=PlugSwitch1
 
 On the item file we will precise how OpenHAB will link the switch to the mqtt subject, the following text must be in one line :
-Switch PlugSwitch1  "Test"  {mqtt=">[broker: home/MQTTto433:command:ON:1312081],
->[broker:home/MQTTto433:command:OFF:1312084],
-<[broker: home/433toMQTT:command:ON:1312081],
-<[broker: home/433toMQTT:command:OFF:1312084]"}
+`Switch PlugSwitch1  "Test"  {mqtt=">[broker: home/MQTTto433:command:ON:1312081],`
+`>[broker:home/MQTTto433:command:OFF:1312084],`
+`<[broker: home/433toMQTT:command:ON:1312081],`
+`<[broker: home/433toMQTT:command:OFF:1312084]"}`
 Where broker is the name of your broker defined in your openhab config file.
 
 home/MQTTto433 is the subject for outgoing command and home/433toMQTT for the incomming command.
@@ -14,6 +14,6 @@ home/MQTTto433 is the subject for outgoing command and home/433toMQTT for the in
 This definition enable to power ON and OFF the switch from OpenHAB and also to update the state of the switch into OpenHAB if you use the remote control.
 
 For IR the principe is the same just change the subject and the values
-Switch PlugSwitch2  "Test2"  {mqtt=">[broker: home/commands/IR_SAMSUNG:command:ON:3772793023],
->[broker:home/commands/IR_SAMSUNG:command:OFF:3772793023]"}
+`Switch PlugSwitch2  "Test2"  {mqtt=">[broker: home/commands/IR_SAMSUNG:command:ON:3772793023],`
+`>[broker:home/commands/IR_SAMSUNG:command:OFF:3772793023]"}`
 I removed the incoming line due to the fact that for IR it is less interesting compared to RF to have the incoming signal to update the switch test. Mainly due to the directional characteristic of infrared signals.
