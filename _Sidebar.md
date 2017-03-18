@@ -1,6 +1,6 @@
 Setup the gateway
 
->[Arduino](https://github.com/1technophile/OpenMQTTGateway/wiki/Setup-ESP8266)
+>[Arduino](https://github.com/1technophile/OpenMQTTGateway/wiki/Setup-Arduino)
 
 >[ESP8266](https://github.com/1technophile/OpenMQTTGateway/wiki/Setup-ESP8266)
 
