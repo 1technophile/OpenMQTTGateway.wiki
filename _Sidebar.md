@@ -16,4 +16,4 @@ Home automation integration
 
 [Troubleshooting](https://github.com/1technophile/OpenMQTTGateway/wiki/Troubleshooting)
 
-[List of compatible devices](https://community.home-assistant.io/t/433tomqttto433-gateway-device-list)
+[List of compatible devices](https://community.home-assistant.io/t/433tomqttto433-gateway-device-list/7819)
