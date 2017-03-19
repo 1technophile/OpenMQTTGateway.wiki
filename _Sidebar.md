@@ -18,4 +18,4 @@ Home automation integration
 
 [List of compatible devices](https://community.home-assistant.io/t/433tomqttto433-gateway-device-list/7819)
 
-[Code samples] (https://github.com/1technophile/OpenMQTTGateway/wiki/Code-samples)
+[Code samples](https://github.com/1technophile/OpenMQTTGateway/wiki/Code-samples)
