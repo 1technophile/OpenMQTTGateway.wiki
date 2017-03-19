@@ -10,7 +10,9 @@ Home automation integration
 
 >[Home assistant](https://github.com/1technophile/OpenMQTTGateway/wiki/Home-assistant-integration)
 
-[User guide](https://github.com/1technophile/OpenMQTTGateway/wiki/User-guide)
+Guide
+
+>[User guide](https://github.com/1technophile/OpenMQTTGateway/wiki/User-guide)
 
 >[Using only RF or only IR](https://github.com/1technophile/OpenMQTTGateway/wiki/Using-the-gateway-with-RF-only-or-with-IR-only)
 
