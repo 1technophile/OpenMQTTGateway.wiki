@@ -12,10 +12,10 @@ Home automation integration
 
 [User guide](https://github.com/1technophile/OpenMQTTGateway/wiki/User-guide)
 
-[Using only RF or only IR](https://github.com/1technophile/OpenMQTTGateway/wiki/Using-the-gateway-with-RF-only-or-with-IR-only)
+>[Using only RF or only IR](https://github.com/1technophile/OpenMQTTGateway/wiki/Using-the-gateway-with-RF-only-or-with-IR-only)
 
-[Troubleshooting](https://github.com/1technophile/OpenMQTTGateway/wiki/Troubleshooting)
+>[Troubleshooting](https://github.com/1technophile/OpenMQTTGateway/wiki/Troubleshooting)
 
-[List of compatible devices](https://community.home-assistant.io/t/433tomqttto433-gateway-device-list/7819)
+>[List of compatible devices](https://community.home-assistant.io/t/433tomqttto433-gateway-device-list/7819)
 
-[Code samples](https://github.com/1technophile/OpenMQTTGateway/wiki/Code-samples)
+>[Code samples](https://github.com/1technophile/OpenMQTTGateway/wiki/Code-samples)
