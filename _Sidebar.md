@@ -4,12 +4,6 @@ Setup the gateway
 
 >[ESP8266](https://github.com/1technophile/OpenMQTTGateway/wiki/Setup-ESP8266)
 
-Home automation integration
-
->[OpenHAB](https://github.com/1technophile/OpenMQTTGateway/wiki/OpenHAB-integration)
-
->[Home assistant](https://github.com/1technophile/OpenMQTTGateway/wiki/Home-assistant-integration)
-
 Guide
 
 >[User guide](https://github.com/1technophile/OpenMQTTGateway/wiki/User-guide)
@@ -17,6 +11,14 @@ Guide
 >[Using only RF or only IR](https://github.com/1technophile/OpenMQTTGateway/wiki/Using-the-gateway-with-RF-only-or-with-IR-only)
 
 >[Troubleshooting](https://github.com/1technophile/OpenMQTTGateway/wiki/Troubleshooting)
+
+Home automation integration
+
+>[OpenHAB](https://github.com/1technophile/OpenMQTTGateway/wiki/OpenHAB-integration)
+
+>[Home assistant](https://github.com/1technophile/OpenMQTTGateway/wiki/Home-assistant-integration)
+
+Other resources
 
 >[List of compatible devices](https://community.home-assistant.io/t/433tomqttto433-gateway-device-list/7819)
 
