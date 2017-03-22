@@ -31,10 +31,10 @@ Vcc pin of the emitters and the receivers to a 5V supply source Ground pins of t
 ## Software setup
 Download the code with all the files and put them on a folder named OpenMQTTGateway. Open the file OpenMQTTGateway.ino
 
-**IMPORTANT NOTE: On arduino UNO comment the following line**
-**`#define IR_USE_TIMER2`**
-**and uncomment `#define IR_USE_TIMER1 `**
-**into the library <library>IRremote/IRremoteInt.h so as to free pin D3 for RF_RECEIVER_PIN**
+**IMPORTANT NOTE: On arduino UNO comment the following line **
+**`#define IR_USE_TIMER2`** line 137
+**and uncomment `#define IR_USE_TIMER1 `** line 138
+**into the library <library>IRremote/boarddefs.h so as to free pin D3 for RF_RECEIVER_PIN**
 
 Define your mqtt server and network parameters into the USER PARAMETERS section of the file **User_config.h**
 
