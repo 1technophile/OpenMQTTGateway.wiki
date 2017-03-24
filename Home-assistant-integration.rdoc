@@ -10,7 +10,7 @@ switch:
     command_topic: "home/commands/MQTTto433/PLSL_180/433_1"
     payload_on: "5321987"
     payload_off: "5321996"
-    optimistic: true
+    optimistic: false
     retain: true
 
 = For IR 
@@ -23,5 +23,5 @@ switch:
     command_topic: "home/commands/IR_SAMSUNG"
     payload_on: "3772793023"
     payload_off: "3772793023"
-    optimistic: true
+    optimistic: false
     retain: true
