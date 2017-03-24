@@ -20,6 +20,8 @@ Home automation integration
 
 >[Acknowledgement](https://github.com/1technophile/OpenMQTTGateway/wiki/Acknowledgement)
 
+>[Gateway state](https://github.com/1technophile/OpenMQTTGateway/wiki/Last-will-&-Testament)
+
 Other resources
 
 >[List of compatible devices](https://community.home-assistant.io/t/433tomqttto433-gateway-device-list/7819)
