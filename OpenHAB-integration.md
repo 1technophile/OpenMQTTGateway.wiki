@@ -5,12 +5,12 @@ Switch item=PlugSwitch1
 On the item file we will precise how OpenHAB will link the switch to the mqtt subject, the following text must be in one line :
 `Switch PlugSwitch1  "Test"  {mqtt=">[broker: home/MQTTto433:command:ON:1312081],`
 `>[broker:home/MQTTto433:command:OFF:1312084],`
-`<[broker: home/433toMQTT:command:ON:1312081],`
-`<[broker: home/433toMQTT:command:OFF:1312084]"}`
+`<[broker: home/433toMQTT:state:ON:1312081],`
+`<[broker: home/433toMQTT:state:OFF:1312084]", autoupdate="false"}`
 
 Where broker is the name of your broker defined in your openhab config file.
 
-home/MQTTto433 is the subject for outgoing command and home/433toMQTT for the incomming command.
+home/MQTTto433 is the subject for outgoing states and home/433toMQTT for the incomming command, home/MQTTto433 is either changed by the acknowledgment of the gateway or by a physical action on a remote sending the defined code 1312081 or 1312084.
 
 This definition enable to power ON and OFF the switch from OpenHAB and also to update the state of the switch into OpenHAB if you use the remote control.
 
