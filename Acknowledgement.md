@@ -1,9 +1,9 @@
-The gateway is sending an acknowledgement by mqtt after a value has been sent by RF or IR.
-By RF the gateway return the value sent to the subject defined in user_config.h
+The gateway is sending an acknowledgement by mqtt after a value has been sent to RF or IR.
+To RF the gateway return the value sent to the subject defined in user_config.h
 
 `#define subjectGTWRFtoMQTT "home/433toMQTT"`
 
-By RF the gateway return the value sent to the subject defined in user_config.h
+To IR the gateway return the value sent to the subject defined in user_config.h
 
 `#define subjectGTWIRtoMQTT "home/sensors/ir"`
 
