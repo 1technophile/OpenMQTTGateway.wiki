@@ -1,6 +1,6 @@
 Setup the gateway
 
->[Arduino](../Setup-Arduino)
+>[Arduino](../wiki/Setup-Arduino)
 
 >[ESP8266](../Setup-ESP8266)
 
