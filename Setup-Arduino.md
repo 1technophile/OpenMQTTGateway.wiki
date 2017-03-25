@@ -60,9 +60,16 @@ Define your mqtt server and network parameters into the USER PARAMETERS section 
 
   `const byte mac[] = {  0xDE, 0xED, 0xAB, 0xFE, 0x23, 0x21 }; //W5100 ethernet shield mac adress`
 
-  `const byte ip[] = { 192, 168, 1, 99 }; //W5100 ethernet shield ip adress`
-
 `#endif`
+
+`const byte ip[] = { 192, 168, 1, 99 }; //ethernet shield ip adress`
+
+The values below are optional if you want to use these parameters uncomment line 172 and comment line 171 of OpenMQTTGateway.ino
+`const byte gateway[] = { 192, 168, 1, 1 }; //ip adress`
+
+`const byte dns[] = { 192, 168, 1, 1 }; //ip adress`
+
+`const byte subnet[] = { 255, 255, 255, 0 }; //ip adress`
 
 Upload the sketch OpenMQTTGateway.ino to your Arduino and open the serial monitor with a speed set to **115200**.
 
