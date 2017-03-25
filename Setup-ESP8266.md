@@ -57,6 +57,7 @@ Define your mqtt server and network parameters into the USER PARAMETERS section 
 `#endif`
 
 The values below are optional if you want to use these parameters uncomment line 158 of OpenMQTTGateway.ino
+
 `const byte ip[] = { 192, 168, 1, 99 }; // ip adress`
 
 `const byte gateway[] = { 192, 168, 1, 1 }; //ip adress`
