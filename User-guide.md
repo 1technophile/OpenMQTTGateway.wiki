@@ -58,7 +58,7 @@ If you already subscribed to
 `mosquitto_sub -t home/# -v`
 And press your IR remote control in front of the receiver led you should see the following messages for example:
 
-`home/sensors/ir 3609272523`
+`home/sensors/ir 875849879 `
 
 `home/IRtoMQTTAdvanced Value 875849879 Bit 32 Protocol 7`
 
