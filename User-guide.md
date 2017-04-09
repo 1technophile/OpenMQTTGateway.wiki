@@ -56,9 +56,16 @@ If you don’t want to use special parameters for RF just publish your data into
 ##IR gateway
 If you already subscribed to 
 `mosquitto_sub -t home/# -v`
-And press your IR remote control in front of the receiver led you should see the following message for example:
+And press your IR remote control in front of the receiver led you should see the following messages for example:
 
 `home/sensors/ir 3609272523`
+
+`home/IRtoMQTTAdvanced Value 875849879 Bit 32 Protocol 7`
+
+To know the name of the protocol corresponding to the number X (X=7 in our case), go to IRRemote header file definition and go to the protocol number X, RC5 = 1, RC6 = 2...
+[For ESP8266](https://github.com/markszabo/IRremoteESP8266/blob/master/IRremoteESP8266.h)
+[For Arduino](https://github.com/z3t0/Arduino-IRremote/blob/master/IRremote.h)
+For number 7 it is samsung protocol
 
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_serial3.jpg)
 
