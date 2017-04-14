@@ -25,3 +25,7 @@ switch:
     payload_off: "3772793023"
     optimistic: false
     retain: true
+
+
+Other examples:
+https://github.com/rickybrent/433toMQTTto433_ESP8266/wiki/HomeAssistant-configuration-example
