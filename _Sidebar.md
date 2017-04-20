@@ -28,4 +28,6 @@ Other resources
 
 >[Multiple gateways installation](../wiki/Multiple-gateway-installation)
 
+>[Decrease memory usage for Arduino](../wiki/Decreasing-Gateway-SRAM-usage-for-arduino-AVR-boards)
+
 >[Code samples](../wiki/Code-samples)
