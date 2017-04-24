@@ -1,7 +1,17 @@
+The code is currently configured to work with RF only or IR only by just plugging the hardware components you need. You can also compile the code corresponding to your usage by following the instructions below:
+
 ## With RF only
 
-Just connect the RF components without the IR ones and the gateway will work as an RF gateway only
+Into the [user_config.h](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) file comment the other #define Zgateway and keep ZgatewayRF uncommented
+
+`#define ZgatewayRF`
+
+`//#define ZgatewayIR`
 
 ## With IR only
 
-Just connect the IR components without the RF ones and the gateway will work as an IR gateway only
+Into the user_config.h file comment the other #define Zgateway and keep ZgatewayIR uncommented
+
+`//#define ZgatewayRF`
+
+`#define ZgatewayIR`
