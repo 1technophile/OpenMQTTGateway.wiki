@@ -6,7 +6,7 @@ Setup the gateway
 
 Guide
 
->[User guide](../wiki/User-guide)
+>[User guide RF](../wiki/User-guide)
 
 >[Using only RF or only IR](../wiki/Using-the-gateway-with-RF-only-or-with-IR-only)
 
