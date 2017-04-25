@@ -51,39 +51,3 @@ RF supported protocols:
 * 433_6
 
 If you don’t want to use special parameters for RF just publish your data into “home/commands/MQTTto433”
-
-
-##IR gateway
-If you already subscribed to 
-`mosquitto_sub -t home/# -v`
-And press your IR remote control in front of the receiver led you should see the following messages for example:
-
-`home/sensors/ir 875849879 `
-
-`home/IRtoMQTTAdvanced Value 875849879 Bit 32 Protocol 7`
-
-To know the name of the protocol corresponding to the number X (X=7 in our case), go to IRRemote header file definition and go to the protocol number X, RC5 = 1, RC6 = 2...
-[For ESP8266](https://github.com/markszabo/IRremoteESP8266/blob/master/IRremoteESP8266.h)
-[For Arduino](https://github.com/z3t0/Arduino-IRremote/blob/master/IRremote.h)
-For number 7 it is samsung protocol
-
-![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_serial3.jpg)
-
-You can take this code and try to reproduce it with the gateway. With the IR gateway you need to put on the topic the protocol you want to use to send the signal, the different protocols implemented are the following, the MQTT keyword to include is between "":
-* “IR_G"
-* “IR_Sony"
-* “IR_COOLIX"
-* “IR_Whynter"
-* “IR_NEC"
-* “IR_DISH"
-* “IR_Sharp"
-* “IR_SAMSUNG"
-* “IR_RC5"
-
-For example if I want to send a command to a sony TV you can use the following command:
-
-`mosquitto_pub -t home/commands/IR_Sony -m 3609272523`
-
-The code after the -m represent the value you want to send.
-
-If you don’t want to use special parameters for IR just publish your data into “home/commands/MQTTtoIR”
