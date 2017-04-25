@@ -1,9 +1,9 @@
 ## Arduino + W5100
 ### Prerequisites
 Hardware
-* Arduino UNO (tested), Mega, Nano, Micro should work
-* W5100 shield  (tested) or other ethernet module
-* 433Mhz Receiver XD RF 5V and transmitter FS1000A 
+* Arduino UNO (tested), Mega (tested), Duelmilanove Atmega328(tested), Nano, Micro should work
+* W5100 shield (tested) or other ethernet module
+* 433Mhz Receiver XD RF 5V and transmitter FS1000A (tested), superheterodyne modules (tested)
 * an infrared diode for emitting
 * a transistor 2N2222
 * a 330 ohms resistor
