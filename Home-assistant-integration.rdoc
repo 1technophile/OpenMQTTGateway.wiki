@@ -6,7 +6,7 @@ thanks @ekim from the HA forum
 switch:
   - platform: mqtt
     name: "outlet5"
-    state_topic: "home/commands/433toMQTT"
+    state_topic: "home/433toMQTT" # defined by subjectGTWRFtoMQTT in User_config.h
     command_topic: "home/commands/MQTTto433/PLSL_180/433_1"
     payload_on: "5321987"
     payload_off: "5321996"
@@ -19,7 +19,7 @@ thanks @craigcarps from the HA forum
 switch:
   - platform: mqtt
     name: "tvonoff"
-    state_topic: "home/sensors/ir"
+    state_topic: "home/IRtoMQTT" # defined by subjectGTWIRtoMQTT in User_config.h
     command_topic: "home/commands/IR_SAMSUNG"
     payload_on: "3772793023"
     payload_off: "3772793023"
@@ -27,5 +27,4 @@ switch:
     retain: true
 
 
-Other examples:
-https://github.com/rickybrent/433toMQTTto433_ESP8266/wiki/HomeAssistant-configuration-example
+Other examples: https://github.com/rickybrent/433toMQTTto433_ESP8266/wiki/HomeAssistant-configuration-example
