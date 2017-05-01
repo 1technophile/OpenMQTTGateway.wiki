@@ -1,0 +1,20 @@
+
+## Bluetooth gateway
+### Receiving signal from BLE devices
+
+Subscribe to the base topic "home" with mosquitto:
+
+`    sudo mosquitto_sub -t home/# -v`
+
+If beacons are detected the gateway will publish to MQTT:
+`home/BTtoMQTT/445F3666113E -085`
+`home/BTtoMQTT/7F04B36BA3F2 -085`
+`home/BTtoMQTT/63F9FE29FBC2 -088`
+`home/BTtoMQTT/CCCCCCCD1A4C -075`
+`home/BTtoMQTT/445F3666113E -086`
+`home/BTtoMQTT/7F04B36BA3F2 -086`
+`home/BTtoMQTT/462C2834FFE1 -090`
+`home/BTtoMQTT/63F9FE29FBC2 -085`
+
+The topic after home/BTtoMQTT/ is the MAC adress of the bluetooth low energy beacon, the value is the RSSI signal, this RSSI signal enables you to deduct the distance of the device.
+
