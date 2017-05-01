@@ -10,7 +10,9 @@ Guide
 
 >[User guide IR](../wiki/User-guide-IR)
 
->[Using only RF or only IR](../wiki/Using-the-gateway-with-RF-only-or-with-IR-only)
+>[User guide BLE](../wiki/User-guide-bluetooth-BLE)
+
+>[Using only RF or only IR or only BLE](../wiki/Using-the-gateway-with-RF-only-or-with-IR-only)
 
 >[Troubleshooting](../wiki/Troubleshooting)
 
