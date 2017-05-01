@@ -25,7 +25,7 @@ Connect data pin:
 Vcc pin of the emitters and the receivers to a 5V supply source
 Ground pins of the emitters and the receivers to the ground of the supply source.
 
-![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_ESP8266.jpg)
+![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_IR_RF_BT.png)
 
 ### Software setup
 Download the code with all the files and put them on a folder named OpenMQTTGateway. Open the file OpenMQTTGateway.ino
