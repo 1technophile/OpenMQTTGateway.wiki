@@ -1,6 +1,6 @@
 
 ## Bluetooth gateway
-### Receiving signal from BLE devices
+### Receiving signal from BLE devices (HM-10 module is needed)
 
 Subscribe to the base topic "home" with mosquitto:
 
