@@ -7,6 +7,7 @@ Hardware
 * a transistor 2N2222
 * a 330 ohms resistor
 * an infrared receiver
+* an HM 10 bluetooth module
 
 Software
 * RCSwitch library
@@ -22,8 +23,11 @@ Connect data pin:
 * IR_EMITTER_PIN to pin D5
 * RF_EMITTER_PIN to pin D2
 * RF_RECEIVER_PIN to pin D1
-Vcc pin of the emitters and the receivers to a 5V supply source
-Ground pins of the emitters and the receivers to the ground of the supply source.
+* HM 10 RX PIN to pin D6
+* HM 10 TX PIN to pin D7
+
+Vcc pin of the emitters, the receivers and HM 10 to a 5V supply source
+Ground pins of the emitters, the receivers and HM 10 to the ground of the supply source.
 
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_IR_RF_BT.png)
 
