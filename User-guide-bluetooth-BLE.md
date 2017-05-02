@@ -6,7 +6,7 @@ Subscribe to the base topic "home" with mosquitto:
 
 `    sudo mosquitto_sub -t home/# -v`
 
-If beacons are detected the gateway will publish to MQTT:
+If beacons are detected the gateway will publish to MQTT (beacons must not be paired to be seen):
 
 `home/BTtoMQTT/445F3666113E -085`
 
