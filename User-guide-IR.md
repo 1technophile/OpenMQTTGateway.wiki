@@ -41,11 +41,19 @@ The code after the -m represent the value you want to send.
 If you don’t want to use special parameters for IR just publish your data into “home/commands/MQTTtoIR”
 
 NOTE: on arduino most of the protocols are not enable per default due to memory constraints, to enable them go to user_config.h and uncomment the #define corresponding the protocols you want:
-  //#define IR_COOLIX
-  //#define IR_Whynter
-  //#define IR_LG
-  //#define IR_Sony
-  //#define IR_DISH
-  //#define IR_RC5
-  //#define IR_Sharp
-  #define IR_SAMSUNG
+
+`  //#define IR_COOLIX`
+
+  `//#define IR_Whynter`
+
+  `//#define IR_LG`
+
+  `//#define IR_Sony`
+
+  `//#define IR_DISH`
+
+  `//#define IR_RC5`
+
+  `//#define IR_Sharp`
+
+  `#define IR_SAMSUNG`
