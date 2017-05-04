@@ -59,10 +59,14 @@ NOTE: on arduino most of the protocols are not enable per default due to memory 
   `#define IR_SAMSUNG`
 
 ### Send data by MQTT from Global cache database to convert it on IR signal 
-The website https://irdb.globalcache.com/ contains an important database of IR codes of various devices brand. By registering and asking the code you will receive a code as the example below:
-code set: 1970
 
-`function: VOLUME DOWN`
+First you need to modify the library pubsubclient.h by replacing 
+`#define MQTT_MAX_PACKET_SIZE 128`
+by
+`#define MQTT_MAX_PACKET_SIZE 256`
+To enable sending larger MQTT packet.
+
+The website https://irdb.globalcache.com/ contains an important database of IR codes of various devices brand. By registering and asking the code you will receive a code as the example below:
 
 `code1: sendir,1:1,1,38000,1,69,340,169,20,20,20,20,20,64,20,20,20,20,20,20,20,20,20,20,20,64,20,64,20,20,20,64,20,64,20,64,20,64,20,64,20,64,20,64,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,64,20,64,20,64,20,64,20,64,20,64,20,1544,340,85,20,3663`
 
