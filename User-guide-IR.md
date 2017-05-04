@@ -71,4 +71,4 @@ Extract this part of the code `38000,1,69,340,169,20,20,20,20,20,64,20,20,20,20,
 and publish it to mqtt with the a subject containing IR_Raw:
 `sudo mosquitto_pub -t home/commands/IR_Raw -m "38000,1,1,171,171,21,64,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,64,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,21,21,21,21,21,21,64,21,21,21,21,21,21,21,21,21,64,21,64,21,64,21,21,21,64,21,64,21,64,21,64,21,1114"`
 
-You shoumd be able to command your devices without having listened with the IR receiver or if your protocol is unknown by the IRremote library
+You should be able to command your devices without having listened with the IR receiver or if your protocol is unknown by the IRremote library
