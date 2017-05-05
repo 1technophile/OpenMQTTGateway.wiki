@@ -2,7 +2,7 @@
 ### Prerequisites
 Hardware
 * ESP8266, NodeMCU V1 (tested), NodeMCU V3(tested) or Wemos D1 mini (tested)
-* RF Gateway: 433Mhz Receiver XD RF 5V and transmitter FS1000A or superheterodyne STX882
+* RF Gateway: 433Mhz Receiver XD RF 5V and transmitter FS1000A or superheterodyne STX882 & SRX882
 * IR Gateway: an infrared diode for emitting
 * IR Gateway: a transistor 2N2222
 * IR Gateway: a 330 ohms resistor
