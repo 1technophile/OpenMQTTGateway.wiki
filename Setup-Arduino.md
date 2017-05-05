@@ -3,7 +3,7 @@
 Hardware
 * Arduino UNO (tested), Mega (tested), Duelmilanove Atmega328(tested), Nano, Micro should work
 * W5100 shield (tested) or other ethernet module
-* RF Gateway: 433Mhz Receiver XD RF 5V and transmitter FS1000A or superheterodyne STX882
+* RF Gateway: 433Mhz Receiver XD RF 5V and transmitter FS1000A or superheterodyne STX882 & SRX882
 * IR Gateway: an infrared diode for emitting
 * IR Gateway: a transistor 2N2222
 * IR Gateway: a 330 ohms resistor
