@@ -1,6 +1,6 @@
 ## IR gateway
 There is two methods for finding the IR codes you want to replicate:
-1. Point the remote control to an IR receiver see "Receiving data from IR signal" & "Send data by MQTT to convert it on IR signal"
+1. Point the remote control to an IR receiver see "[Receiving data from IR signal](#receiving-data-from-ir-signal)" & "Send data by MQTT to convert it on IR signal"
 2. Find the code corresponding to your devices with IR global cache database https://irdb.globalcache.com/ see "Send data by MQTT from Global cache database to convert it on IR signal"
 
 ### Receiving data from IR signal
