@@ -3,11 +3,12 @@
 Hardware
 * Arduino UNO (tested), Mega (tested), Duelmilanove Atmega328(tested), Nano, Micro should work
 * W5100 shield (tested) or other ethernet module
-* 433Mhz Receiver XD RF 5V and transmitter FS1000A (tested), superheterodyne modules (tested)
-* an infrared diode for emitting
-* a transistor 2N2222
-* a 330 ohms resistor
-* an infrared receiver
+* RF Gateway: 433Mhz Receiver XD RF 5V and transmitter FS1000A or superheterodyne STX882
+* IR Gateway: an infrared diode for emitting
+* IR Gateway: a transistor 2N2222
+* IR Gateway: a 330 ohms resistor
+* IR Gateway: an infrared receiver
+* BT Gateway: an HM 10 bluetooth module
 
 Software
 * RCSwitch library
