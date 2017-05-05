@@ -80,3 +80,9 @@ and publish it to mqtt with the a subject containing IR_Raw:
 `sudo mosquitto_pub -t home/commands/IR_Raw -m "38000,1,1,171,171,21,64,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,64,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,21,21,21,21,21,21,64,21,21,21,21,21,21,21,21,21,64,21,64,21,64,21,21,21,64,21,64,21,64,21,64,21,1114"`
 
 You should be able to command your devices without having listened with the IR receiver or if your protocol is unknown by the IRremote library
+
+### Send data by MQTT with advanced IR parameters
+IR sending support two advanced parameters; bits length and repeat number (sony only)
+
+The example below will send the following advanced parameters bits: 14 and repeat:4 times for a sony protocol:
+`sudo mosquitto_pub -t home/commands/IR_Sony/BITS_14/RPT_4 -m 551534655`
