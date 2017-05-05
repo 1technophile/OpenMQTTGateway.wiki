@@ -85,4 +85,5 @@ You should be able to command your devices without having listened with the IR r
 IR sending support two advanced parameters; bits length and repeat number (sony only)
 
 The example below will send the following advanced parameters bits: 14 and repeat:4 times for a sony protocol:
+
 `sudo mosquitto_pub -t home/commands/IR_Sony/BITS_14/RPT_4 -m 551534655`
