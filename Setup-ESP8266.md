@@ -2,12 +2,12 @@
 ### Prerequisites
 Hardware
 * ESP8266, NodeMCU V1 (tested), NodeMCU V3(tested) or Wemos D1 mini (tested)
-* 433Mhz Receiver XD RF 5V and transmitter FS1000A 
-* an infrared diode for emitting
-* a transistor 2N2222
-* a 330 ohms resistor
-* an infrared receiver
-* an HM 10 bluetooth module
+* RF Gateway: 433Mhz Receiver XD RF 5V and transmitter FS1000A 
+* IR Gateway: an infrared diode for emitting
+* IR Gateway: a transistor 2N2222
+* IR Gateway: a 330 ohms resistor
+* IR Gateway: an infrared receiver
+* BT Gateway: an HM 10 bluetooth module
 
 Software
 * RCSwitch library
