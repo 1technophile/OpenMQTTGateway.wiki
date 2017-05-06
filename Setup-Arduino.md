@@ -8,7 +8,7 @@ Hardware
 * IR Gateway: a transistor 2N2222
 * IR Gateway: a 330 ohms resistor
 * IR Gateway: an infrared receiver
-* BT Gateway: an HM 10 bluetooth module
+* BT Gateway: an HM 10 Keyes bluetooth module
 
 Software
 * RCSwitch library
