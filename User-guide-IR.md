@@ -62,7 +62,7 @@ NOTE: on arduino most of the protocols are not enable per default due to memory 
 
   `#define IR_SAMSUNG`
 
-### Send data by MQTT from Global cache database to convert it on IR signal 
+### Send data by MQTT from Global Caché database to convert it on IR signal 
 
 First you need to modify the library pubsubclient.h by replacing 
 `#define MQTT_MAX_PACKET_SIZE 128`
@@ -76,8 +76,8 @@ The website https://irdb.globalcache.com/ contains an important database of IR c
 
 Extract this part of the code `38000,1,69,340,169,20,20,20,20,20,64,20,20,20,20,20,20,20,20,20,20,20,64,20,64,20,20,20,64,20,64,20,64,20,64,20,64,20,64,20,64,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,64,20,64,20,64,20,64,20,64,20,64,20,1544,340,85,20,3663`
 
-and publish it to mqtt with the a subject containing IR_Raw:
-`sudo mosquitto_pub -t home/commands/IR_Raw -m "38000,1,1,171,171,21,64,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,64,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,21,21,21,21,21,21,64,21,21,21,21,21,21,21,21,21,64,21,64,21,64,21,21,21,64,21,64,21,64,21,64,21,1114"`
+and publish it to mqtt with the a subject containing IR_GC:
+`sudo mosquitto_pub -t home/commands/IR_GC -m "38000,1,1,171,171,21,64,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,64,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,21,21,21,21,21,21,64,21,21,21,21,21,21,21,21,21,64,21,64,21,64,21,21,21,64,21,64,21,64,21,64,21,1114"`
 
 You should be able to command your devices without having listened with the IR receiver or if your protocol is unknown by the IRremote library
 
