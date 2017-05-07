@@ -1,5 +1,7 @@
 ## Arduino + W5100
 ### Prerequisites
+Note: Gateways can be used separately.
+
 Hardware
 * Arduino UNO (tested), Mega (tested), Duelmilanove Atmega328(tested), Nano, Micro should work
 * W5100 shield (tested) or other ethernet module
