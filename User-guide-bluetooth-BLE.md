@@ -1,6 +1,6 @@
 
 ## Bluetooth gateway
-### Receiving signal from BLE devices (HM-10 module is needed)
+### Receiving signal from beacons BLE devices (HM-10 module is needed)
 
 Subscribe to the base topic "home" with mosquitto:
 
@@ -25,4 +25,6 @@ If beacons are detected the gateway will publish to MQTT (beacons must not be pa
 `home/BTtoMQTT/63F9FE29FBC2 -085`
 
 The topic after home/BTtoMQTT/ is the MAC adress of the bluetooth low energy beacon, the value is the RSSI signal, this RSSI signal enables you to deduct the distance of the device.
+
+Note that you can find apps to simulate beacons like [Beacon simulator](https://play.google.com/store/apps/details?id=net.alea.beaconsimulator&hl=fr)
 
