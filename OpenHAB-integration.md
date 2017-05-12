@@ -1,12 +1,16 @@
 The integration has to be done in the sitemap and the item file.
 On the sitemap file just add a normal switch like below :
 Switch item=PlugSwitch1
+Switch item=IRtest
 
 On the item file we will precise how OpenHAB will link the switch to the mqtt subject, the following text must be in one line :
 `Switch PlugSwitch1  "Test"  {mqtt=">[broker: home/MQTTto433:command:ON:1312081],`
 `>[broker:home/MQTTto433:command:OFF:1312084],`
 `<[broker: home/433toMQTT:state:ON:1312081],`
 `<[broker: home/433toMQTT:state:OFF:1312084]", autoupdate="false"}`
+
+`Switch IRtest				"IR"				<light>	(GF_JA,Plugsm)					{mqtt=">[broker:home/commands/IR_GC:command:ON:38000,1,1,171,171,21,64,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,64,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,21,21,21,21,21,21,64,21,21,21,21,21,21,21,21,21,64,21,64,21,64,21,21,21,64,21,64,21,64,21,64,21,1114]"}`
+
 
 Where broker is the name of your broker defined in your openhab config file.
 
