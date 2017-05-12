@@ -2,6 +2,8 @@
 ## Bluetooth gateway
 ### Receiving signal from beacons BLE devices (HM-10 module is needed)
 
+The BT gateway enables to detect BLE beacons and their signal strength, the BLE beacons must not be paired with other devices so as to be seen by the gateway.
+
 Subscribe to the base topic "home" with mosquitto:
 
 `    sudo mosquitto_sub -t home/# -v`
