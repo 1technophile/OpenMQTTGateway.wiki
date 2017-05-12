@@ -35,3 +35,5 @@ Other resources
 >[Decrease memory usage for Arduino](../wiki/Decreasing-Gateway-SRAM-usage-for-arduino-AVR-boards)
 
 >[Code samples](../wiki/Code-samples)
+
+>[Improving RF range](../wiki/Improving-your-RF-gateway-range)
