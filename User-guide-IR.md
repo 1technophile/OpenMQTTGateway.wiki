@@ -87,3 +87,7 @@ IR sending support two advanced parameters; bits length and repeat number (sony 
 The example below will send the following advanced parameters bits: 14 and repeat:4 times for a sony protocol:
 
 `sudo mosquitto_pub -t home/commands/IR_Sony/BITS_14/RPT_4 -m 551534655`
+
+### Repeat the IR signal OpenMQTTGateway receive
+So as to repeat the IR signal received by the gateway once set the following parameter to true in user_config.h
+`#define repeatIRwMQTT true`
