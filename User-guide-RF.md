@@ -34,13 +34,18 @@ Arduino IDE serial data received when receiving data by 433Mhz
 
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_serial2.jpg)
 
-For RF if you want to use a different RCswitch protocol put inside your topic 433_2, 2 representing the protocol you want to use.
+### Send data by MQTT with advanced RF parameters
 
-For RF if you want to use a pulselength 315 put inside your topic PLSL_315
+RF sending support three advanced parameters; bits length, RF protocol and RF pulselength
+if you want to use a different RCswitch protocol put inside your topic 433_2, 2 representing the protocol you want to use.
+
+if you want to use a pulselength 315 put inside your topic PLSL_315
+
+if you want to use a bits number different than 24 put inside your topic RFBITS_25 for example
 
 Example:
-`mosquitto_pub -t home/commands/PLSL_315/433_4 -m 1315156`
-will make RCswitch use the protocol 4 with a pulselength of 315ms
+`mosquitto_pub -t home/commands/PLSL_315/433_4/BITS_25 -m 33151562`
+will make RCswitch use the protocol 4 with a pulselength of 315ms and a bits number of 25
 
 RF supported protocols:
 * 433_1
