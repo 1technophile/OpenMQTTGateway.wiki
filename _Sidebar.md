@@ -14,6 +14,8 @@ Guide
 
 >[Using only RF or only IR or only BLE](../wiki/Using-the-gateway-with-RF-only-or-with-IR-only)
 
+>[Full functions list / Release notes](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit?usp=sharing)
+
 >[Troubleshooting](../wiki/Troubleshooting)
 
 Home automation integration
