@@ -16,6 +16,12 @@ And press your IR remote control in front of the receiver led you should see the
 
 `home/IRtoMQTT 875849879`
 
+To receive raw data you need first to modify the library pubsubclient.h by replacing 
+`#define MQTT_MAX_PACKET_SIZE 128`
+by
+`#define MQTT_MAX_PACKET_SIZE 512`
+To enable sending larger MQTT packet.
+
 To know the name of the protocol corresponding to the number X (X=7 in our case), go to IRRemote header file definition and go to the protocol number X, RC5 = 1, RC6 = 2...
 [For ESP8266](https://github.com/markszabo/IRremoteESP8266/blob/master/IRremoteESP8266.h)
 [For Arduino](https://github.com/z3t0/Arduino-IRremote/blob/master/IRremote.h)
@@ -26,7 +32,7 @@ Unknown protocols are filtered by default, if you want to see the unknown protoc
 
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_serial3.jpg)
 
-You can take this code and try to reproduce it with the gateway.
+You can take this code and try to reproduce it with the gateway either by using [decimal value](#send-data-by-mqtt-to-convert-it-on-ir-signal) or the [raw value](#Send raw IR data by MQTT).
 
 ### Send data by MQTT to convert it on IR signal 
 With the IR gateway you need to put on the topic the protocol you want to use to send the signal, the different protocols implemented are the following, the MQTT keyword to include is between "":
@@ -71,7 +77,7 @@ NOTE: on arduino most of the protocols are not enable per default due to memory 
 First you need to modify the library pubsubclient.h by replacing 
 `#define MQTT_MAX_PACKET_SIZE 128`
 by
-`#define MQTT_MAX_PACKET_SIZE 256`
+`#define MQTT_MAX_PACKET_SIZE 512`
 To enable sending larger MQTT packet.
 
 The website https://irdb.globalcache.com/ contains an important database of IR codes of various devices brand. By registering and asking the code you will receive a code as the example below:
@@ -93,7 +99,11 @@ The example below will send the following advanced parameters bits: 14 and repea
 `sudo mosquitto_pub -t home/commands/IR_Sony/IRBITS_14/RPT_4 -m 551534655`
 
 ### Send raw IR data by MQTT
-1) change the mqtt packet size to 512, [this site](https://mothereff.in/byte-counter) enable to count the byte of the list you are passing to the gateway 
+1) First you need to modify the library pubsubclient.h by replacing 
+`#define MQTT_MAX_PACKET_SIZE 128`
+by
+`#define MQTT_MAX_PACKET_SIZE 512`
+To enable sending larger MQTT packet.
 
 2) Enable IR_Raw for arduino by uncommenting the line 129 in user_config.h
 ` #define IR_Raw`
