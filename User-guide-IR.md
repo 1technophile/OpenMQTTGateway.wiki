@@ -88,6 +88,16 @@ The example below will send the following advanced parameters bits: 14 and repea
 
 `sudo mosquitto_pub -t home/commands/IR_Sony/IRBITS_14/RPT_4 -m 551534655`
 
+### Send raw IR data by MQTT
+1) change the mqtt packet size to 512, [this site](https://mothereff.in/byte-counter) enable to count the byte of the list you are passing to the gateway 
+
+2) Enable IR_Raw for arduino by uncommenting the line 129 in user_config.h
+` #define IR_Raw`
+If you are using the uno you will have to comment other gateway like ZgatewayBT(l60) or ZgatewayIR(l61) to keep enough memory
+
+3) publish your code like below
+`mosquitto_pub -t home/commands/IR_Raw -m "8950,4400,600,1650,600,600,550,600,550,550,600,550,550,600,550,600,550,600,550,550,600,1700,550,1650,600,1650,600,1650,600,1650,600,1650,600,1700,550,1700,550,1700,550,600,550,600,550,600,550,550,600,550,550,600,550,600,550,600,550,1650,600,1650,600,1650,600,1650,600,1700,550,1700,550,1700,600,1650,600,550,550,600,550,600,550,600,550,550,600,550,600,550,550,600,550,1650,600,1650,600,1700,550,1700,550,1700,600,1650,600"`
+
 ### Repeat the IR signal OpenMQTTGateway receive
 So as to repeat the IR signal received by the gateway once set the following parameter to true in user_config.h
 `#define repeatIRwMQTT true`
