@@ -105,7 +105,7 @@ by
 `#define MQTT_MAX_PACKET_SIZE 512`
 To enable sending larger MQTT packet.
 
-2) Enable IR_Raw for arduino by uncommenting the line 129 in user_config.h
+2) If you use an arduino enable IR_Raw by uncommenting the line 129 in user_config.h
 ` #define IR_Raw`
 If you are using the uno you will have to comment other gateway like ZgatewayBT(l60) or ZgatewayIR(l61) to keep enough memory
 
