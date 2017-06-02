@@ -8,9 +8,13 @@ If you already subscribed to
 `mosquitto_sub -t home/# -v`
 And press your IR remote control in front of the receiver led you should see the following messages for example:
 
-`home/sensors/ir 875849879 `
+`home/IRtoMQTT/protocol 7`
 
-`home/IRtoMQTTAdvanced Value 875849879 Bit 32 Protocol 7`
+`home/IRtoMQTT/bits 32`
+
+`home/IRtoMQTT/raw 4500,4500,600,600,550,600,550,1700,600,1700,550,600,600,1700,600,600,600,550,600,600,600,600,600,1700,550,1700,600,600,600,1700,600,600,600,600,550,650,550,1700,600,1700,550,600,600,1700,550,600,600,600,550,600,550,1700,600,600,550,650,600,1700,600,600,550,1700,600,1700,550,1700,550`
+
+`home/IRtoMQTT 875849879`
 
 To know the name of the protocol corresponding to the number X (X=7 in our case), go to IRRemote header file definition and go to the protocol number X, RC5 = 1, RC6 = 2...
 [For ESP8266](https://github.com/markszabo/IRremoteESP8266/blob/master/IRremoteESP8266.h)
