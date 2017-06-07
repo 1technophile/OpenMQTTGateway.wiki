@@ -6,7 +6,7 @@
 * power on/off 551489775
 
 **Samsung TV UA46D7000LMXXY** (use IR_SAMSUNG) thanks from craigcarps from HA forum
-* Power on/off 772793023
+* Power on/off 3772793023
 
 **Samsung Blueray / Surround Sound System HT-6550WM** (use IR_SAMSUNG) thanks from craigcarps from HA forum
 * Power on/off 3268051071
