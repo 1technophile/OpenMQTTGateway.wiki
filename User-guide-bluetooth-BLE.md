@@ -30,3 +30,6 @@ The topic after home/BTtoMQTT/ is the MAC adress of the bluetooth low energy bea
 
 Note that you can find apps to simulate beacons and do some tests like [Beacon simulator](https://play.google.com/store/apps/details?id=net.alea.beaconsimulator&hl=fr)
 
+Tested version of HM10 firmware V545, V549
+To check your hm10 firmware version upload a serial sketch to the nodemcu (this will enable to talk directly to the hm10) and launch the command:
+AT+VERR?
