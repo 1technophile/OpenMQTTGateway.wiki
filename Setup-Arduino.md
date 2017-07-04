@@ -20,6 +20,8 @@ Software
 * Arduino IDE 1.8.1 or higher with board manager Arduino AVR boards 1.6.17 or higher
 * An MQTT broker (like mosquitto)
 
+For the libraries take the version linked into [Libraries folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/libraries)
+
 ## Hardware setup
 
 Connect data pin:
