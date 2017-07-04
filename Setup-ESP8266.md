@@ -18,6 +18,7 @@ Software
 * ESP8266WiFi library
 * Arduino IDE 1.8.1 or higher with board manager esp8266 2.3.0 or higher
 * An MQTT broker (like mosquitto)
+For the libraries take the version linked into [Libraries folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/libraries)
 
 ### Hardware setup
 Connect data pin:
