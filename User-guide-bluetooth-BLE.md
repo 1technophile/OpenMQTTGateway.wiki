@@ -30,6 +30,8 @@ The topic after home/BTtoMQTT/ is the MAC adress of the bluetooth low energy bea
 
 Note that you can find apps to simulate beacons and do some tests like [Beacon simulator](https://play.google.com/store/apps/details?id=net.alea.beaconsimulator&hl=fr)
 
+IOS version >=10 devices advertise without an extra app a mac adress, nevertheless this adress [changes randomly](../issues/71) and cannot be used for presence detection. You must install an app to advertise a fixed MAC adress.
+
 Tested version of HM10 firmware V545, V549
 To check your hm10 firmware version upload a serial sketch to the nodemcu (this will enable to talk directly to the hm10) and launch the command:
 AT+VERR?
