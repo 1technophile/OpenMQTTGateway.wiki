@@ -28,7 +28,7 @@ If beacons are detected the gateway will publish to MQTT (beacons must not be pa
 
 The topic after home/BTtoMQTT/ is the MAC adress of the bluetooth low energy beacon, the value is the RSSI signal, this RSSI signal enables you to deduct the distance of the device.
 
-Note that you can find apps to simulate beacons and do some tests like [Beacon simulator](https://play.google.com/store/apps/details?id=net.alea.beaconsimulator&hl=fr)
+Note that you can find apps to simulate beacons and do some tests like [Beacon simulator](https://play.google.com/store/apps/details?id=net.alea.beaconsimulator)
 
 IOS version >=10 devices advertise without an extra app a mac adress, nevertheless this adress [changes randomly](../issues/71) and cannot be used for presence detection. You must install an app to advertise a fixed MAC adress.
 
