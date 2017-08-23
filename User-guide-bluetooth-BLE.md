@@ -1,6 +1,6 @@
 
 ## Bluetooth gateway
-### Receiving signal from beacons BLE devices (HM-10 module is needed)
+### Receiving signal from beacons BLE devices (HM-10 or 11 module is needed, set it in user_config.h)
 
 The BT gateway enables to detect BLE beacons and their signal strength, the BLE beacons must not be paired with other devices so as to be seen by the gateway.
 
