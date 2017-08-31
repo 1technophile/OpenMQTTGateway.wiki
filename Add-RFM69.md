@@ -13,8 +13,8 @@ For the libraries take the version linked into [Libraries folder](https://github
 
 ### Hardware setup
 Connect the following pinspin:
-* RFM69_NSS      D1   // GPIO5/HCS/D1
-* RFM69_DIO0     D8   // GPIO15/D8
+* RFM69_NSS      D1   // GPIO5
+* RFM69_DIO0     D8   // GPIO15
 * RFM69_SCK      D5   // GPIO14
 * RFM69_MOSI     D7   // GPIO13
 * RFM69_MISO     D6   // GPIO12
