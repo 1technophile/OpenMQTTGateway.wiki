@@ -2,7 +2,13 @@ Setup the gateway
 
 >[Arduino](../wiki/Setup-Arduino)
 
->[ESP8266](../wiki/Setup-ESP8266)
+>ESP8266
+
+>>[Setup-RF-IR-BLE](../wiki/Setup-ESP8266)
+
+>>[Setup-I2C](../wiki/Setup-I2C)
+
+>>[Setup-RFM69](../wiki/Setup-RFM69)
 
 Guide
 
@@ -11,6 +17,10 @@ Guide
 >[User guide IR](../wiki/User-guide-IR)
 
 >[User guide BLE](../wiki/User-guide-bluetooth-BLE)
+
+>[User guide RFM69](../wiki/User-guide-bluetooth-RFM69)
+
+>[User guide RF2](../wiki/User-guide-RF2)
 
 >[Using only RF or only IR or only BLE](../wiki/Using-the-gateway-with-RF-only-or-with-IR-only)
 
