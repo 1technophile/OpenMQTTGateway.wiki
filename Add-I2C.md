@@ -16,11 +16,17 @@ For the libraries take the version linked into [Libraries folder](https://github
 Connect the following pins:
 
 `BH1750 ------> Arduino Uno ----------> ESP8266`
+
 `==============================================`
+
 `Vcc ---------> 5V -------------------> Vu (5V)`
+
 `GND ---------> GND ------------------> GND`
+
 `SCL ---------> Pin A5 ---------------> D1`
+
 `SDA ---------> Pin A4 ---------------> D2`
+
 `ADD ---------> N/C (Not Connected) --> N/C (Not Connected)`
 
 
