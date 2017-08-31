@@ -15,7 +15,7 @@ For the libraries take the version linked into [Libraries folder](https://github
 ### Hardware setup
 Connect the following pins:
 
-`BH1750 ------> Arduino Uno ----------> ESP8266`
+`BH1750/BME280 ------> Arduino Uno ----------> ESP8266`
 
 `==============================================`
 
