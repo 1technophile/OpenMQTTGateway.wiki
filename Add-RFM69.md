@@ -32,3 +32,5 @@ Uncomment the wiring for RFM69
 `//#define RFM69_Wiring`
 
 in user_config.h
+
+Remove from the RFM69 library folder the file RFM69_OTA.cpp and RFM69_OTA.h
