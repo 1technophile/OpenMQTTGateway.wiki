@@ -1,0 +1,35 @@
+## ESP8266
+### Prerequisites
+
+If you previously setup your gateway following this [schema](https://github.com/1technophile/OpenMQTTGateway/wiki/Setup-ESP8266) you need to modify your wiring following the schema below
+
+Hardware
+* BME280 module or/and BH1750
+* antenna
+
+Software
+* SparkFunBME280 library
+
+For the libraries take the version linked into [Libraries folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/libraries)
+
+### Hardware setup
+Connect the following pins:
+
+   BH1750 ------> Arduino Uno ----------> ESP8266
+   ==============================================
+   Vcc ---------> 5V -------------------> Vu (5V)
+   GND ---------> GND ------------------> GND
+   SCL ---------> Pin A5 ---------------> D1
+   SDA ---------> Pin A4 ---------------> D2
+   ADD ---------> N/C (Not Connected) --> N/C (Not Connected)
+
+![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_IR_RF_I2C.png)
+
+
+### Software setup
+
+Uncomment the wiring for I2C wiring and comment the other wiring
+
+`//#define I2C_Wiring`
+
+in user_config.h
