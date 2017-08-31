@@ -15,15 +15,15 @@ For the libraries take the version linked into [Libraries folder](https://github
 ### Hardware setup
 Connect the following pins:
 
-   BH1750 ------> Arduino Uno ----------> ESP8266
-   ==============================================
-   Vcc ---------> 5V -------------------> Vu (5V)
-   GND ---------> GND ------------------> GND
-   SCL ---------> Pin A5 ---------------> D1
-   SDA ---------> Pin A4 ---------------> D2
-   ADD ---------> N/C (Not Connected) --> N/C (Not Connected)
+`   BH1750 ------> Arduino Uno ----------> ESP8266`
+   `==============================================`
+   `Vcc ---------> 5V -------------------> Vu (5V)`
+   `GND ---------> GND ------------------> GND`
+   `SCL ---------> Pin A5 ---------------> D1`
+   `SDA ---------> Pin A4 ---------------> D2`
+   `ADD ---------> N/C (Not Connected) --> N/C (Not Connected)`
 
-![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_IR_RF_I2C.png)
+![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_Arduino_IR_RF_I2C.png)
 
 
 ### Software setup
