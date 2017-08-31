@@ -6,9 +6,9 @@ Setup the gateway
 
 >>[Setup-RF-IR-BLE](../wiki/Setup-ESP8266)
 
->>[Setup-I2C](../wiki/Setup-I2C)
+>>[Add-I2C](../wiki/Setup-I2C)
 
->>[Setup-RFM69](../wiki/Setup-RFM69)
+>>[Add-RFM69](../wiki/Setup-RFM69)
 
 Guide
 
