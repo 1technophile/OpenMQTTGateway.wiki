@@ -23,3 +23,9 @@ Connect the following pinspin:
 3v3 pin to 3v3 supply and ground to the ground ...
 
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_IR_RF_RFM69.png)
+
+
+### Software setup
+
+Uncomment the wiring for RFM69
+`//#define RFM69_Wiring`
