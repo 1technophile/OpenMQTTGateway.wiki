@@ -28,4 +28,7 @@ Connect the following pinspin:
 ### Software setup
 
 Uncomment the wiring for RFM69
+
 `//#define RFM69_Wiring`
+
+in user_config.h
