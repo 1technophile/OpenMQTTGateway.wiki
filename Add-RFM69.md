@@ -1,6 +1,7 @@
 ## ESP8266
 ### Prerequisites
-Note: Gateways can be used separately.
+
+If you previously setup your gateway following this [schema](https://github.com/1technophile/OpenMQTTGateway/wiki/Setup-ESP8266) you need to modify your wiring following the schema below
 
 Hardware
 * RFM69 module
