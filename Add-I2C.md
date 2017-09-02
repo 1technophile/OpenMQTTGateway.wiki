@@ -39,6 +39,6 @@ Uncomment the wiring for I2C wiring and comment the other wiring
 
 `#define I2C_Wiring`
 
-`//#define I2C_Wiring`
+`//#define Classic_Wiring`
 
 in user_config.h
