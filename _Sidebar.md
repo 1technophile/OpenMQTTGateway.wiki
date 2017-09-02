@@ -20,7 +20,7 @@ Guide
 
 >[User guide BLE](../wiki/User-guide-bluetooth-BLE)
 
->[User guide RFM69](../wiki/User-guide-bluetooth-RFM69)
+>[User guide RFM69](../wiki/User-guide-RFM69)
 
 >[User guide RF2](../wiki/User-guide-RF2)
 
