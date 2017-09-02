@@ -5,7 +5,7 @@ If you previously setup your gateway following this [schema](https://github.com/
 
 Hardware
 * RFM69 module
-* antenna
+* antenna (compulsory)
 
 Software
 * RFM69 library
@@ -29,10 +29,12 @@ Connect the following pinspin:
 
 Uncomment the wiring for RFM69
 
-`//#define RFM69_Wiring`
+`#define RFM69_Wiring`
+
+`//#define Classic_Wiring`
 
 And comment the others wiring.
 
 in user_config.h
 
-Remove from the RFM69 library folder the file RFM69_OTA.cpp and RFM69_OTA.h
+**Remove from the RFM69 library folder the file RFM69_OTA.cpp and RFM69_OTA.h**
