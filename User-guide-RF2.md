@@ -5,12 +5,15 @@ Receiving RF codes with the KAKU protocol is not supported by the gateway, so as
 https://github.com/1technophile/NewRemoteSwitch
 
 Once you get the infos publish the parameters with mqtt like that for off:
+
 `sudo mosquitto_pub -t home/commands/MQTTtoRF2/CODE_8233243/UNIT_0/PERIOD_272 -m 0`
+
 for on:
+
 `sudo mosquitto_pub -t home/commands/MQTTtoRF2/CODE_8233243/UNIT_0/PERIOD_272 -m 1`
 
 You can specify different parameters in the subject:
-CODE_ this is the code of your devices
-PERIOD_ pulselength of your devices signal
-UNIT_ unit number (example plug switch number)
-The payload 1 or 0 correspond respectively to ON and OFF signal
+* CODE_ this is the code of your devices
+* PERIOD_ pulselength of your devices signal
+* UNIT_ unit number (example plug switch number)
+* The payload 1 or 0 correspond respectively to ON and OFF signal
