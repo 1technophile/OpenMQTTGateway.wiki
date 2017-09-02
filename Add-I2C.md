@@ -29,6 +29,7 @@ Connect the following pins:
 
 `ADD ---------> N/C (Not Connected) --> N/C (Not Connected)`
 
+Before connecting check the voltage that your sensor can accept (5V or 3,3V) and connect it to the corresponding power supply pin
 
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_Arduino_IR_RF_I2C.png)
 
