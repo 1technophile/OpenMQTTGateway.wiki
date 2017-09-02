@@ -35,6 +35,8 @@ Ground pins of the emitters, the receivers and HM 10 to the ground of the supply
 
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_IR_RF_BT.png)
 
+The IR setup can work with bc547 and a 4x3 LED-Matrix.
+
 ### Software setup
 Download the code with all the files and put them on a folder named OpenMQTTGateway. Open the file OpenMQTTGateway.ino
 
