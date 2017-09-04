@@ -2,7 +2,7 @@ Setup the gateway
 
 >Arduino
 
->>[Setup-RF-IR-BLE](../wiki/Setup-Arduino)
+>>[Basic Setup RF-IR-BLE](../wiki/Setup-Arduino)
 
 >ESP8266
 
