@@ -18,13 +18,13 @@ For the libraries take the version linked into [Libraries folder](https://github
 ### Hardware setup
 Connect the following pins:
 
-`BH1750/BME280 --> Arduino Uno ----------> ESP8266
-=================================================
-Vcc ------------> 5V -------------------> Vu (5V)
-GND ------------> GND ------------------> GND
-SCL ------------> Pin A5 ---------------> D1
-SDA ------------> Pin A4 ---------------> D2
-ADD ------------> N/C (Not Connected) --> N/C (Not Connected)`
+`BH1750/BME280 --> Arduino Uno ----------> ESP8266`
+`=================================================`
+`Vcc ------------> 5V -------------------> Vu (5V)`
+`GND ------------> GND ------------------> GND`
+`SCL ------------> Pin A5 ---------------> D1`
+`SDA ------------> Pin A4 ---------------> D2`
+`ADD ------------> N/C (Not Connected) --> N/C (Not Connected)`
 
 Before connecting check the voltage that your sensor can accept (5V or 3,3V) and connect it to the corresponding power supply pin
 
