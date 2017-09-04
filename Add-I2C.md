@@ -3,11 +3,12 @@
 
 If you previously setup your gateway following this [schema](https://github.com/1technophile/OpenMQTTGateway/wiki/Setup-ESP8266) you need to modify your wiring following the schema below
 
-Hardware
-* BME280 module or/and BH1750
+Supported Hardware Modules
+* BME280 module for Measuring Temperature, Humidity and Pressure
+* BH1750 module for Measuring Light / Ambience
 * antenna
 
-Software
+Additional Software
 * SparkFunBME280 library
 
 For the libraries take the version linked into [Libraries folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/libraries)
