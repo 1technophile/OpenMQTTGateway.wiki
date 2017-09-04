@@ -27,19 +27,9 @@ For the libraries take the version linked into [Libraries folder](https://github
 |-|:-:|:-:|
 |IR Receive Module|D4|-|
 |IR Send Module|-|D5|
-|RF (433Mhz) Receive Module|-|D1|
-|RF (433Mhz) Send Module|D2|-|
+|RF (433Mhz) Receive Module|D1|-|
+|RF (433Mhz) Send Module|-|D2|
 |Bluetooth Module|D6|D7|
-
-
-
-Connect data pin:
-* IR_RECEIVER_PIN to pin D4
-* IR_EMITTER_PIN to pin D5
-* RF_EMITTER_PIN to pin D2
-* RF_RECEIVER_PIN to pin D1
-* HM 10 RX PIN to pin D6
-* HM 10 TX PIN to pin D7
 
 Vcc pin of the emitters, the receivers and HM 10 to a 5V supply source
 Ground pins of the emitters, the receivers and HM 10 to the ground of the supply source.
