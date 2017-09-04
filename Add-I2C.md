@@ -17,12 +17,12 @@ For the libraries take the version linked into [Libraries folder](https://github
 ### Hardware setup
 Connect the following pins:
 
-|I2C Module|Arduino Uno|ESP8266|
+|I2C Module|NodeMCU / ESP8266|Arduino Uno|
 |:-:|:-:|:-:|
-|Vcc|5V|Vu (5V)|
+|Vcc|Vu (5V)|5V|
 |GND|GND|GND|
-|SCL|Pin A5|D1|
-|SDA|Pin A4|D2|
+|SCL|D1|A5|
+|SDA|D2|A4|
 |ADD|N/C (Not Connected)|N/C (Not Connected)|
 
 
