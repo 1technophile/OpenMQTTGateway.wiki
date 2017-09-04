@@ -24,7 +24,6 @@ For the libraries take the version linked into [Libraries folder](https://github
 |GND|GND|-|
 |3v3|3v3|-|
 
-3v3 pin to 3v3 supply and ground to the ground ...
 
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_IR_RF_RFM69.png)
 
