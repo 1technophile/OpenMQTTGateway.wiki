@@ -13,6 +13,18 @@ Software
 For the libraries take the version linked into [Libraries folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/libraries)
 
 ### Hardware setup
+
+|RFM69 Module|NodeMCU / ESP8266|GPIO|
+|:-:|:-:|:-:|
+|NSS|D1|GPIO5|
+|DIO0|D8|GPIO15|
+|SCK|D5|GPIO14|
+|MOSI|D7|GPIO13|
+|MISO|D6|GPIO12|
+|GND|GND|-|
+|3v3|3v3|-|
+
+
 Connect the following pinspin:
 * RFM69_NSS      D1   // GPIO5
 * RFM69_DIO0     D8   // GPIO15
