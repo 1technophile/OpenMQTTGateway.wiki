@@ -5,13 +5,12 @@ If you previously setup your gateway following this [schema](https://github.com/
 
 
 Supported Hardware Modules
-* BME280 module for Measuring Temperature, Humidity and Pressure
-* BH1750 module for Measuring Light / Ambience
-* antenna
 
+|I2C Module Model|What is it for?|Where to get (examples)|Additional Library|
+|-|-|-|-|
+|BME280|Measuring Temperature, Humidity and Pressure|[Aliexpress](https://https://www.aliexpress.com/item/Breakout-Temperature-Humidity-Barometric-Pressure-BME280-Digital-Sensor-Module/32661117200.html), [Adafruit](https://www.adafruit.com/product/2652), [Sparkfun](https://www.sparkfun.com/products/13676)|[SparkFun BME280 library](https://github.com/sparkfun/SparkFun_BME280_Arduino_Library)|
+|BH1750|Measuring Light / Ambience|[Aliexpress](https://www.aliexpress.com/item/Free-Shipping-GY-302-BH1750-BH1750FVI-light-intensity-illumination-module-3V-5V-We-are-the-manufacturer/32573965506.html)|
 
-Additional Software
-* SparkFunBME280 library
 
 For the libraries take the version linked into [Libraries folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/libraries)
 
@@ -19,7 +18,7 @@ For the libraries take the version linked into [Libraries folder](https://github
 Connect the following pins:
 
 |I2C Module|Arduino Uno|ESP8266|
-|:----------:|:-----------:|:-------:|
+|:-:|:-:|:-:|
 |Vcc|5V|Vu (5V)|
 |GND|GND|GND|
 |SCL|Pin A5|D1|
