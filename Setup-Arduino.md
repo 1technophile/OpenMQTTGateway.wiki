@@ -24,6 +24,16 @@ For the libraries take the version linked into [Libraries folder](https://github
 
 ## Hardware setup
 
+|Module Pin|Arduino RX Pin|Arduino TX Pin|
+|-|:-:|:-:|
+|IR Module|D2|D9|
+|RF (433Mhz) Module|D4|D3|
+|Bluetooth Module|D6|D5|
+
+
+
+
+
 Connect data pin:
 * IR_RECEIVER_PIN to pin D2
 * IR_EMITTER_PIN to pin D9
