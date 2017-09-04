@@ -25,8 +25,10 @@ For the libraries take the version linked into [Libraries folder](https://github
 
 |Module Pin|NodeMCU / ESP8266 RX Pin|NodeMCU / ESP8266 TX Pin|
 |-|:-:|:-:|
-|IR Module|D4|D5|
-|RF (433Mhz) Module|D2|D1|
+|IR Receive Module|D4|-|
+|IR Send Module|-|D5|
+|RF (433Mhz) Receive Module|-|D1|
+|RF (433Mhz) Send Module|D2|-|
 |Bluetooth Module|D6|D7|
 
 
