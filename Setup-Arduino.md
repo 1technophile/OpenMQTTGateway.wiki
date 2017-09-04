@@ -32,17 +32,6 @@ For the libraries take the version linked into [Libraries folder](https://github
 |RF (433Mhz) Send Module|D4|-|
 |Bluetooth Module|D6|D5|
 
-
-
-
-Connect data pin:
-* IR_RECEIVER_PIN to pin D2
-* IR_EMITTER_PIN to pin D9
-* RF_EMITTER_PIN to pin D4
-* RF_RECEIVER_PIN to pin D3
-* HM 10 RX PIN to pin D6
-* HM 10 TX PIN to pin D5
-
 Vcc pin of the emitters, HM-10 and the receivers to a 5V supply source Ground pins of the emitters and the receivers to the ground of the supply source.
 
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_Arduino_IR_RF_BT.png)
