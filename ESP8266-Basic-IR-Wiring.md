@@ -1,0 +1,1 @@
+![Baseconfig_IR](https://github.com/1technophile/OpenMQTTGateway/blob/master/img_v0.4-beta/OpenMQTTgateway_Baseconfig_IR.png)
