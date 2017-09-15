@@ -1,4 +1,4 @@
-## ESP8266 Addon ESP8266 Bluetooth
+## Addon ESP8266 - HM10 Bluetooth Module
 ### Prerequisites
 Note: Gateways can be used separately.
 
