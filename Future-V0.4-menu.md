@@ -10,7 +10,7 @@ Setup the gateway
 
 >>[Addon RF Send and Receive Module](../wiki/Addon-ESP8266-RF-Send-and-Receive)
 
->>[Add I2C Modules](../wiki/Add-I2C-Modules)
+>>[Addon I2C-Bus Modules](../wiki/Addon-ESP8266-I2C-Modules)
 
 >>[Add RFM69 Module](../wiki/Add-RFM69-Module)
 
