@@ -20,4 +20,4 @@ Required Modules or this Addon:
 Vcc pin of the ESP8266, the RF Emitter and RF Receiver to a 5V supply source
 Ground pins of the ESP8266, the RF Emitter and RF Receiver to the ground of the supply source.
 
-![Addon_RF](https://github.com/1technophile/OpenMQTTGateway/blob/master/img_v0.4-beta/OpenMQTTgateway_Addon_RF.png)
+![Addon_RF](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_Addon_RF.png)
