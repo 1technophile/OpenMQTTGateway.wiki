@@ -12,6 +12,8 @@ Setup the gateway
 
 >>[Addon I2C-Bus Modules](../wiki/Addon-ESP8266-I2C-Modules)
 
+>>[Addon Bluetooth Module](../wiki/Addon-ESP8266-BT-Module)
+
 >>[Add RFM69 Module](../wiki/Add-RFM69-Module)
 
 Guide
