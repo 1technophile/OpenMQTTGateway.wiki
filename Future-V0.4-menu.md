@@ -6,7 +6,7 @@ Setup the gateway
 
 >ESP8266
 
->>[Basic Setup Wiring IR](../wiki/Setup-ESP8266)
+>>[Basic Setup Wiring IR](../wiki/ESP8266-Basic-IR-Wiring)
 
 >>[Add I2C Modules](../wiki/Add-I2C-Modules)
 
