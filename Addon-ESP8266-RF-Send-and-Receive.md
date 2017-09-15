@@ -1,4 +1,4 @@
-## ESP8266 Addon ESP8266 RF Send and Receive
+## Addon ESP8266 - RF Send and Receive
 ### Prerequisites
 Note: Gateways can be used separately.
 
