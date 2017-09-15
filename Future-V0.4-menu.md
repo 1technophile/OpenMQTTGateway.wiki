@@ -8,7 +8,7 @@ Setup the gateway
 
 >>[Basic Setup Wiring IR](../wiki/ESP8266-Basic-IR-Wiring)
 
->>[Addon RF Send and Receive Module](../wiki/Addon ESP8266 RF Send and Receive)
+>>[Addon RF Send and Receive Module](../wiki/Addon-ESP8266-RF-Send-and-Receive)
 
 >>[Add I2C Modules](../wiki/Add-I2C-Modules)
 
