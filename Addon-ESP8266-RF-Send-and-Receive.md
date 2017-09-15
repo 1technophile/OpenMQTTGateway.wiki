@@ -6,17 +6,16 @@ It is required you have allready build the Basic IR Gateway!
 If you missed that take a look here on the [Main Module](../wiki/ESP8266-Basic-IR-Wiring)
 
 Required Modules or this Addon:
-* RF Gateway: 433Mhz Receiver XD RF 5V and transmitter FS1000A or superheterodyne STX882 & SRX882
+* 433Mhz Receiver XD RF 5V 
+* 433Mhz Transmitter FS1000A
+* or alternative superheterodyne STX882 & SRX882
 
-Software
-* Take a look on the [Main Module](../wiki/ESP8266-Basic-IR-Wiring)
-
-### Hardware setup
+### Hardware setup:
 
 |Module Pin|NodeMCU / ESP8266 RX Pin|NodeMCU / ESP8266 TX Pin|
 |-|:-:|:-:|
 |RF Receive Module|RX|-|
-|RF Send Module|-|D9|
+|RF Send Module|-|D8|
 
 Vcc pin of the ESP8266, the RF Emitter and RF Receiver to a 5V supply source
 Ground pins of the ESP8266, the RF Emitter and RF Receiver to the ground of the supply source.
