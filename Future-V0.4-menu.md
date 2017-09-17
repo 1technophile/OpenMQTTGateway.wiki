@@ -16,7 +16,7 @@ Setup the gateway
 
 >>[Addon DHT Module](../wiki/Addon-ESP8266-DHT-Module)
 
->>[Add RFM69 Module](../wiki/Add-RFM69-Module)
+>>[Addon RFM69 Module](../wiki/Addon-ESP8266-RFM69-Module)
 
 Guide
 
