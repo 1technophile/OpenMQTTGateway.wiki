@@ -5,8 +5,12 @@ Note: Gateways can be used separately.
 It is required you have allready build the Basic IR Gateway!
 If you missed that take a look here on the [Main Module](../wiki/ESP8266-Basic-IR-Wiring)
 
-Required Modules or this Addon:
-* HM 10 Keyes bluetooth module
+### Required Module for this Addon:
+
+|Module|Purpose|Where to Buy (examples)|
+|-|-|-|
+|HM 10 Keyes bluetooth module|Bluetooth|[Aliexpress](https://www.aliexpress.com/item/1PC-HM10-transparent-serial-port-Bluetooth-Bluetooth-4-0-module-with-logic-level-translator-Prevention-Board/32813166196.html)|
+
 
 ### Hardware setup:
 
