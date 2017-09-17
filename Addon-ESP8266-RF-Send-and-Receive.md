@@ -5,9 +5,12 @@ Note: Gateways can be used separately.
 It is required you have allready build the Basic IR Gateway!
 If you missed that take a look here on the [Main Module](../wiki/ESP8266-Basic-IR-Wiring)
 
-Required Modules or this Addon:
-* 433Mhz Receiver XD RF 5V 
-* 433Mhz Transmitter FS1000A
+### Tested Modules for the RF Addon:
+
+|Module|Purpose|Where to Buy (examples)|
+|-|-|-|
+|XD RF 5V|433Mhz Receiver|-|
+|FS1000A|433Mhz Transmitter|-|
 * or alternative superheterodyne STX882 & SRX882
 
 ### Hardware setup:
