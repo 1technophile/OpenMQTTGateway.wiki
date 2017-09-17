@@ -14,6 +14,8 @@ Setup the gateway
 
 >>[Addon Bluetooth Module](../wiki/Addon-ESP8266-BT-Module)
 
+>>[Addon DHT Module](../wiki/Addon-ESP8266-DHT-Module)
+
 >>[Add RFM69 Module](../wiki/Add-RFM69-Module)
 
 Guide
