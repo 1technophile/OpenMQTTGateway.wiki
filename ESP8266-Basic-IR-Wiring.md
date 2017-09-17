@@ -29,7 +29,7 @@ For the libraries take the version linked into [Libraries folder](https://github
 Vcc pin of the ESP8266, the IR Emitter and IR Receiver to a 5V supply source
 Ground pins of the ESP8266, the Transistor and IR Receiver to the ground of the supply source.
 
-![Baseconfig_IR](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_Baseconfig_IR.png)
+![Baseconfig_IR](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_ESP8266_Baseconfig_IR.png)
 
 The IR setup can work with bc547 and a 4x3 LED-Matrix.
 
