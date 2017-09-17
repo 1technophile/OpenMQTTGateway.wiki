@@ -9,7 +9,7 @@ If you missed that take a look here on the [Main Module](../wiki/ESP8266-Basic-I
 
 |Module|Purpose|Where to Buy (examples)|
 |-|-|-|
-|HM 10 Keyes bluetooth module|Bluetooth|[Aliexpress](https://www.banggood.com/fr/KEYES-HM-10-6-Pin-Transparent-BLE-Bluetooth-V4_0-Serial-Port-Module-With-Logic-Level-Translator-p-1023524.html)|
+|HM 10 Keyes bluetooth module|Bluetooth|[Banggood](https://www.banggood.com/fr/KEYES-HM-10-6-Pin-Transparent-BLE-Bluetooth-V4_0-Serial-Port-Module-With-Logic-Level-Translator-p-1023524.html)|
 
 
 ### Hardware setup:
