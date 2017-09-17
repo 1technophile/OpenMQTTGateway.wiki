@@ -10,7 +10,7 @@ Setup the gateway
 
 >>[Addon RF Send and Receive Module](../wiki/Addon-ESP8266-RF-Send-and-Receive)
 
->>[Addon I2C-Bus Modules](../wiki/Addon-ESP8266-I2C-Modules)
+>>[Addon I2C-Bus Modules](../wiki/Addon-ESP8266---I2C-Modules)
 
 >>[Addon Bluetooth Module](../wiki/Addon-ESP8266-BT-Module)
 
