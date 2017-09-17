@@ -5,7 +5,7 @@ Note: Gateways can be used separately.
 It is required you have allready build the Basic IR Gateway!
 If you missed that take a look here on the [Main Module](../wiki/ESP8266-Basic-IR-Wiring)
 
-Tested Modules for the I2C-Bus Addon:
+### Tested Modules for the I2C-Bus Addon:
 
 |Module|Purpose|Where to Buy (examples)|Additional Library|
 |-|-|-|-|
@@ -17,13 +17,13 @@ Tested Modules for the I2C-Bus Addon:
 
 Connect the following pins:
 
-|I2C Module|NodeMCU / ESP8266|Arduino Uno|
-|:-:|:-:|:-:|
-|Vcc|Vu (5V)|5V|
-|GND|GND|GND|
-|SCL|D1|A5|
-|SDA|D2|A4|
-|ADD|N/C (Not Connected)|N/C (Not Connected)|
+|I2C Module|NodeMCU / ESP8266|
+|:-:|:-:|
+|Vcc|Vu (5V)|
+|GND|GND|
+|SCL|D1|
+|SDA|D2|
+|ADD|N/C (Not Connected)|
 
 Before connecting the Power Pins check the voltage that your sensor can accept (5V or 3,3V) and connect it to the corresponding power supply pin
 
