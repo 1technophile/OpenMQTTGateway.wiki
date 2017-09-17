@@ -17,4 +17,4 @@ Required Modules or this Addon:
 Vcc pin of the ESP8266 and the HM10 Module to a 5V supply source
 Ground pins of the ESP8266 and the HM10 Module to the ground of the supply source.
 
-![Addon_RF](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_Addon_BT.png)
+![Addon_RF](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_ESP8266_Addon_BT.png)
