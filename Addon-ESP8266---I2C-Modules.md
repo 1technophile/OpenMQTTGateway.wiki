@@ -28,7 +28,7 @@ Connect the following pins:
 Before connecting the Power Pins check the voltage that your sensor can accept (5V or 3,3V) and connect it to the corresponding power supply pin
 
 
-![Addon_I2C-Bus](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_Addon_I2C.png)
+![Addon_I2C-Bus](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_ESP8266_Addon_I2C.png)
 
 
 ### Software setup
