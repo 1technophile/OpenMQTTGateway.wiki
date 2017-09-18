@@ -1,11 +1,8 @@
-## Addon ESP8266 - RFM69
+## ESP8266 - RFM69 Module
 ### Prerequisites
-Note: Gateways can be used separately.
+Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overview-ESP8266) for a quick overview about all Modules and possible Combinations.
 
-It is required you have allready build the Basic IR Gateway!
-If you missed that take a look here on the [Main Module](../wiki/ESP8266-Basic-IR-Wiring)
-
-### Tested Module for the RFM Addon:
+### Tested Module for the RFM69 Addon:
 
 |Module|Purpose|Where to Buy (examples)|Additional Library|
 |-|-|-|-|
