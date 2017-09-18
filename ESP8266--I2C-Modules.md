@@ -1,4 +1,4 @@
-## Addon ESP8266 I2C-Bus Modules
+## ESP8266 I2C-Bus Modules
 ### Prerequisites
 Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overview-ESP8266) for a quick overview about all Modules and possible Combinations. 
 
