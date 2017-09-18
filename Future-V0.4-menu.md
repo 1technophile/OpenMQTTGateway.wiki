@@ -6,17 +6,17 @@ Setup the gateway
 
 >ESP8266
 
->>[Basic Setup Wiring IR](../wiki/ESP8266-Basic-IR-Wiring)
+>>[IR Send and Receive](../wiki/ESP8266-IR-Send-and-Receive)
 
->>[Addon RF Send and Receive Module](../wiki/Addon-ESP8266-RF-Send-and-Receive)
+>>[RF Send and Receive](../wiki/ESP8266-RF-Send-and-Receive)
 
->>[Addon I2C-Bus Modules](../wiki/Addon-ESP8266---I2C-Modules)
+>>[I2C-Bus Modules](../wiki/ESP8266-I2C-Modules)
 
->>[Addon Bluetooth Module](../wiki/Addon-ESP8266-BT-Module)
+>>[Bluetooth Module](../wiki/ESP8266-BT-Module)
 
->>[Addon DHT Module](../wiki/Addon-ESP8266-DHT-Module)
+>>[DHT Module](../wiki/ESP8266-DHT-Module)
 
->>[Addon RFM69 Module](../wiki/Addon-ESP8266-RFM69-Module)
+>>[RFM69 Module](../wiki/ESP8266-RFM69-Module)
 
 Guide
 
