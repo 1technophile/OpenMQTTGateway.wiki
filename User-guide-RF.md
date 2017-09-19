@@ -47,7 +47,7 @@ if you want to use a pulselength 315 put inside your topic PLSL_315
 if you want to use a bits number different than 24 put inside your topic RFBITS_25 for example
 
 Example:
-`mosquitto_pub -t home/commands/PLSL_315/433_4/BITS_25 -m 33151562`
+`mosquitto_pub -t home/commands/PLSL_315/433_4/RFBITS_25 -m 33151562`
 will make RCswitch use the protocol 4 with a pulselength of 315ms and a bits number of 25
 
 RF supported protocols:
