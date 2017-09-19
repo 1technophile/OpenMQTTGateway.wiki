@@ -22,5 +22,6 @@
 
 #### Combination B:
 
+[![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_ESP8266_mini_IR.png)](../wiki/ESP8266-IR-Send-and-Receive)
 [![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_ESP8266_mini_RFM69.png)](../wiki/ESP8266-RFM69-Module)
 
