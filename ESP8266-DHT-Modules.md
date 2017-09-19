@@ -1,4 +1,6 @@
 ## ESP8266 DHT Modules
+![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_ESP8266_mini_DHT.png)
+
 ### Prerequisites
 Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overview-ESP8266) for a quick overview about all Modules and possible Combinations. 
 
