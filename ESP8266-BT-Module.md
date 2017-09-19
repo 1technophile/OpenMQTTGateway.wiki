@@ -1,4 +1,6 @@
 ## ESP8266 - HM10 Bluetooth Module
+![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_ESP8266_mini_BT.png)
+
 ### Prerequisites
 Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overview-ESP8266) for a quick overview about all Modules and possible Combinations. 
 
