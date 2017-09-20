@@ -18,9 +18,9 @@ Hardware Setup
 
 >>[DHT Module](../wiki/ESP8266-DHT-Module)
 
->>[RFM69 Module](../wiki/ESP8266-RFM69-Module)
+>>[RFM69 Gateway](../wiki/ESP8266-RFM69-Module)
 
-Guide
+User Guide
 
 >[IR Send and Receive](../wiki/User-guide-IR)
 
@@ -28,7 +28,7 @@ Guide
 
 >[Bluetooth](../wiki/User-guide-bluetooth-BLE)
 
->[User guide RFM69](../wiki/User-guide-RFM69)
+>[RFM69 Gateway](../wiki/User-guide-RFM69)
 
 >[User guide RF2](../wiki/User-guide-RF2)
 
