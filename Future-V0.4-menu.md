@@ -30,7 +30,7 @@ User Guide
 
 >[RFM69 Gateway](../wiki/User-guide-RFM69)
 
->[User guide RF2](../wiki/User-guide-RF2)
+>[RF2 (KAKU Protocol)](../wiki/User-guide-RF2)
 
 >[Using only RF or only IR or only BLE](../wiki/Using-the-gateway-with-RF-only-or-with-IR-only)
 
