@@ -1,11 +1,9 @@
 Hardware Setup
 
 >Arduino
-
 >>[Basic Setup RF-IR-BLE](../wiki/Setup-Arduino)
 
 >ESP8266
-
 >>[Module Overview / Combinations](../wiki/Module-Overview-ESP8266)
 
 >>[IR Send and Receive](../wiki/ESP8266-IR-Send-and-Receive)
@@ -14,31 +12,33 @@ Hardware Setup
 
 >>[I2C-Bus Modules](../wiki/ESP8266-I2C-Modules)
 
->>[Bluetooth Module](../wiki/ESP8266-BT-Module)
+>>[Bluetooth Module](../wiki/ESP8266-BT-Module) 
 
->>[DHT Module](../wiki/ESP8266-DHT-Module)
+>>[DHT Module](../wiki/ESP8266-DHT-Module) 
 
 >>[RFM69 Gateway](../wiki/ESP8266-RFM69-Module)
 
 User Guide
 
->[IR Send and Receive](../wiki/User-guide-IR)
+> Module Usage
+>>[IR Send and Receive](../wiki/User-guide-IR)
 
->[RF Send and Receive](../wiki/User-guide-RF)
+>>[RF Send and Receive](../wiki/User-guide-RF)
 
->[Bluetooth](../wiki/User-guide-bluetooth-BLE)
+>>[Bluetooth](../wiki/User-guide-bluetooth-BLE)
 
->[RFM69 Gateway](../wiki/User-guide-RFM69)
+>>[RFM69 Gateway](../wiki/User-guide-RFM69)
 
->[RF2 (KAKU Protocol)](../wiki/User-guide-RF2)
+>>[RF2 (KAKU Protocol)](../wiki/User-guide-RF2)
 
->[Using only RF or only IR or only BLE](../wiki/Using-the-gateway-with-RF-only-or-with-IR-only)
+>Misc
+>>[Using only RF or only IR or only BLE](../wiki/Using-the-gateway-with-RF-only-or-with-IR-only)
 
->[Over the Air Update](../wiki/OTA-Update-(ESP8266))
+>>[Over the Air Update](../wiki/OTA-Update-(ESP8266))
 
->[Full functions list / Release notes](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit?usp=sharing)
+>>[Full functions list / Release notes](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit?usp=sharing)
 
->[Troubleshooting](../wiki/Troubleshooting)
+>>[Troubleshooting](../wiki/Troubleshooting)
 
 Home automation integration
 
