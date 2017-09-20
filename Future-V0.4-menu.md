@@ -1,4 +1,4 @@
-Setup the gateway
+Hardware Setup
 
 >Arduino
 
@@ -22,11 +22,11 @@ Setup the gateway
 
 Guide
 
->[User guide RF](../wiki/User-guide-RF)
+>[IR Send and Receive](../wiki/User-guide-IR)
 
->[User guide IR](../wiki/User-guide-IR)
+>[RF Send and Receive](../wiki/User-guide-RF)
 
->[User guide BLE](../wiki/User-guide-bluetooth-BLE)
+>[Bluetooth](../wiki/User-guide-bluetooth-BLE)
 
 >[User guide RFM69](../wiki/User-guide-RFM69)
 
