@@ -6,6 +6,8 @@ Setup the gateway
 
 >ESP8266
 
+>>[Module Overview / Combinations](../wiki/Module-Overview-ESP8266)
+
 >>[IR Send and Receive](../wiki/ESP8266-IR-Send-and-Receive)
 
 >>[RF Send and Receive](../wiki/ESP8266-RF-Send-and-Receive)
