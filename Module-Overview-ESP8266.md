@@ -9,8 +9,14 @@
 [![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_ESP8266_mini_I2C.png)](../wiki/ESP8266-I2C-Modules)
 [![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_ESP8266_mini_RFM69.png)](../wiki/ESP8266-RFM69-Module)
 
+
+***
+
+
+
 ### Possible Module Combinations with ESP8266
-#### Combination A: ESP8266 + IR + RF + BT + DHT + I2C (Best OneInAll Solution)
+
+**Setup 1** (Most Features in one Setup):
 
 [![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_ESP8266_mini_IR.png)](../wiki/ESP8266-IR-Send-and-Receive)
 [![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_ESP8266_mini_RF.png)](../wiki/ESP8266-RF-Send-and-Receive)
@@ -19,10 +25,15 @@
 [![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_ESP8266_mini_DHT.png)](../wiki/ESP8266-DHT-Module)
 [![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_ESP8266_mini_I2C.png)](../wiki/ESP8266-I2C-Modules)
 
+**ESP8266 + IR + RF + BT + DHT + I2C**
 
-#### Combination B: ESP8266 + IR + RF + RFM69
+***
+
+**Setup 2** (Limited Modules cause the RFM69 uses more specific Pins)
 
 [![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_ESP8266_mini_IR.png)](../wiki/ESP8266-IR-Send-and-Receive)
 [![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_ESP8266_mini_RF.png)](../wiki/ESP8266-RF-Send-and-Receive)
 [![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_ESP8266_mini_RFM69.png)](../wiki/ESP8266-RFM69-Module)
+
+**ESP8266 + IR + RF + RFM69**
 
