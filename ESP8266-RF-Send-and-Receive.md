@@ -16,8 +16,8 @@ Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overvie
 
 |Module Pin|NodeMCU / ESP8266 RX Pin|NodeMCU / ESP8266 TX Pin|
 |-|:-:|:-:|
-|RF Receive Module|RX|-|
-|RF Send Module|-|D8|
+|RF Receive Module|D3|-|
+|RF Send Module|-|RX|
 
 Vcc pin of the ESP8266, the RF Emitter and RF Receiver to a 5V supply source
 Ground pins of the ESP8266, the RF Emitter and RF Receiver to the ground of the supply source.
