@@ -42,6 +42,15 @@ thanks @BertrumUK from the HA forum
 
 Other examples: https://github.com/rickybrent/433toMQTTto433_ESP8266/wiki/HomeAssistant-configuration-example
 
+Real feel sensor (based on above RF Temperature and Humidity):
+
+- platform: template
+  sensors:
+    mqtt_real_feel:
+      friendly_name: "mqtt real feel"
+      value_template: '{{ (((-42.379 + (2.04901523*(((states.mqtt_rf_temperature.state|float)*1.8)+32)) + (10.14333127*(states.mqtt_rf_humidity.state|float)) - (0.22475541*(((states.mqtt_rf_temperature.state|float)*1.8)+32)*(states.mqtt_rf_humidity.state|float)) - (6.83783 * (10**(-3))*((((states.mqtt_rf_temperature.state|float)*1.8)+32)**2)) - (5.481717 * (10**(-2))*((states.mqtt_rf_humidity.state|float)**2)) + (1.22874 * (10**(-3))*((((states.mqtt_rf_temperature.state|float)*1.8)+32)**2*(states.mqtt_rf_humidity.state|float))) + (8.5282 * (10**(-4))*((((states.mqtt_rf_temperature.state|float)*1.8)+32)*(states.mqtt_rf_humidity.state|float)**2)) - (1.99 * (10**(-6))*((((states.mqtt_rf_temperature.state|float)*1.8)+32)**2)*((states.mqtt_rf_humidity.state|float)**2)))-32)/1.8)|round(2) }}'
+      unit_of_measurement: "°C"
+
 = For BLE
 Thanks to @PetricaM
 
