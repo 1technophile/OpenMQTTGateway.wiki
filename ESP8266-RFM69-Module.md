@@ -27,14 +27,4 @@ Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overvie
 
 ### Software setup
 
-Uncomment the wiring for RFM69
-
-`#define RFM69_Wiring`
-
-`//#define Classic_Wiring`
-
-And comment the others wiring.
-
-in user_config.h
-
 **Remove from the RFM69 library folder the file RFM69_OTA.cpp and RFM69_OTA.h**
