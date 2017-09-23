@@ -12,7 +12,7 @@ Hardware Setup
 
 >>[I2C-Bus Modules](../wiki/ESP8266-I2C-Modules)
 
->>[Bluetooth Module](../wiki/ESP8266-BT-Module) 
+>>[Bluetooth LE Module](../wiki/ESP8266-BT-Module) 
 
 >>[DHT Module](../wiki/ESP8266-DHT-Module) 
 
