@@ -27,14 +27,3 @@ Before connecting the Power Pins check the voltage that your sensor can accept (
 
 
 ![Addon_I2C-Bus](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_ESP8266_Addon_I2C.png)
-
-
-### Software setup
-
-Uncomment the wiring for I2C wiring and comment the other wiring
-
-`#define I2C_Wiring`
-
-`//#define Classic_Wiring`
-
-in user_config.h
