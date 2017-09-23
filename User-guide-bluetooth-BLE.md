@@ -1,5 +1,5 @@
 
-## Bluetooth gateway
+## Bluetooth Low Energy gateway
 
 Level of complexity: middle
 
