@@ -14,7 +14,7 @@ Hardware Setup
 
 >>[Bluetooth LE Module](../wiki/ESP8266-BT-Module) 
 
->>[DHT Module](../wiki/ESP8266-DHT-Module) 
+>>[DHT Modules](../wiki/ESP8266-DHT-Modules) 
 
 >>[RFM69 Gateway](../wiki/ESP8266-RFM69-Module)
 
