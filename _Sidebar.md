@@ -1,8 +1,6 @@
 Hardware Setup
 
 >Arduino
->>[Basic Setup RF-IR-BLE](../wiki/Setup-Arduino)
-
 >>[Module Overview / Combinations](../wiki/Module-Overview-Arduino)
 
 >>[IR Send and Receive](../wiki/Arduino-IR-Send-and-Receive)
@@ -12,6 +10,8 @@ Hardware Setup
 >>[Bluetooth LE Module](../wiki/Arduino-BT-Module) 
 
 >>[DHT Modules](../wiki/Arduino-DHT-Modules) 
+
+>>[All in One Gateway IR+RF+BT+DHT](../wiki/Arduino-AllInOne)
 
 >ESP8266
 >>[Module Overview / Combinations](../wiki/Module-Overview-ESP8266)
