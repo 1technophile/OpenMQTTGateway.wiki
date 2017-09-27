@@ -1,0 +1,44 @@
+## Arduino + W5100 - RF Send and Receive
+![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_module_RF.png)
+
+### Prerequisites
+Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overview-Arduino) for a quick overview about all Modules and possible Combinations. 
+
+Hardware
+* Arduino UNO (tested), Mega (tested), Duelmilanove Atmega328(tested), Nano, Micro should work
+* W5100 shield (tested) or other ethernet module
+
+
+### Tested Modules for the RF Addon:
+
+|Module|Purpose|Where to Buy (examples)|
+|-|-|-|
+|XD RF 5V|433Mhz Receiver|-|
+|FS1000A|433Mhz Transmitter|-|
+* or alternative superheterodyne STX882 & SRX882
+
+
+Software
+* RCSwitch library
+* IRremote library
+* Pubsubclient library
+* Ethernet library
+* Arduino IDE 1.8.1 or higher with board manager Arduino AVR boards 1.6.17 or higher
+* An MQTT broker (like mosquitto)
+
+For the libraries take the version linked into [Libraries folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/libraries)
+
+
+
+### Hardware setup:
+
+|Module Pin|Arduino RX Pin|Arduino TX Pin|
+|-|:-:|:-:|
+|RF (433Mhz) Receive Module|-|D3|
+|RF (433Mhz) Send Module|D4|-|
+
+
+Vcc pin of the Arduino, the RF Emitter and RF Receiver to a 5V supply source
+Ground pins of the Arduino, the RF Receiver and RF Receiver to the ground of the supply source.
+
+![IR](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_Arduino_Addon_RF.png)
