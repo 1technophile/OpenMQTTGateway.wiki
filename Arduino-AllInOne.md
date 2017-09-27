@@ -44,8 +44,8 @@ For the libraries take the version linked into [Libraries folder](https://github
 |-|:-:|:-:|
 |IR Receive Module|D2|-|
 |IR Send Module|-|D9|
-|RF (433Mhz) Receive Module|-|D3|
-|RF (433Mhz) Send Module|D4|-|
+|RF (433Mhz) Receive Module|D3|-|
+|RF (433Mhz) Send Module|-|D4|
 |Bluetooth Module|D6|D5|
 |DHT Module|D8|-|
 
