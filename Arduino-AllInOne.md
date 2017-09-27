@@ -47,10 +47,12 @@ For the libraries take the version linked into [Libraries folder](https://github
 |RF (433Mhz) Receive Module|-|D3|
 |RF (433Mhz) Send Module|D4|-|
 |Bluetooth Module|D6|D5|
+|DHT Module|D8|-|
 
 Vcc pin of the emitters, HM-10 and the receivers to a 5V supply source Ground pins of the emitters and the receivers to the ground of the supply source.
 
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_Arduino_IR_RF_BT.png)
+![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_Arduino_IR_RF_BT_DHT.png)
 
 The IR setup can work with bc547 and a 4x3 LED-Matrix.
 
