@@ -1,16 +1,32 @@
-## Arduino + W5100
+## Arduino + W5100 - All in One Gateway
+[![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_module_IR.png)](../wiki/Arduino-IR-Send-and-Receive)
+[![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_module_RF.png)](../wiki/Arduino-RF-Send-and-Receive)
+[![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_module_BT.png)](../wiki/Arduino-BT-Module)
+[![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_module_DHT.png)](../wiki/Arduino-DHT-Modules)
+
+**Arduino + IR + RF + BT + DHT**
+
+
 ### Prerequisites
-Note: Gateways can be used separately.
+Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overview-Arduino) for a quick overview about all Modules and possible Combinations. 
 
 Hardware
 * Arduino UNO (tested), Mega (tested), Duelmilanove Atmega328(tested), Nano, Micro should work
 * W5100 shield (tested) or other ethernet module
-* RF Gateway: 433Mhz Receiver XD RF 5V and transmitter FS1000A or superheterodyne STX882 & SRX882
+
+|Module|Purpose|Where to Buy (examples)|
+|-|-|-|
+|DHT11|Temperature and Humidity|[Aliexpress](https://www.aliexpress.com/item/1pcs-DHT11-Digital-Temperature-and-Humidity-Sensor-IN-STOCK/917193337.html)|
+|DHT22|Temperature and Humidity|[Aliexpress](https://www.aliexpress.com/item/DHT22-digital-temperature-and-humidity-sensor-Temperature-and-humidity-module-AM2302-replace-SHT11-SHT15/32569480068.html)|
+|HM 10 Keyes bluetooth module|Bluetooth|[Banggood](https://www.banggood.com/fr/KEYES-HM-10-6-Pin-Transparent-BLE-Bluetooth-V4_0-Serial-Port-Module-With-Logic-Level-Translator-p-1023524.html)|
+|XD RF 5V|433Mhz Receiver|-|
+|FS1000A|433Mhz Transmitter|-|
+* or alternative for the XD RF 5V & FS1000A the superheterodyne STX882 & SRX882
 * IR Gateway: an infrared diode for emitting
 * IR Gateway: a transistor 2N2222
 * IR Gateway: a 330 ohms resistor
 * IR Gateway: an infrared receiver
-* BT Gateway: an HM 10 Keyes bluetooth module
+
 
 Software
 * RCSwitch library
