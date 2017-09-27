@@ -51,8 +51,7 @@ For the libraries take the version linked into [Libraries folder](https://github
 
 Vcc pin of the emitters, HM-10 and the receivers to a 5V supply source Ground pins of the emitters and the receivers to the ground of the supply source.
 
-![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_Arduino_IR_RF_BT.png)
-![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_Arduino_IR_RF_BT_DHT.png)
+![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_Arduino_AllInOne_IR-RF-BT-DHT.png)
 
 The IR setup can work with bc547 and a 4x3 LED-Matrix.
 
