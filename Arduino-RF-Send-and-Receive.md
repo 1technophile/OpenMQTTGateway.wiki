@@ -34,8 +34,8 @@ For the libraries take the version linked into [Libraries folder](https://github
 
 |Module Pin|Arduino RX Pin|Arduino TX Pin|
 |-|:-:|:-:|
-|RF (433Mhz) Receive Module|-|D3|
-|RF (433Mhz) Send Module|D4|-|
+|RF (433Mhz) Receive Module|D3|-|
+|RF (433Mhz) Send Module|-|D4|
 
 
 Vcc pin of the Arduino, the RF Emitter and RF Receiver to a 5V supply source
