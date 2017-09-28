@@ -31,6 +31,7 @@ Hardware
 Software
 * RCSwitch library
 * IRremote library
+* DHT library
 * Pubsubclient library
 * Ethernet library
 * Arduino IDE 1.8.1 or higher with board manager Arduino AVR boards 1.6.17 or higher
