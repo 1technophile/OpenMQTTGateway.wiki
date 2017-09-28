@@ -5,7 +5,7 @@
 Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overview-Arduino) for a quick overview about all Modules and possible Combinations. 
 
 Hardware
-* Arduino UNO (tested), Mega (tested), Duelmilanove Atmega328(tested), Nano, Micro should work
+* Arduino UNO (tested), Mega (tested), Duelmilanove Atmega328(tested)
 * W5100 shield (tested) or other ethernet module
 
 
