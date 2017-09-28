@@ -13,7 +13,6 @@ Hardware
 * IR Gateway: an infrared receiver
 
 Software
-* RCSwitch library
 * IRremote library
 * Pubsubclient library
 * Ethernet library
