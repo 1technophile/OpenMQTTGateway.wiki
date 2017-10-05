@@ -52,9 +52,9 @@ User Guide
 
 Home automation integration
 
->[OpenHAB](../wiki/OpenHAB-integration)
+>[Home Assistant](../wiki/Home-Assistant-integration)
 
->[Home assistant](../wiki/Home-assistant-integration)
+>[openHAB](../wiki/OpenHAB-integration)
 
 >[Acknowledgement](../wiki/Acknowledgement)
 
