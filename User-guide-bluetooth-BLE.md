@@ -38,3 +38,5 @@ IOS version >=10 devices advertise without an extra app a mac adress, neverthele
 Tested version of HM10 firmware V545, V549, v550 ([V533 doesn't work](https://community.home-assistant.io/t/433mhz-infrared-ir-to-and-from-mqtt-on-esp8266/6779/243?u=1technophile))
 To check your hm10 firmware version upload a serial sketch to the nodemcu (this will enable to talk directly to the hm10) and launch the command:
 AT+VERR?
+
+More info about HM 10 [here](http://www.martyncurrey.com/hm-10-bluetooth-4ble-modules/)
