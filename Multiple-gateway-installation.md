@@ -6,4 +6,6 @@ Even if you have a setup with multiple OpenMQTTGateway the program will avoid to
 Here is how it works:
 ![OpenMQTTGateway_multiple_install](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_multiple_install.png)
 
+In some words the gateway listen the subject containing "toMQTT" each time a value is sent to MQTT it is stored on the other gateways buffer. If they receive the signal the gateways check against their buffer and don't send the signal as it has been already sent to the broker.
+
 
