@@ -3,8 +3,8 @@ Level of complexity: middle
 RF2 gateway enables to send command to RF devices with the KAKU protocol. DIO chacon devices are an example.
 It uses the same pinout as the RF gateway and both gateways can be used on the same setup.
 
-Receiving RF codes with the KAKU protocol is not supported by the gateway, so as to get the code of your remotes use ShowReceivedCode from the library below
-https://github.com/1technophile/NewRemoteSwitch
+Receiving RF codes with the KAKU protocol is not compatible with ZgatewayRF , so as to get the code of your remotes you should comment ZgatewayRF in user_config.h.
+Transmitting can be done with both ZgatewayRF and ZgatewayRF2
 
 Once you get the infos publish the parameters with mqtt like that for off:
 
