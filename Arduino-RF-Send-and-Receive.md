@@ -15,7 +15,7 @@ Hardware
 |-|-|-|
 |XD RF 5V|433Mhz Receiver|-|
 |FS1000A|433Mhz Transmitter|-|
-* or alternative superheterodyne STX882 & SRX882
+* or better alternative superheterodyne STX882 & SRX882
 
 
 Software
