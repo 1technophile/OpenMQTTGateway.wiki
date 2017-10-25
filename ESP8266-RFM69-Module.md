@@ -28,3 +28,13 @@ Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overvie
 ### Software setup
 
 **Remove from the RFM69 library folder the file RFM69_OTA.cpp and RFM69_OTA.h**
+
+### Software setup:
+
+If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
+
+`#define ZgatewayRFM69`
+
+`#include "config_RFM69.h"`
+
+For your first tests comment the others Zgateway and config files.
