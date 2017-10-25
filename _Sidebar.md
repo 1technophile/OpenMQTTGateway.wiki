@@ -1,4 +1,4 @@
-Hardware Setup
+Hardware & software Setup
 
 >Arduino
 >>[Module Overview / Combinations](../wiki/Module-Overview-Arduino)
