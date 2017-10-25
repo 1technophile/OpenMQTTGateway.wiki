@@ -21,6 +21,15 @@ Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overvie
 
 For the libraries take the version linked into [Libraries folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/libraries)
 
+If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
+
+`#define ZgatewayIR`
+
+`#include "config_IR.h"`
+
+For your first tests comment the others Zgateway and config files.
+
+
 ### Hardware setup
 
 |Module Pin|NodeMCU / ESP8266 RX Pin|NodeMCU / ESP8266 TX Pin|
