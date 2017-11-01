@@ -25,7 +25,11 @@ Software
 
 For the libraries take the version linked into [Libraries folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/libraries)
 
+If you want to use this sensor uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
 
+`#define ZsensorDHT`
+
+`#include "config_DHT.h"`
 
 ### Hardware setup:
 
