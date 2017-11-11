@@ -19,6 +19,8 @@ Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overvie
 |RF Receive Module|D3|-|
 |RF Send Module|-|RX|
 
+If the gateway works only when serial monitor is connected don't use D3 use D2 instead (gpio 4) and modify config_RF.h accordingly.
+
 Vcc pin of the ESP8266, the RF Emitter and RF Receiver to a 5V supply source
 Ground pins of the ESP8266, the RF Emitter and RF Receiver to the ground of the supply source.
 
