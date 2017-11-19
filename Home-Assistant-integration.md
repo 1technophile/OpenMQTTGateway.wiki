@@ -62,10 +62,11 @@ sensor:
         unit_of_measurement: "°C"
 ```
 
-#For Gateway State
+# For Gateway State
 Thanks to @Landrash
 
 Reads the state of the LWT topic to detect if the gateway is "Online" or "Offline".
+
 ```yaml
 binary_sensor:
   - platform: mqtt
