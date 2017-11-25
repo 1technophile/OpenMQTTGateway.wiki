@@ -1,0 +1,18 @@
+## ESP8266 - RF Send and Receive 
+
+### Prerequisites
+A sonoff RF Bridge
+
+### Hardware setup:
+
+No hardware modifications needed
+
+### Software setup:
+
+If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
+
+`#define ZgatewaySRFB`
+
+`#include "config_SRFB.h"`
+
+And upload the OpenMQTTGateway to the sonoff RF Bridge
