@@ -28,6 +28,10 @@ Hardware & software Setup
 
 >>[RFM69 Gateway](../wiki/ESP8266-RFM69-Module)
 
+>Sonoff RF Bridge
+
+>>[Sonoff RF Bridge Gateway](../wiki/Sonoff-RFB)
+
 User Guide
 
 > Module Usage
@@ -40,6 +44,8 @@ User Guide
 >>[RFM69 Gateway](../wiki/User-guide-RFM69)
 
 >>[RF2 (KAKU Protocol)](../wiki/User-guide-RF2)
+
+>>[Sonoff RF Bridge gateway](../wiki/User-guide-SRFB)
 
 >Misc
 >>[Using only RF or only IR or only BLE](../wiki/Using-the-gateway-with-RF-only-or-with-IR-only)
