@@ -20,6 +20,7 @@ Hardware
 
 Software
 * RCSwitch library
+* NewRemoteSwitch library (if you need KAKU protocol) https://github.com/1technophile/NewRemoteSwitch
 * Pubsubclient library
 * Ethernet library
 * Arduino IDE 1.8.1 or higher with board manager Arduino AVR boards 1.6.17 or higher
