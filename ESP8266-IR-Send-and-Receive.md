@@ -12,7 +12,6 @@ Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overvie
 * IR Gateway: an infrared receiver
 
 #### Software
-* RCSwitch library
 * IRremote_ESP8266 library
 * Pubsubclient library
 * ESP8266WiFi library
