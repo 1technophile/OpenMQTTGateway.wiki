@@ -41,4 +41,7 @@ If you want to use this gateway uncomment in [user_config](https://github.com/1t
 
 `#include "config_RF.h"`
 
+If you want to use KAKU protocol uncomment also 
+`#define ZgatewayRF2`
+
 For your first tests comment the others Zgateway and config files.
