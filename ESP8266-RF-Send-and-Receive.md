@@ -27,6 +27,13 @@ Ground pins of the ESP8266, the RF Emitter and RF Receiver to the ground of the 
 ![Addon_RF](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_ESP8266_Addon_RF.png)
 
 ### Software setup:
+Prerequisites (take the libraries from the libraries folder of the repo)
+* RCSwitch library
+* NewRemoteSwitch library (if you need KAKU protocol) https://github.com/1technophile/NewRemoteSwitch
+* Pubsubclient library
+* Ethernet library
+* Arduino IDE 1.8.1 or higher with board manager Arduino AVR boards 1.6.17 or higher
+* An MQTT broker (like mosquitto)
 
 If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
 
