@@ -1,7 +1,7 @@
 Hardware & software Setup
 
 >Arduino
->>[Module Overview / Combinations](../wiki/Module-Overview-Arduino)
+>>[Module Overview / Combinations and common setup](../wiki/Module-Overview-Arduino)
 
 >>[IR Send and Receive](../wiki/Arduino-IR-Send-and-Receive)
 
@@ -14,7 +14,7 @@ Hardware & software Setup
 >>[All in One Gateway IR+RF+BT+DHT](../wiki/Arduino-AllInOne)
 
 >ESP8266
->>[Module Overview / Combinations](../wiki/Module-Overview-ESP8266)
+>>[Module Overview / Combinations common setup](../wiki/Module-Overview-ESP8266)
 
 >>[IR Send and Receive](../wiki/ESP8266-IR-Send-and-Receive)
 
