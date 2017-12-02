@@ -40,3 +40,34 @@ These combinations are suggestions made from a work of @hannesdi and @1technophi
 
 **ESP8266 + IR + RF + RFM69 + DHT**
 
+### Software setup
+Download the code with all the files and put them on a folder named `OpenMQTTGateway`. Open the file `OpenMQTTGateway.ino`
+
+Define your MQTT server and network parameters into the `USER PARAMETERS` section of the file `User_config.h`.
+
+```arduino
+/*-------------DEFINE YOUR MQTT & NETWORK PARAMETERS BELOW----------------*/
+
+//MQTT Parameters definition
+#define mqtt_server "192.168.1.17"
+#define mqtt_user "your_username" // not compulsory only if your broker needs authentication
+#define mqtt_password "your_password" // not compulsory only if your broker needs authentication
+// Update these with values suitable for your network.
+#ifdef ESP8266 // for nodemcu, weemos and esp8266
+#define wifi_ssid "wifi_name"
+#define wifi_password "password"
+```
+
+The values below are optional if you want to use these parameters uncomment line 158 of `OpenMQTTGateway.ino`.
+
+```arduino
+const byte ip[] = { 192, 168, 1, 99 }; // ip adress
+const byte gateway[] = { 192, 168, 1, 1 }; //ip adress
+const byte dns[] = { 192, 168, 1, 1 }; //ip adress
+const byte subnet[] = { 255, 255, 255, 0 }; //ip adress
+```
+
+Upload the sketch `OpenMQTTGateway.ino` to your ESP8266 and open the serial monitor with a speed set to `115200`.
+Launch or verify that your Mosquitto broker is up and running.
+
+If the connection to Mosquitto is ok you should see on the serial monitor of the Arduino IDE `connected` & `subscription OK to home/commands/#`.
