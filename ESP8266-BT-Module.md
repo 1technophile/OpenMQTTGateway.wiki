@@ -30,4 +30,12 @@ If you want to use this gateway uncomment in [user_config](https://github.com/1t
 
 `#include "config_BT.h"`
 
+Set the BLE gateway parameters in config_BT.h
+
+Define the time you want between Bluetooth beacons/Mi flora scans in ms:
+`#define TimeBtw_Read 10000 //define the time between 2 scans`
+
+If you HM10/11 firmware version is below V601 comment the line below
+`#define ZgatewayBT_v6xx // comment if you don't have a firmware version of HM10/11 >= v601`
+
 For your first tests comment the others Zgateway and config files.
