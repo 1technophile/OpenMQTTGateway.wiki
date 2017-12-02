@@ -48,11 +48,6 @@ Ground pins of the Arduino and the HM10 Module to the ground of the supply sourc
 ## Software setup
 Download the code with all the files and put them on a folder named OpenMQTTGateway. Open the file OpenMQTTGateway.ino
 
-**IMPORTANT NOTE: On arduino UNO comment the following line **
-**`#define IR_USE_TIMER2`** line 137
-**and uncomment `#define IR_USE_TIMER1 `** line 138
-**into the library <library>IRremote/boarddefs.h so as to free pin D3 for RF_RECEIVER_PIN**
-
 Define your mqtt server and network parameters into the USER PARAMETERS section of the file **User_config.h**
 
 `/*-------------DEFINE YOUR MQTT & NETWORK PARAMETERS BELOW----------------*/`
@@ -87,6 +82,14 @@ The values below are optional if you want to use these parameters uncomment line
 `const byte dns[] = { 192, 168, 1, 1 }; //ip adress`
 
 `const byte subnet[] = { 255, 255, 255, 0 }; //ip adress`
+
+Set the BLE gateway parameters in config_BT.h
+
+Define the time you want between Bluetooth beacons/Mi flora scans in ms:
+`#define TimeBtw_Read 10000 //define the time between 2 scans`
+
+If you HM10/11 firmware version is below V601 comment the line below
+`#define ZgatewayBT_v6xx // comment if you don't have a firmware version of HM10/11 >= v601`
 
 Upload the sketch OpenMQTTGateway.ino to your Arduino and open the serial monitor with a speed set to **115200**.
 
