@@ -1,4 +1,4 @@
-## ESP8266 - RF Send and Receive 
+## SONOFF RF BRIDGE - RF Send and Receive 
 
 ### Prerequisites
 A sonoff RF Bridge
