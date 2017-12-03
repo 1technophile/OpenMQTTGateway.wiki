@@ -18,7 +18,7 @@ Connect the following pins:
 
 |Module Pin|NodeMCU / ESP8266 Pin|
 |-|:-:|
-|DHT Module|D5|
+|DHT Module|D1|
 
 Vcc pin of the ESP8266 and the DHT Module to a 5V supply source
 Ground pins of the ESP8266 and the DHT Module to the ground of the supply source.
