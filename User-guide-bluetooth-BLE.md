@@ -9,9 +9,9 @@ _NOTE: HM-10 or HM-11 module needed; configure in `user_config.h`_
 The BT gateway module for OpenMQTTGateway enables the detection of BLE beacons and their signal strength.  Generally BLE devices will not broadcast if they are paired so you may need to ensure your beacons is unpaired before it will be seen by the gateway.
 
 ### Testing
-Subscribe to the base topic `home` with mosquitto:
+Subscribe to all the topics with mosquitto:
 
-`    sudo mosquitto_sub -t home/# -v`
+`    sudo mosquitto_sub -t +/# -v`
 
 If beacons are detected the gateway will periodically publish messages to MQTT (beacons must not be paired, see above):
 
