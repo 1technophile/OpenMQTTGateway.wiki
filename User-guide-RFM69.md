@@ -35,9 +35,9 @@ If your RFM69 is correctly connected you will see on the serial monitor:
 
 ### Receiving data from RFM signal
 
-Subscribe to the base topic "home" with mosquitto:
+Subscribe to all topics with mosquitto:
 
-`    sudo mosquitto_sub -t home/# -v`
+`    sudo mosquitto_sub -t +/# -v`
 
 Generate your RF signals with an Moteino on other RFM69 based devices, you will receive :
 
