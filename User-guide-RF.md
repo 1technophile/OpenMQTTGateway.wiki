@@ -7,7 +7,7 @@ Level of complexity: low
 
 Subscribe to the base topic "home" with mosquitto:
 
-`    sudo mosquitto_sub -t home/# -v`
+`    sudo mosquitto_sub -t +/# -v`
 
 Generate your RF signals by pressing a remote button or other and you will see :
 
