@@ -7,7 +7,7 @@ There is two methods for finding the IR codes you want to replicate:
 
 ### Receiving data from IR signal
 If you already subscribed to 
-`mosquitto_sub -t home/# -v`
+`mosquitto_sub -t +/# -v`
 And press your IR remote control in front of the receiver led you should see the following messages for example:
 
 `home/IRtoMQTT/protocol 7`
