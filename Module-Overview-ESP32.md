@@ -1,0 +1,40 @@
+## Quick Overview: ESP32 Modules
+### Usable Modules with ESP32
+
+The complete pinout can be found on this [google sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vTCcTE9KC6y811344aHYA5G_Punt0RrdsNyLknMFDOHfha7IsGfbGCtAFJFkfzhaMLNsGrb3tTXHrhn/pubhtml?gid=1617051124&single=true)
+
+[![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_module_RF.png)](../wiki/ESP32-RF-Send-and-Receive)
+[![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_module_BT.png)](../wiki/ESP32-BT-Module)
+
+***
+### Software setup
+Download the code with all the files and put them on a folder named `OpenMQTTGateway`. Open the file `OpenMQTTGateway.ino`
+
+Define your MQTT server and network parameters into the `USER PARAMETERS` section of the file `User_config.h`.
+
+```arduino
+/*-------------DEFINE YOUR MQTT & NETWORK PARAMETERS BELOW----------------*/
+
+//MQTT Parameters definition
+#define mqtt_server "192.168.1.17"
+#define mqtt_user "your_username" // not compulsory only if your broker needs authentication
+#define mqtt_password "your_password" // not compulsory only if your broker needs authentication
+// Update these with values suitable for your network.
+#ifdef ESP8266 // for nodemcu, weemos and esp8266
+#define wifi_ssid "wifi_name"
+#define wifi_password "password"
+```
+
+The values below are optional if you want to use these parameters uncomment line 158 of `OpenMQTTGateway.ino`.
+
+```arduino
+const byte ip[] = { 192, 168, 1, 99 }; // ip adress
+const byte gateway[] = { 192, 168, 1, 1 }; //ip adress
+const byte dns[] = { 192, 168, 1, 1 }; //ip adress
+const byte subnet[] = { 255, 255, 255, 0 }; //ip adress
+```
+
+Upload the sketch `OpenMQTTGateway.ino` to your ESP8266 and open the serial monitor with a speed set to `115200`.
+Launch or verify that your Mosquitto broker is up and running.
+
+If the connection to Mosquitto is ok you should see on the serial monitor of the Arduino IDE `connected` & `subscription OK`.
