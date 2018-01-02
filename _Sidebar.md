@@ -1,4 +1,4 @@
-Hardware & software Setup
+## Hardware & software Setup
 
 >Arduino
 >>[Module Overview / Combinations and common setup](../wiki/Module-Overview-Arduino)
@@ -32,7 +32,7 @@ Hardware & software Setup
 
 >>[Sonoff RF Bridge Gateway](../wiki/Sonoff-RFB)
 
-User Guide
+## User Guide
 
 > Module Usage
 >>[IR Send and Receive](../wiki/User-guide-IR)
@@ -56,7 +56,7 @@ User Guide
 
 >>[Troubleshooting](../wiki/Troubleshooting)
 
-Home automation integration
+## Home automation integration
 
 >[Home Assistant](../wiki/Home-Assistant-integration)
 
@@ -66,7 +66,7 @@ Home automation integration
 
 >[Gateway state](../wiki/Last-will-&-Testament)
 
-Other resources
+## Other resources
 
 >[List of compatible RF devices](https://community.home-assistant.io/t/433tomqttto433-gateway-device-list/7819)
 
