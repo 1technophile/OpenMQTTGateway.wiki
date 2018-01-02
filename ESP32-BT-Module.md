@@ -32,3 +32,5 @@ Define the time you want between Bluetooth beacons/Mi flora scans in ms:
 `#define TimeBtw_Read 10000 //define the time between 2 scans`
 
 For your first tests comment the others Zgateway and config files.
+
+Notice that ESP32 dev environnement is still moving and should be considered for beta usage and not production usage in my point of view.
