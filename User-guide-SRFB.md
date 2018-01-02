@@ -29,6 +29,8 @@ Low level time.
 `home/SRFBtoMQTT/Tlow 1070`
 High level time.
 
+![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_SONOFF_RFBRIDGE_results.png)
+
 The home/SRFBtoMQTT, Tsyn, Thigh and Tlow values enables you to know the advanced parameters of your signal.
 
 ### Send data by MQTT to convert it on RF signal 
