@@ -1,5 +1,4 @@
-## ESP32 - Bluetooth Module
-![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_module_BT.png)
+## ESP32 - Bluetooth
 
 ### Prerequisites
 Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overview-ESP32) for a quick overview about all Modules and possible Combinations. 
