@@ -38,3 +38,5 @@ Upload the sketch `OpenMQTTGateway.ino` to your ESP8266 and open the serial moni
 Launch or verify that your Mosquitto broker is up and running.
 
 If the connection to Mosquitto is ok you should see on the serial monitor of the Arduino IDE `connected` & `subscription OK`.
+
+Notice that ESP32 dev environnement is still moving and should be considered for beta usage and not production usage in my point of view.
