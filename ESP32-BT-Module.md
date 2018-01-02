@@ -7,7 +7,7 @@ Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overvie
 No required module, bluetooth is integrated into the ESP32 chip!
 
 ### Software setup:
-For the libraries take the version linked into [Libraries folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/libraries)
+#### For the libraries take the version linked into [Libraries folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/libraries)
 
 If you want to read mi flora data You will need to overwrite two files into the ESP32_BLE_Arduino folder "src"
 
@@ -20,7 +20,7 @@ https://raw.githubusercontent.com/nkolban/esp32-snippets/master/cpp_utils/BLEAdv
 
 And place them into \libraries\ESP32_BLE_Arduino\src
 
-If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
+#### If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
 
 `#define ZgatewayBT`
 
