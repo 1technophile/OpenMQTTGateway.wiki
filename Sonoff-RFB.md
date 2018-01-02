@@ -15,4 +15,6 @@ If you want to use this gateway uncomment in [user_config](https://github.com/1t
 
 `#include "config_SRFB.h"`
 
+All the others gateway/sensors must be commented 
+
 And upload the OpenMQTTGateway to the sonoff RF Bridge (FTDI needed the first time connected directly to the RF Bridge)
