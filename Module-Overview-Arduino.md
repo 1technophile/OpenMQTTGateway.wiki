@@ -18,7 +18,7 @@ Download the code with all the files and put them on a folder named OpenMQTTGate
 **IMPORTANT NOTE: On arduino UNO comment the following line **
 **`#define IR_USE_TIMER2`** line 137
 **and uncomment `#define IR_USE_TIMER1 `** line 138
-**into the library <library>IRremote/boarddefs.h so as to free pin D3 for RF_RECEIVER_PIN**
+**into the library <library>IRremote/boarddefs.h so as to free pin D3 for RF_RECEIVER_PIN and assign IR Led emitter to D9**
 
 Define your mqtt server and network parameters into the USER PARAMETERS section of the file **User_config.h**
 
