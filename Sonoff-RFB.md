@@ -7,17 +7,17 @@ An FTDI adapter
 
 * Open the Sonoff RF Bridge by inserting a knife between the top plate and the box
 
-![](https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_disassembly.jpg  | width=400)
+<img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_disassembly.jpg" width="400"/>
 
 * Solder if needed 4 pins to the plate at the ESP8285 location
 * Connect an FTDI adapter (RX to TX and TX to RX, gnd to gnd, 3,3v to 3,3v) to the sonoff rf bridge
 
-![](https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_FTDI.jpg)
+<img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_FTDI.jpg" width="400"/>
 
 * Press the reset button on the side of the Sonoff RF Bridge meanwhile connect the ftdi to your PC usb port
 * The green left led should be ON
 
-![](https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_green_led.jpg)
+<img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_green_led.jpg" width="400"/>
 
 * Release after 5 seconds the reset button
 * Put the little switch inside the esp to OFF (this will free the serial port for the firmware upload)
@@ -36,7 +36,7 @@ Set the following parameters:
 
 Your Arduino IDE must have the following parameters (OTA will appear after the first load with FTDI):
 
-![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_SONOFF_RFBRIDGE_Upload_Parameters.png)
+<img src="https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_SONOFF_RFBRIDGE_Upload_Parameters.png" width="400"/>
 
 Click on upload
 
@@ -44,8 +44,8 @@ Once uploaded switch the button to ON on the ESP.
 
 Here is the ouput from the serial monitor and the MQTT broker you should see (I pressed and RF remote to show you the output)
 
-![](https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_serial_and_broker.png)
+<img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_serial_and_broker.png" width="400"/>
 
-Once the program is uploaded once restart your IDE and you should see the SONOFF RF BRIDGE appearing by OTA:
+Once the program is uploaded, restart your IDE and you should see the SONOFF RF BRIDGE appearing by OTA:
 
-![](https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_OTA.png)
+<img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_OTA.png" width="400"/>
