@@ -44,7 +44,7 @@ Once uploaded switch the button to ON on the ESP.
 
 Here is the ouput from the serial monitor and the MQTT broker you should see (I pressed and RF remote to show you the output)
 
-<img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_serial_and_broker.png" width="900"/>
+<img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_serial_and_broker.png" width="1000"/>
 
 Once the program is uploaded, restart your IDE and you should see the SONOFF RF BRIDGE appearing by OTA:
 
