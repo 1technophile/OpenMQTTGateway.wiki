@@ -36,7 +36,7 @@ Set the following parameters:
 
 Your Arduino IDE must have the following parameters (OTA will appear after the first load with FTDI):
 
-<img src="https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_SONOFF_RFBRIDGE_Upload_Parameters.png" width="400"/>
+<img src="https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_SONOFF_RFBRIDGE_Upload_Parameters.png" width="200"/>
 
 Click on upload
 
@@ -44,8 +44,8 @@ Once uploaded switch the button to ON on the ESP.
 
 Here is the ouput from the serial monitor and the MQTT broker you should see (I pressed and RF remote to show you the output)
 
-<img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_serial_and_broker.png" width="400"/>
+<img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_serial_and_broker.png" width="700"/>
 
 Once the program is uploaded, restart your IDE and you should see the SONOFF RF BRIDGE appearing by OTA:
 
-<img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_OTA.png" width="400"/>
+<img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_OTA.png" width="500"/>
