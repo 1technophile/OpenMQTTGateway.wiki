@@ -7,7 +7,7 @@ An FTDI adapter
 
 * Open the Sonoff RF Bridge by inserting a knife between the top plate and the box
 
-![](https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_disassembly.jpg)
+![](https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_disassembly.jpg  | width=400)
 
 * Solder if needed 4 pins to the plate at the ESP8285 location
 * Connect an FTDI adapter (RX to TX and TX to RX, gnd to gnd, 3,3v to 3,3v) to the sonoff rf bridge
