@@ -6,10 +6,19 @@ An FTDI adapter
 ### Hardware setup:
 
 * Open the Sonoff RF Bridge by inserting a knife between the top plate and the box
+
+![](https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_disassembly.jpg)
+
 * Solder if needed 4 pins to the plate at the ESP8285 location
 * Connect an FTDI adapter (RX to TX and TX to RX, gnd to gnd, 3,3v to 3,3v) to the sonoff rf bridge
+
+![](https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_FTDI.jpg)
+
 * Press the reset button on the side of the Sonoff RF Bridge meanwhile connect the ftdi to your PC usb port
 * The green left led should be ON
+
+![](https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_green_led.jpg)
+
 * Release after 5 seconds the reset button
 * Put the little switch inside the esp to OFF (this will free the serial port for the firmware upload)
 
@@ -30,3 +39,13 @@ Your Arduino IDE must have the following parameters (OTA will appear after the f
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_SONOFF_RFBRIDGE_Upload_Parameters.png)
 
 Click on upload
+
+Once uploaded switch the button to ON on the ESP.
+
+Here is the ouput from the serial monitor and the MQTT broker you should see (I pressed and RF remote to show you the output)
+
+![](https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_serial_and_broker.png)
+
+Once the program is uploaded once restart your IDE and you should see the SONOFF RF BRIDGE appearing by OTA:
+
+![](https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_OTA.png)
