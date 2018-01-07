@@ -7,7 +7,7 @@ An FTDI adapter
 
 * Open the Sonoff RF Bridge by inserting a knife between the top plate and the box
 
-<img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_disassembly.jpg" width="400"/>
+<img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_disassembly.jpg" width="300"/>
 
 * Solder if needed 4 pins to the plate at the ESP8285 location
 * Connect an FTDI adapter (RX to TX and TX to RX, gnd to gnd, 3,3v to 3,3v) to the sonoff rf bridge
@@ -44,7 +44,7 @@ Once uploaded switch the button to ON on the ESP.
 
 Here is the ouput from the serial monitor and the MQTT broker you should see (I pressed and RF remote to show you the output)
 
-<img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_serial_and_broker.png" width="700"/>
+<img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_serial_and_broker.png" width="900"/>
 
 Once the program is uploaded, restart your IDE and you should see the SONOFF RF BRIDGE appearing by OTA:
 
