@@ -14,6 +14,8 @@ An FTDI adapter
 
 <img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_FTDI.jpg" width="400"/>
 
+If you have the new model take a look [here](https://user-images.githubusercontent.com/9037329/32413826-e5ec45e6-c219-11e7-9596-d1eb112d6951.png)
+
 * Press the reset button on the side of the Sonoff RF Bridge meanwhile connect the ftdi to your PC usb port
 * The green left led should be ON
 
