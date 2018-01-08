@@ -34,7 +34,7 @@ All the others gateway/sensors must be commented
 
 Set the following parameters:
 
-Your Arduino IDE must have the following parameters (OTA will appear after the first load with FTDI):
+Your Arduino IDE must have the following parameters, be carefull the board is a "Generic ESP8285 Module" (OTA port will appear after the first load with FTDI and an IDE restart):
 
 <img src="https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_SONOFF_RFBRIDGE_Upload_Parameters.png" width="200"/>
 
