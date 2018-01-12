@@ -9,7 +9,7 @@ No required module, bluetooth is integrated into the ESP32 chip!
 ### Software setup:
 #### For the libraries take the version linked into [Libraries folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/libraries)
 
-If you want to read mi flora data You will need to overwrite two files into the ESP32_BLE_Arduino folder "src"
+You will need to overwrite two files into the ESP32_BLE_Arduino folder "src"
 
 Download:
 https://raw.githubusercontent.com/nkolban/esp32-snippets/master/cpp_utils/BLEAdvertisedDevice.h
