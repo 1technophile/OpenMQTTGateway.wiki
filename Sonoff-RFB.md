@@ -32,7 +32,7 @@ Uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/
 
 `#include "config_SRFB.h"`
 
-All the others gateway/sensors must be commented 
+All the others gateway/config/sensors must be commented 
 
 Set the following parameters:
 
