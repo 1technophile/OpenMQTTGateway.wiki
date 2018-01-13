@@ -40,7 +40,7 @@ IOS version >=10 devices advertise without an extra app a mac address, neverthel
 ### Receiving signals Mi Flora device
 So as to receive Mi Flora data you need either a simple ESP32 either an ESP8266/arduino + HM10/11 with firmware >= v547
 
-Verify that your mi flora is working with the App.
+Verify that your mi flora is working with the App and update it with the last software version.
 You should see in your MQTT broker the following data:
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_miflora_results.png)
 
