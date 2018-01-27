@@ -57,8 +57,8 @@ RFM69 sending support one advanced parameters the target receiver ID
 if you want to send to a différent receiver than 99 put inside your topic RCV_34, 34 representing the receiver you want to send data to.
 
 Example:
-`mosquitto_pub -t home/commands/RCV_34 -m 33151562`
-will make the gateway send to the receiver ID 34 instead of 99
+`mosquitto_pub -t home/commands/MQTTtoRFM69/RCV_34 -m 33151562`
+will make the gateway send to the receiver ID 34 (node number) instead of 99
 
 ### RFM69 acknowledgment
 Unlike RF or IR RFM69 as a complete acknowledgment mechanism. When a signal is sent the RFM69 can acknowledge the fact that the recipient received the message.
