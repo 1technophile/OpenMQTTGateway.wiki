@@ -7,7 +7,8 @@ Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overvie
 No required module, bluetooth is integrated into the ESP32 chip!
 
 ### Software setup:
-#### For the libraries take the version linked into [Libraries folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/libraries)
+#### For the libraries take the version linked below:
+https://github.com/nkolban/ESP32_BLE_Arduino/archive/f8fe9d7cdfb20caa54b70849826d1ac6e375ff78.zip
 
 You will need to overwrite two files into the ESP32_BLE_Arduino folder "src"
 
