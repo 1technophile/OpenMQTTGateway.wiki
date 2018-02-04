@@ -42,6 +42,8 @@ For your first tests comment the others Zgateway and config files.
 |RF (433Mhz) Receive Module|D3|-|
 |RF (433Mhz) Send Module|-|D4|
 
+For NodeMCU pins are D4 (GPIO2) for receive and RX (GPIO3) for send.
+
 
 Vcc pin of the Arduino, the RF Emitter and RF Receiver to a 5V supply source
 Ground pins of the Arduino, the RF Receiver and RF Receiver to the ground of the supply source.
