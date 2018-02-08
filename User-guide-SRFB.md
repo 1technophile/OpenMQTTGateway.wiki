@@ -33,6 +33,8 @@ High level time.
 
 The home/SRFBtoMQTT, Tsyn, Thigh and Tlow values enables you to know the advanced parameters of your signal.
 
+NOTE: currently the device doesn't receive correct values from Switches remote control
+
 ### Send data by MQTT to convert it on RF signal 
     `mosquitto_pub -t home/commands/MQTTtSRFB -m 1315156`
 
