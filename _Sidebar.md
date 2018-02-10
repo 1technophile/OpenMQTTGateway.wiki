@@ -55,6 +55,8 @@
 
 >>[Sonoff RF Bridge gateway](../wiki/User-guide-SRFB)
 
+>>[PIR Sensor](../wiki/User-guide-PIR)
+
 >Misc
 >>[Using only RF or only IR or only BLE](../wiki/Using-the-gateway-with-RF-only-or-with-IR-only)
 
