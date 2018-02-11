@@ -57,6 +57,8 @@
 
 >>[PIR Sensor](../wiki/User-guide-PIR)
 
+>>[ADC Analog sensor](../wiki/User-guide-ADC)
+
 >Misc
 >>[Using only RF or only IR or only BLE](../wiki/Using-the-gateway-with-RF-only-or-with-IR-only)
 
