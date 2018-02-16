@@ -37,13 +37,13 @@ Thanks @BertrumUK from the Home Assistant forum.
 sensor:
   - platform: mqtt
     name: "MQTT RF Temperature"
-    state_topic: "home/433toMQTT/dht1/temp"
+    state_topic: "home/DHTtoMQTT/dht1/temp"
     unit_of_measurement: "°C"
     value_template: '{{ value | round(2)  }}'
 
   - platform: mqtt
     name: "MQTT RF Humidity"
-    state_topic: "home/433toMQTT/dht1/hum"
+    state_topic: "home/DHTtoMQTT/dht1/hum"
     unit_of_measurement: "%"
     value_template: '{{ value | round(2)  }}'
 ```
