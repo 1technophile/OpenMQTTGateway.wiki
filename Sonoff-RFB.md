@@ -57,4 +57,4 @@ Once the program is uploaded, restart your IDE and you should see the SONOFF RF 
 If you want to add Infrared to SONOFF RF Bridge you can follow this tutorial:
 https://1technophile.blogspot.fr/2018/02/adding-infrared-emitter-to-sonoff-rf.html
 
-The user guide is available [here](../../wiki/User-guide-SRFB) 
+The user guide of RF Bridge with OpenMQTTGateway is available [here](../../wiki/User-guide-SRFB) 
