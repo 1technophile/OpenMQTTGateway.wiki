@@ -52,3 +52,6 @@ Here is the ouput you should see (I pressed and RF remote to show you the output
 Once the program is uploaded, restart your IDE and you should see the SONOFF RF BRIDGE appearing by OTA:
 
 <img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_OTA.png" width="500"/>
+
+If you want to add Infrared to SONOFF RF Bridge you can follow this tutorial:
+https://1technophile.blogspot.fr/2018/02/adding-infrared-emitter-to-sonoff-rf.html
