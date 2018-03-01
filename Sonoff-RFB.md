@@ -54,10 +54,13 @@ Once the program is uploaded, restart your IDE and you should see the SONOFF RF 
 <img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_OTA.png" width="500"/>
 
 
+
 If you want to add Infrared to SONOFF RF Bridge you can follow this tutorial:
 https://1technophile.blogspot.fr/2018/02/adding-infrared-emitter-to-sonoff-rf.html
 
 Here is the schematics:
+
 <img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTgateway_ESP8285_Addon_IR.png" width="500"/>
+
 
 The user guide of RF Bridge with OpenMQTTGateway is available [here](../../wiki/User-guide-SRFB) 
