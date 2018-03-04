@@ -8,18 +8,7 @@ No required module, bluetooth is integrated into the ESP32 chip!
 
 ### Software setup:
 #### For the libraries take the version linked below:
-https://github.com/nkolban/ESP32_BLE_Arduino/archive/f8fe9d7cdfb20caa54b70849826d1ac6e375ff78.zip
-
-You will need to overwrite two files into the ESP32_BLE_Arduino folder "src"
-
-Download:
-https://raw.githubusercontent.com/nkolban/esp32-snippets/master/cpp_utils/BLEAdvertisedDevice.h
-
-and
-
-https://raw.githubusercontent.com/nkolban/esp32-snippets/master/cpp_utils/BLEAdvertisedDevice.cpp
-
-And place them into \libraries\ESP32_BLE_Arduino\src
+https://github.com/1technophile/OpenMQTTGateway/tree/master/lib/ESP32_BLE_Arduino
 
 #### If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
 
