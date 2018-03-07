@@ -53,4 +53,4 @@ Define the time you want between Bluetooth beacons/Mi flora scans in ms:
 If you HM10/11 firmware version is below V601 comment the line below
 `#define ZgatewayBT_v6xx // comment if you don't have a firmware version of HM10/11 >= v601`
 
-
+The HM10/11 firmware version must be > or = V547
