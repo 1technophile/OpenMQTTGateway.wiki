@@ -38,7 +38,7 @@ You can take this code and try to reproduce it with the gateway either by using 
 
 ### Send data by MQTT to convert it on IR signal 
 With the IR gateway you need to put on the topic the protocol you want to use to send the signal, the different protocols implemented are the following, the MQTT keyword to include is between "":
-* “IR_G"
+* “IR_GC"
 * “IR_Sony"
 * “IR_COOLIX"
 * “IR_Whynter"
