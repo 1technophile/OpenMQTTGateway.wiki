@@ -8,6 +8,10 @@ The complete pinout can be found on this [google sheet](https://docs.google.com/
 
 ***
 ### Software setup
+
+Download the Arduino ESP32 environnement here:
+https://github.com/espressif/arduino-esp32/archive/a153f6ad280e5932be9c80341556348ff505d586.zip and install it.
+
 Download the code with all the files and put them on a folder named `OpenMQTTGateway`. Open the file `OpenMQTTGateway.ino`
 
 Define your MQTT server and network parameters into the `USER PARAMETERS` section of the file `User_config.h`.
