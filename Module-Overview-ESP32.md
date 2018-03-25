@@ -16,16 +16,24 @@ https://github.com/espressif/arduino-esp32/archive/a153f6ad280e5932be9c803415563
 
 Ubuntu:
 sudo apt-get install git 
+
 wget https://bootstrap.pypa.io/get-pip.py 
+
 sudo python get-pip.py
+
 sudo pip install pyserial 
+
 Download https://github.com/espressif/arduino-esp32/archive/a153f6ad280e5932be9c80341556348ff505d586.zip
+
 extract the folder into /Arduino/Hardware
+
 Rename the folder arduino-esp32
+
 Then cd to /Arduino/hardware/arduino-esp32/tools
+
 and run: python get.py
 
-Download the code with all the files and put them on a folder named `OpenMQTTGateway`. Open the file `OpenMQTTGateway.ino`
+Download the MQTTGateway code with all the files and put them on a folder named `OpenMQTTGateway`. Open the file `OpenMQTTGateway.ino`
 
 Define your MQTT server and network parameters into the `USER PARAMETERS` section of the file `User_config.h`.
 
