@@ -31,7 +31,7 @@ Rename the folder arduino-esp32
 
 Then cd to /Arduino/hardware/arduino-esp32/tools
 
-and run: python get.py
+and run: sudo python get.py
 
 Download the MQTTGateway code with all the files and put them on a folder named `OpenMQTTGateway`. Open the file `OpenMQTTGateway.ino`
 
