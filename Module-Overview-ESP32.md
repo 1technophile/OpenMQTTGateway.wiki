@@ -9,14 +9,16 @@ The complete pinout can be found on this [google sheet](https://docs.google.com/
 ***
 ### Software setup
 
-Download the Arduino ESP32 environment here:
+Download the Arduino ESP32 environment
+
+Windows:
 https://github.com/espressif/arduino-esp32/archive/a153f6ad280e5932be9c80341556348ff505d586.zip and install it following these [instructions for windows](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/windows.md).
 
-On Ubuntu
-sudo apt-get install git && \
-wget https://bootstrap.pypa.io/get-pip.py && \
-sudo python get-pip.py && \
-sudo pip install pyserial && \
+Ubuntu:
+sudo apt-get install git 
+wget https://bootstrap.pypa.io/get-pip.py 
+sudo python get-pip.py
+sudo pip install pyserial 
 Download https://github.com/espressif/arduino-esp32/archive/a153f6ad280e5932be9c80341556348ff505d586.zip
 extract the folder into /Arduino/Hardware
 Rename the folder arduino-esp32
