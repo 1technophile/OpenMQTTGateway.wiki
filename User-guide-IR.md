@@ -25,7 +25,7 @@ by
 To enable sending larger MQTT packet.
 
 To know the name of the protocol corresponding to the number X (X=7 in our case), go to IRRemote header file definition and go to the protocol number X, RC5 = 1, RC6 = 2...
-[For ESP8266](https://github.com/markszabo/IRremoteESP8266/blob/master/IRremoteESP8266.h)
+[For ESP8266](https://github.com/markszabo/IRremoteESP8266/blob/master/src/IRremoteESP8266.h)
 [For Arduino](https://github.com/z3t0/Arduino-IRremote/blob/master/IRremote.h)
 For number 7 it is samsung protocol
 
