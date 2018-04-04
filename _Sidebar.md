@@ -30,7 +30,7 @@
 
 >ESP32
 
->>[Module Overview / Combinations common setup](../wiki/Module-Overview-ESP32)
+>>[Module Overview / Combinations, common setup](../wiki/Module-Overview-ESP32)
 
 >>[RF Send and Receive](../wiki/ESP32-RF-Send-and-Receive)
 
