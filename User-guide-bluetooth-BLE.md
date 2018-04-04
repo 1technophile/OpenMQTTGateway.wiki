@@ -1,7 +1,7 @@
 
 ## Bluetooth Low Energy gateway
 
-Level of complexity: Moderate with HM10/11, Simple with ESP32
+Level of complexity: Moderate
 
 Subscribe first to all the topics with mosquitto:
 
@@ -50,9 +50,24 @@ Note that the gateway return one sensor each time. The different sensors that yo
 * Moisture
 * Fertilization
 
+The infos will appear like this on your MQTT broker:
+
+`home/BTtoMQTT/C47xxxxxxx2F/name Flower care`
+
+`home/BTtoMQTT/C47xxxxxxx2F/fer 56`
+
+`home/BTtoMQTT/C47xxxxxxx2F/tem 20.5`
+
+`home/BTtoMQTT/C47xxxxxxx2F/lux 69`
+
+`home/BTtoMQTT/C47xxxxxxx2F/hum 18`
+
+
 More info are available on [my blog](https://1technophile.blogspot.fr/2017/11/mi-flora-integration-to-openmqttgateway.html)  (especially about how it was implemented with HM10)
 
 ### Other
+
+If you want to change the time between readings change the value of TimeBtw_Read(ms) into [config_BT.h](../../blob/master/config_BT.h) 
 
 Tested version of HM10 firmware: V545, V549, v550 ([V533 doesn't work](https://community.home-assistant.io/t/433mhz-infrared-ir-to-and-from-mqtt-on-esp8266/6779/243?u=1technophile))
 To check your hm10 firmware version upload a serial sketch to the nodemcu (this will enable communication directly with the hm10) and launch the command:
