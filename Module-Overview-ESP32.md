@@ -9,31 +9,20 @@ The complete pinout can be found on this [google sheet](https://docs.google.com/
 ***
 ### Software setup
 
-Download the Arduino ESP32 environment
+Download the Arduino ESP32 environment corresponding to the version below (latest versions are too heavy)
+https://github.com/espressif/arduino-esp32/archive/a153f6ad280e5932be9c80341556348ff505d586.zip and install it following these Instructions (skip the step on which you get the latest version as you already downloaded the good one):
 
-Windows:
-https://github.com/espressif/arduino-esp32/archive/a153f6ad280e5932be9c80341556348ff505d586.zip and install it following these [instructions for windows](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/windows.md).
+[**For windows**](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/windows.md).
 
-Ubuntu:
-sudo apt-get install git 
+[**For Ubuntu**](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/debian_ubuntu.md)
 
-wget https://bootstrap.pypa.io/get-pip.py 
+In short:
+* extract the folder into /Arduino/Hardware
+* Rename the folder arduino-esp32
+* Then cd to /Arduino/hardware/arduino-esp32/tools
+* and run: sudo python get.py(linux) or get.exe (windows)
 
-sudo python get-pip.py
-
-sudo pip install pyserial 
-
-Download https://github.com/espressif/arduino-esp32/archive/a153f6ad280e5932be9c80341556348ff505d586.zip
-
-extract the folder into /Arduino/Hardware
-
-Rename the folder arduino-esp32
-
-Then cd to /Arduino/hardware/arduino-esp32/tools
-
-and run: sudo python get.py
-
-Download the MQTTGateway code with all the files and put them on a folder named `OpenMQTTGateway`. Open the file `OpenMQTTGateway.ino`
+Download the OpenMQTTGateway code with all the files and put them on a folder named `OpenMQTTGateway`. Open the file `OpenMQTTGateway.ino`
 
 Define your MQTT server and network parameters into the `USER PARAMETERS` section of the file `User_config.h`.
 
@@ -64,4 +53,4 @@ Launch or verify that your Mosquitto broker is up and running.
 
 If the connection to Mosquitto is ok you should see on the serial monitor of the Arduino IDE `connected` & `subscription OK`.
 
-Notice that ESP32 dev environnement is still moving and should be considered for beta usage and not production usage in my point of view.
+Notice that ESP32 dev environnement is still moving and **should be considered for beta usage and not production usage** in my point of view.
