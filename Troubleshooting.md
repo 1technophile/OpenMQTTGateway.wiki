@@ -1,7 +1,9 @@
 ### Compilation error
-**You should not have a compilation error if you use the versions of the libraries linked into the libraries folder**, 
+**You should not have a compilation error if you use the versions of the libraries present into the lib folder**, 
 
 this badge [![Build Status](https://travis-ci.org/1technophile/OpenMQTTGateway.svg?branch=master)](https://travis-ci.org/1technophile/OpenMQTTGateway) show you the state of the compilation of the master. If you see a green badge this means that the code compilation is OK with the configuration given in the wiki. Check your IDE environment version, boards version, libraries version before submitting an issue or a question to the tchat
+
+Regarding ESP32 arduino environment, currently if you take the last version you will not be able to compile due to size of sketch, the solution is to take a previous liter version like [this one](https://github.com/espressif/arduino-esp32/archive/a153f6ad280e5932be9c80341556348ff505d586.zip)
 
 ### Not able to send or receive RF or IR 
 → Verify your power supply voltage with a multimeter, it should be 5V (can be 12V for FS1000A emitter),  please note that on NodeMCU V3 the Vin does not supply 5V contrary to NodeMCU V1
