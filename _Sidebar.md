@@ -47,7 +47,7 @@
 
 >>[RF Send and Receive](../wiki/User-guide-RF)
 
->>[Bluetooth](../wiki/User-guide-bluetooth-BLE)
+>>[Bluetooth Low Energy, Mi flora](../wiki/User-guide-bluetooth-BLE)
 
 >>[RFM69 Gateway](../wiki/User-guide-RFM69)
 
