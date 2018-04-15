@@ -1,5 +1,8 @@
 ## Quick Overview: ESP32 Modules
-### Usable Modules with ESP32
+WARNING: ESP32 Arduino ENV is currently in development, I will not consider using ESP32 for a production use. The known limitations are:
+* wifi doesn't reconnect automaticaly ( a workaround has been implemented)
+* the size of BLE library is too big for some boards
+* the BLE stack sometimes stop responding and scanning (and need an ESP restart)
 
 The complete pinout can be found on this [google sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vTCcTE9KC6y811344aHYA5G_Punt0RrdsNyLknMFDOHfha7IsGfbGCtAFJFkfzhaMLNsGrb3tTXHrhn/pubhtml?gid=1617051124&single=true)
 
