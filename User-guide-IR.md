@@ -94,7 +94,7 @@ and publish it to mqtt with the a subject containing IR_GC:
 You should be able to command your devices without having listened with the IR receiver or if your protocol is unknown by the IRremote library
 
 ### Send data by MQTT with advanced IR parameters
-IR sending support two advanced parameters; bits length and repeat number (sony only)
+IR sending support two advanced parameters; bits length and repeat number
 
 The example below will send the following advanced parameters bits: 14 and repeat:4 times for a sony protocol:
 
