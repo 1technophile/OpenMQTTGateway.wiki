@@ -11,13 +11,10 @@ Subscribe to the base topic "home" with mosquitto:
 
 Generate your SMS by sending an SMS to the phone number of the A6/A7 SIM card you will see :
 
-`home/433toMQTT 1312084 `
+`home/OpenMQTTGateway/2GtoMQTT/phone +33123456789`
+`home/OpenMQTTGateway/2GtoMQTT/date 2018/04/22,16:17:51+02`
+`home/OpenMQTTGateway/2GtoMQTT/message Hello OpenMQTTGateway`
 
-`home/433toMQTTAdvanced Value 1312084 Bit 24 Delay 319 Protocol 1`
-
-`home/433toMQTT 1312095`
-
-`home/433toMQTTAdvanced Value 1312095 Bit 24 Delay 319 Protocol 1`
 
 ### Send data by MQTT to send an SMS message with A6/7
 
