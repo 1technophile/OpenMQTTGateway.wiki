@@ -24,10 +24,10 @@ This command will send by SMS the sentence "hello" and use the phone number 0123
 
 Arduino IDE serial data received when publishing data by MQTT
 
-![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_serial1.jpg)
+![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_serial_2G_1.jpg)
 
 We see that the Arduino receive the value 1315156 on the MQTT subject "MQTTto433" and send the data by RF
 
-Arduino IDE serial data received when receiving data by 433Mhz
+Arduino IDE serial data received when receiving SMS
 
-![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_serial_2G.jpg)
+![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_serial_2G_2.jpg)
