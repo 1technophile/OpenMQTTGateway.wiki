@@ -1,0 +1,32 @@
+## ESP8266 - GSM/GPRS SMS Send and Receive 
+
+### Prerequisites
+Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overview-ESP8266) for a quick overview about all Modules and possible Combinations. 
+
+### Tested Modules for the 2G Gateway:
+
+|Module|Purpose|Where to Buy (examples)|
+|-|-|-|
+|A6|GSM GPRS module|-|
+|A7|GSM GPRS module with GPS|-|
+
+### Hardware setup:
+
+|Module Pin|NodeMCU / ESP8266 Pin|
+|-|:-:|
+|H_RXD|D6|
+|H_TXD|D7|
+|GND|GND|
+
+Don't use the nodemcu/wemos 5V pin for the A6/7 power, use a dedicated power supply for both or dedicated to the A6/7 with at least 2 amps ability.
+
+![Addon_2G](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_ESP8266_Addon_2G.png)
+
+### Software setup:
+For the libraries take the version linked into [Lib folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/lib)
+
+If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
+
+`#define Zgateway2G`
+
+For your first tests comment the others Zgateway.
