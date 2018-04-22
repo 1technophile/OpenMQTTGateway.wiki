@@ -21,10 +21,12 @@ Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overvie
 
 Don't use the nodemcu/wemos 5V pin for the A6/7 power, use a dedicated power supply for both or dedicated to the A6/7 with at least 2 amps ability.
 
+So as to start your A6/7 module press the red button for 4 seconds, or link the PWR_KEY pin to VCC5.0 for the same time.
+
 ![Addon_2G](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_ESP8266_Addon_2G.png)
 
 ### Software setup:
-For the libraries take the version linked into [Lib folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/lib)
+For the libraries take the version of A6lib linked into [Lib folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/lib)
 
 If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
 
