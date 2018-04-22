@@ -17,6 +17,7 @@ Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overvie
 |H_RXD|D6|
 |H_TXD|D7|
 |GND|GND|
+|VCC5|MOSFET driven by D5|
 
 Don't use the nodemcu/wemos 5V pin for the A6/7 power, use a dedicated power supply for both or dedicated to the A6/7 with at least 2 amps ability.
 
