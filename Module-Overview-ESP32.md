@@ -13,7 +13,9 @@ The complete pinout can be found on this [google sheet](https://docs.google.com/
 ### Software setup
 
 Download the Arduino ESP32 environment corresponding to the version below (latest versions are too heavy)
-https://github.com/espressif/arduino-esp32/archive/a153f6ad280e5932be9c80341556348ff505d586.zip or the latest version and apply [these instructions](https://github.com/nkolban/esp32-snippets/issues/441) and install it following these Instructions (skip the step on which you get the latest version as you already downloaded the good one):
+https://github.com/espressif/arduino-esp32/archive/a153f6ad280e5932be9c80341556348ff505d586.zip 
+or the latest version and apply [these instructions](https://github.com/nkolban/esp32-snippets/issues/441), 
+install it following the Instructions below (skip the step on which you get the latest version as you already downloaded the good one):
 
 [**For windows**](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/windows.md).
 
