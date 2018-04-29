@@ -11,7 +11,7 @@
 Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overview-Arduino) for a quick overview about all Modules and possible Combinations. 
 
 Hardware
-* Arduino UNO (tested), Mega (tested), Duelmilanove Atmega328(tested)
+* Arduino UNO (tested with only one gateway at a time), Mega (tested), Duelmilanove Atmega328(tested)
 * W5100 shield (tested) or other ethernet module
 
 |Module|Purpose|Where to Buy (examples)|
@@ -44,6 +44,8 @@ For the libraries take the version linked into [Libraries folder](https://github
 |RF (433Mhz) Send Module|-|D4|
 |Bluetooth Module|D6|D5|
 |DHT Module|D8|-|
+
+Define the pins you want to use for your gateways into each 'config_XX.h`. Example so as to define the pin of your RF receiver and transmitter if you don't use the ones per defaults go to config_RF.h
 
 Vcc pin of the emitters, HM-10 and the receivers to a 5V supply source Ground pins of the emitters and the receivers to the ground of the supply source.
 
