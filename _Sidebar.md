@@ -28,6 +28,8 @@
 
 >>[RFM69 Gateway](../wiki/ESP8266-RFM69-Module)
 
+>>[2G Gateway (GSM/GPRS)](../wiki/GSM-GPRS---2G-gateway)
+
 >ESP32
 
 >>[Module Overview / Combinations, common setup](../wiki/Module-Overview-ESP32)
@@ -50,6 +52,8 @@
 >>[Bluetooth Low Energy, Mi flora](../wiki/User-guide-bluetooth-BLE)
 
 >>[RFM69 Gateway](../wiki/User-guide-RFM69)
+
+>>[2G Gateway (GSM/GPRS)](../wiki/User-guide-2G-(GSM-GPRS))
 
 >>[RF2 (KAKU Protocol)](../wiki/User-guide-RF2)
 
