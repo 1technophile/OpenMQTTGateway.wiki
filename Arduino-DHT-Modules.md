@@ -19,20 +19,17 @@ Software
 * Arduino IDE 1.8.1 or higher with board manager Arduino AVR boards 1.6.17 or higher
 * An MQTT broker (like mosquitto)
 
-For the libraries take the version linked into [Libraries folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/libraries)
+For the libraries take the version linked into [Libfolder](https://github.com/1technophile/OpenMQTTGateway/tree/master/lib)
 
 If you want to use this sensor uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
 
 `#define ZsensorDHT`
-
-`#include "config_DHT.h"`
 
 ### Hardware setup:
 
 |Module Pin|Arduino RX Pin|Arduino TX Pin|
 |-|:-:|:-:|
 |DHT Module|D8|-|
-
 
 Vcc pin of the Arduino and the DHT Module to a 5V supply source
 Ground pins of the Arduino and the DHT Module to the ground of the supply source.
