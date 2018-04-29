@@ -48,7 +48,7 @@ Download the code with all the files and put them on a folder named `OpenMQTTGat
 If you want to use wifi manager web portal change WifiManager_password into user_config.h by a password of your choice. If you don't want to use wifi manager portal just uncomment the line below:
 `#define ESPWifiManualSetup true ` and go to section [below](/wiki/Module-Overview-ESP8266#define-your-mqtt-server-and-network-parameters-into-the-user-parameters-section-of-the-file-user_configh)
 
-With wifi manager portal upload the code to your ESP8266, search for your device by wifi and connect to it,
+####With wifi manager portal upload the code to your ESP8266, search for your device by wifi and connect to it,
 * Select your wifi
 * Set your wifi password
 * Set your MQTT Server IP
