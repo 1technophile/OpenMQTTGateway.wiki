@@ -22,18 +22,16 @@ Software
 * Arduino IDE 1.8.1 or higher with board manager Arduino AVR boards 1.6.17 or higher
 * An MQTT broker (like mosquitto)
 
-For the libraries take the version linked into [Libraries folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/libraries)
+For the libraries take the version linked into [Lib folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/lib)
 
 If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
 
 `#define ZgatewayRF`
 
-`#include "config_RF.h"`
-
 If you want to use KAKU protocol uncomment also 
 `#define ZgatewayRF2`
 
-For your first tests comment the others Zgateway and config files.
+For your first tests comment the others Zgateway.
 
 ### Hardware setup:
 
@@ -43,7 +41,6 @@ For your first tests comment the others Zgateway and config files.
 |RF (433Mhz) Send Module|-|D4|
 
 For NodeMCU pins are D4 (GPIO2) for receive and RX (GPIO3) for send.
-
 
 Vcc pin of the Arduino, the RF Emitter and RF Receiver to a 5V supply source
 Ground pins of the Arduino, the RF Receiver and RF Receiver to the ground of the supply source.
