@@ -1,10 +1,9 @@
 ## Quick Overview: ESP32 Modules
-WARNING: ESP32 Arduino ENV is currently in development, I will not consider using ESP32 for a production use. The known limitations are:
-* wifi doesn't reconnect automaticaly ( a workaround has been implemented)
-* the size of BLE library is too big for some boards (you can apply [these instructions](https://github.com/nkolban/esp32-snippets/issues/441) to avoid that)
-* the BLE stack sometimes stop responding and scanning (and need an ESP restart)
+WARNING: ESP32 Arduino ENV is currently in development, I will not consider using ESP32 for a production use.
 
 The complete pinout can be found on this [google sheet](https://docs.google.com/spreadsheets/d/e/2PACX-1vTCcTE9KC6y811344aHYA5G_Punt0RrdsNyLknMFDOHfha7IsGfbGCtAFJFkfzhaMLNsGrb3tTXHrhn/pubhtml?gid=1617051124&single=true)
+
+Define the pins you want to use for your gateways into each 'config_XX.h`. Example so as to define the pin of your RF receiver and transmitter if you don't use the ones per defaults go to config_RF.h
 
 [![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_module_RF.png)](../wiki/ESP32-RF-Send-and-Receive)
 [![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_module_BT.png)](../wiki/ESP32-BT-Module)
@@ -12,10 +11,7 @@ The complete pinout can be found on this [google sheet](https://docs.google.com/
 ***
 ### Software setup
 
-Download the Arduino ESP32 environment corresponding to the version below (latest versions are too heavy)
-https://github.com/espressif/arduino-esp32/archive/a153f6ad280e5932be9c80341556348ff505d586.zip 
-or the latest version and apply [these instructions](https://github.com/nkolban/esp32-snippets/issues/441), 
-install it following the Instructions below (skip the step on which you get the latest version as you already downloaded the good one):
+Download the Arduino ESP32 environment, install it following the Instructions below :
 
 [**For windows**](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/windows.md).
 
