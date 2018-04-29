@@ -46,10 +46,18 @@ These combinations are suggestions made from a work of @hannesdi and @1technophi
 Download the code with all the files and put them on a folder named `OpenMQTTGateway`. Open the file `OpenMQTTGateway.ino`
 
 If you want to use wifi manager web portal change WifiManager_password into user_config.h by a password of your choice. If you don't want to use wifi manager portal just uncomment the line below:
-`#define ESPWifiManualSetup true ` and go to section [below](/wiki/Module-Overview-ESP8266/#define-your-mqtt-server-and-network-parameters-into-the-user-parameters-section-of-the-file-user_configh)
+`#define ESPWifiManualSetup true ` and go to section [below](/wiki/Module-Overview-ESP8266#define-your-mqtt-server-and-network-parameters-into-the-user-parameters-section-of-the-file-user_configh)
 
+With wifi manager portal upload the code to your ESP8266, search for your device by wifi and connect to it,
+* Select your wifi
+* Set your wifi password
+* Set your MQTT Server IP
+* Set your MQTT Server username (not compulsory)
+* Set your MQTT Server password (not compulsory)
 
-upload directly the code to your ESP8266, search for your device by wifi and connect to it, the default password is "your_password" 
+The ESP restart and connect to your network. Note that your credentials are saved into the ESP memory, if you want to redo the configuration with the web portal uncomment temporary 
+`SPIFFS.format();`
+from OpenMQTTGateway.ino
 
 #### Define your MQTT server and network parameters into the `USER PARAMETERS` section of the file `User_config.h`.
 
@@ -74,9 +82,11 @@ const byte gateway[] = { 192, 168, 1, 1 }; //ip adress
 const byte dns[] = { 192, 168, 1, 1 }; //ip adress
 const byte subnet[] = { 255, 255, 255, 0 }; //ip adress
 ```
-
 Upload the sketch `OpenMQTTGateway.ino` to your ESP8266 and open the serial monitor with a speed set to `115200`.
 Launch or verify that your Mosquitto broker is up and running.
 
-If the connection to Mosquitto is ok you should see on the serial monitor of the Arduino IDE `connected` & `subscription OK to home/commands/#`.
+If the connection to Mosquitto is ok you should see on the serial monitor of the Arduino IDE `connected` & `subscription OK`.
 
+On your broker you should see:
+`home/OpenMQTTGateway/LWT Online`
+`home/OpenMQTTGateway/version`
