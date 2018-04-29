@@ -14,8 +14,6 @@ https://github.com/1technophile/OpenMQTTGateway/tree/master/lib/ESP32_BLE_Arduin
 
 `#define ZgatewayBT`
 
-`#include "config_BT.h"`
-
 Set the BLE gateway parameters in config_BT.h
 
 Define the time you want between Bluetooth beacons/Mi flora scans in ms:
