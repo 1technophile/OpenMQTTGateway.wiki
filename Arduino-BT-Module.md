@@ -20,15 +20,13 @@ Software
 * Arduino IDE 1.8.1 or higher with board manager Arduino AVR boards 1.6.17 or higher
 * An MQTT broker (like mosquitto)
 
-For the libraries take the version linked into [Libraries folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/libraries)
+For the libraries take the version linked into [Lib folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/lib)
 
 If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
 
 `#define ZgatewayBT`
 
-`#include "config_BT.h"`
-
-For your first tests comment the others Zgateway and config files.
+For your first tests comment the others Zgateway.
 
 ### Hardware setup:
 
