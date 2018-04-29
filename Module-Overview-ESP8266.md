@@ -67,7 +67,10 @@ const byte dns[] = { 192, 168, 1, 1 }; //ip adress
 const byte subnet[] = { 255, 255, 255, 0 }; //ip adress
 ```
 
+Define the pins you want to use for your gateways into each 'config_XX.h`. Example so as to define the pin of your RF receiver and transmitter if you don't use the ones per defaults go to config_RF.h
+
 Upload the sketch `OpenMQTTGateway.ino` to your ESP8266 and open the serial monitor with a speed set to `115200`.
 Launch or verify that your Mosquitto broker is up and running.
 
 If the connection to Mosquitto is ok you should see on the serial monitor of the Arduino IDE `connected` & `subscription OK to home/commands/#`.
+
