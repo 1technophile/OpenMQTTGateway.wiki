@@ -59,7 +59,7 @@ The ESP restart and connect to your network. Note that your credentials are save
 `SPIFFS.format();`
 from OpenMQTTGateway.ino
 
-#### Define your MQTT server and network parameters into the `USER PARAMETERS` section of the file `User_config.h`.
+#### With manual setup define your MQTT server and network parameters into this section of the file `User_config.h`.
 
 ```
 /*-------------DEFINE YOUR MQTT & NETWORK PARAMETERS BELOW----------------*/
