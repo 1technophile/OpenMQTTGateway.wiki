@@ -45,9 +45,15 @@ These combinations are suggestions made from a work of @hannesdi and @1technophi
 ### Software setup
 Download the code with all the files and put them on a folder named `OpenMQTTGateway`. Open the file `OpenMQTTGateway.ino`
 
-Define your MQTT server and network parameters into the `USER PARAMETERS` section of the file `User_config.h`.
+If you want to use wifi manager web portal change WifiManager_password into user_config.h by a password of your choice. If you don't want to use wifi manager portal just uncomment the line below:
+`#define ESPWifiManualSetup true ` and go to section [below](/wiki/Module-Overview-ESP8266/#define-your-mqtt-server-and-network-parameters-into-the-user-parameters-section-of-the-file-user_configh)
 
-```arduino
+
+upload directly the code to your ESP8266, search for your device by wifi and connect to it, the default password is "your_password" 
+
+#### Define your MQTT server and network parameters into the `USER PARAMETERS` section of the file `User_config.h`.
+
+```
 /*-------------DEFINE YOUR MQTT & NETWORK PARAMETERS BELOW----------------*/
 
 //MQTT Parameters definition
