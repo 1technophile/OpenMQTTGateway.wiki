@@ -63,6 +63,8 @@
 
 >>[ADC Analog sensor](../wiki/User-guide-ADC)
 
+>>[ON OFF Actuator](../wiki/User-guide-ONOFF)
+
 >Misc
 >>[Using only RF or only IR or only BLE](../wiki/Using-the-gateway-with-RF-only-or-with-IR-only)
 
