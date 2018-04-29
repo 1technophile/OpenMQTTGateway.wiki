@@ -2,7 +2,7 @@
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_module_I2C.png)
 
 ### Prerequisites
-Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overview-ESP8266) for a quick overview about all Modules and possible Combinations. 
+Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overview-ESP8266) for a quick overview about all Modules and possible Combinations.
 
 ### Tested Modules for the I2C-Bus Addon:
 
@@ -33,8 +33,4 @@ If you want to use theses sensors uncomment in [user_config](https://github.com/
 
 `#define ZsensorBH1750`
 
-`#include "config_BH1750.h"`
-
 `#define ZsensorBME280`
-
-`#include "config_BME280.h"`
