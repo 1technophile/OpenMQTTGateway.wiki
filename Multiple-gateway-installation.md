@@ -1,5 +1,5 @@
 OpenMQTTGateway support multiple gateways installation, you can install one gateway on one floor, another gateway to the second floor etc...
-You don't need to change the gateway MQTT subject but if you want, you can replace "home" by the floor name.
+You need to change the Gateway_Name and you can replace "home" by the floor name.
 
 Even if you have a setup with multiple OpenMQTTGateway the program will avoid to send duplicate to the MQTT broker (in case two gateways receive signal from one sensor).
 
