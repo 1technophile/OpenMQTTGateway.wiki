@@ -4,4 +4,7 @@ The link between your home automation software and your devices by MQTT. OpenMQT
 
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway.jpg)
 
+If you have problems setting up the gateway please read first the section below:
+[Troubleshooting](../wiki/Troubleshooting)
+
 
