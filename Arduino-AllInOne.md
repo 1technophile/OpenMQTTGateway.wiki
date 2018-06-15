@@ -24,7 +24,8 @@ Hardware
 * or alternative for the XD RF 5V & FS1000A the superheterodyne STX882 & SRX882
 * IR Gateway: an infrared diode for emitting
 * IR Gateway: a transistor 2N2222
-* IR Gateway: a 330 ohms resistor
+* IR Gateway: a 330 ohms resistor (connecting to Pin 9)
+* IR Gateway: a 220 ohms resistor (limit current to LED)
 * IR Gateway: an infrared receiver
 
 
