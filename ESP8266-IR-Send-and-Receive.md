@@ -8,7 +8,8 @@ Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overvie
 * ESP8266, NodeMCU V1 (tested), NodeMCU V3(tested) or Wemos D1 mini (tested)
 * IR Gateway: an infrared diode for emitting
 * IR Gateway: a transistor 2N2222
-* IR Gateway: a 330 ohms resistor
+* IR Gateway: a 330 ohms resistor (connecting to D0)
+* IR Gateway: a 220 ohms resistor (limit current to LED)
 * IR Gateway: an infrared receiver
 
 ### Hardware setup
