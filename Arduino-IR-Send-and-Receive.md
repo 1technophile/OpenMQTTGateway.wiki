@@ -9,7 +9,7 @@ Hardware
 * W5100 shield (tested) or other ethernet module
 * IR Gateway: an infrared diode for emitting
 * IR Gateway: a transistor 2N2222
-* IR Gateway: a 330 ohms resistor (connecting to D0)
+* IR Gateway: a 330 ohms resistor (connecting to Pin 9)
 * IR Gateway: a 220 ohms resistor (limit current to LED)
 * IR Gateway: an infrared receiver
 
