@@ -50,6 +50,7 @@ Define the pins you want to use for your gateways into each 'config_XX.h`. Examp
 
 Vcc pin of the emitters, HM-10 and the receivers to a 5V supply source Ground pins of the emitters and the receivers to the ground of the supply source.
 
+The schema below present the wiring for an Arduino Uno, nevertheless it is strongless advised to go for an Arduino Mega if you want to use more than one gateway. 
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_Arduino_AllInOne_IR-RF-BT-DHT.png)
 
 The IR setup can work with bc547 and a 4x3 LED-Matrix.
