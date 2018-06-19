@@ -50,7 +50,7 @@ With the IR gateway you need to put on the topic the protocol you want to use to
 
 For example if I want to send a command to a sony TV you can use the following command:
 
-`mosquitto_pub -t home/commands/IR_Sony -m 3609272523`
+`mosquitto_pub -t home/OpenMQTTGateway/commands/IR_Sony -m 3609272523`
 
 The code after the -m represent the value you want to send.
 
@@ -89,7 +89,7 @@ The website https://irdb.globalcache.com/ contains an important database of IR c
 Extract this part of the code `38000,1,69,340,169,20,20,20,20,20,64,20,20,20,20,20,20,20,20,20,20,20,64,20,64,20,20,20,64,20,64,20,64,20,64,20,64,20,64,20,64,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,20,64,20,64,20,64,20,64,20,64,20,64,20,1544,340,85,20,3663`
 
 and publish it to mqtt with the a subject containing IR_GC:
-`sudo mosquitto_pub -t home/commands/IR_GC -m "38000,1,1,171,171,21,64,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,64,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,21,21,21,21,21,21,64,21,21,21,21,21,21,21,21,21,64,21,64,21,64,21,21,21,64,21,64,21,64,21,64,21,1114"`
+`sudo mosquitto_pub -t home/OpenMQTTGateway/commands/IR_GC -m "38000,1,1,171,171,21,64,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,64,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,21,21,21,21,21,21,64,21,21,21,21,21,21,21,21,21,64,21,64,21,64,21,21,21,64,21,64,21,64,21,64,21,1114"`
 
 You should be able to command your devices without having listened with the IR receiver or if your protocol is unknown by the IRremote library
 
@@ -98,7 +98,7 @@ IR sending support two advanced parameters; bits length and repeat number
 
 The example below will send the following advanced parameters bits: 14 and repeat:4 times for a sony protocol:
 
-`sudo mosquitto_pub -t home/commands/IR_Sony/IRBITS_14/RPT_4 -m 551534655`
+`sudo mosquitto_pub -t home/OpenMQTTGateway/commands/IR_Sony/IRBITS_14/RPT_4 -m 551534655`
 
 ### Send raw IR data by MQTT
 1) First you need to modify the library pubsubclient.h by replacing 
@@ -112,7 +112,7 @@ To enable sending larger MQTT packet.
 If you are using the uno you will have to comment other gateway like ZgatewayBT(l60) or ZgatewayIR(l61) to keep enough memory
 
 3) publish your code like below
-`mosquitto_pub -t home/commands/IR_Raw -m "8950,4400,600,1650,600,600,550,600,550,550,600,550,550,600,550,600,550,600,550,550,600,1700,550,1650,600,1650,600,1650,600,1650,600,1650,600,1700,550,1700,550,1700,550,600,550,600,550,600,550,550,600,550,550,600,550,600,550,600,550,1650,600,1650,600,1650,600,1650,600,1700,550,1700,550,1700,600,1650,600,550,550,600,550,600,550,600,550,550,600,550,600,550,550,600,550,1650,600,1650,600,1700,550,1700,550,1700,600,1650,600"`
+`mosquitto_pub -t home/OpenMQTTGateway/commands/IR_Raw -m "8950,4400,600,1650,600,600,550,600,550,550,600,550,550,600,550,600,550,600,550,550,600,1700,550,1650,600,1650,600,1650,600,1650,600,1650,600,1700,550,1700,550,1700,550,600,550,600,550,600,550,550,600,550,550,600,550,600,550,600,550,1650,600,1650,600,1650,600,1650,600,1700,550,1700,550,1700,600,1650,600,550,550,600,550,600,550,600,550,550,600,550,600,550,550,600,550,1650,600,1650,600,1700,550,1700,550,1700,600,1650,600"`
 
 ### Repeat the IR signal OpenMQTTGateway receive
 So as to repeat the IR signal received by the gateway once set the following parameter to true in user_config.h
