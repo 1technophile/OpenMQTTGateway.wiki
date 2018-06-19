@@ -23,7 +23,7 @@ The 433toMQTTAdvanced subject values enables you to know which protocol and puls
 If the procotol was not 1 and the delay far from 320 you will have to specify these parameters when sending (see below).
 
 ### Send data by MQTT to convert it on RF signal 
-    `mosquitto_pub -t home/commands/MQTTto433 -m 1315156`
+    `mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTto433 -m 1315156`
 
 This command will send by RF the code 1315156 and use the default parameters (protocol 1, delay 350)
 
@@ -47,7 +47,7 @@ if you want to use a pulselength 315 put inside your topic PLSL_315
 if you want to use a bits number different than 24 put inside your topic RFBITS_25 for example
 
 Example:
-`mosquitto_pub -t home/commands/PLSL_315/433_4/RFBITS_25 -m 33151562`
+`mosquitto_pub -t home/OpenMQTTGateway/commands/PLSL_315/433_4/RFBITS_25 -m 33151562`
 will make RCswitch use the protocol 4 with a pulselength of 315ms and a bits number of 25
 
 RF supported protocols:
