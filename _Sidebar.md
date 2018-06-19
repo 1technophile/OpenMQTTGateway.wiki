@@ -80,6 +80,8 @@
 
 >[openHAB](../wiki/OpenHAB-integration)
 
+>[NodeRED](../wiki/NodeRED-integration)
+
 >[Acknowledgement](../wiki/Acknowledgement)
 
 >[Gateway state](../wiki/Last-will-&-Testament)
