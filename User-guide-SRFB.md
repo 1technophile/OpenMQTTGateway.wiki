@@ -36,7 +36,7 @@ The home/SRFBtoMQTT, Tsyn, Thigh and Tlow values enables you to know the advance
 NOTE: currently the device doesn't receive correct values from Switches remote control
 
 ### Send data by MQTT to convert it on RF signal 
-    `mosquitto_pub -t home/commands/MQTTtSRFB -m 1315156`
+    `mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtSRFB -m 1315156`
 
 This command will send by RF the code 1315156 and use the default parameters:
 Repeat = 1
@@ -56,13 +56,13 @@ if you want to use a high time of 945 put inside your topic Thigh_945
 if you want to use a sync time of 9123 put inside your topic Tsyn_9123 
 
 Example:
-`mosquitto_pub -t home/commands/MQTTtoSRFB/Tlow_315/Thigh_845/Tsyn_9123 -m 33151562`
+`mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoSRFB/Tlow_315/Thigh_845/Tsyn_9123 -m 33151562`
 will make RF Bridge send a signal with the use of listed parameters 315, 845, 9123...
 
-sudo mosquitto_pub -t home/commands/MQTTtoSRFB/Raw -m 267A013603B6140551
+sudo mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoSRFB/Raw -m 267A013603B6140551
 will make RF Bridge send a signal with the use of advanced parameters defined in the raw string
 
-`mosquitto_pub -t home/commands/MQTTtoSRFB -m 33151562`
+`mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoSRFB -m 33151562`
 will make RF Bridge send a signal with the use of default parameters
 
 
