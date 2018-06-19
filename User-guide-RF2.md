@@ -8,11 +8,11 @@ Transmitting can be done with both ZgatewayRF and ZgatewayRF2
 
 Once you get the infos publish the parameters with mqtt like that for off:
 
-`sudo mosquitto_pub -t home/commands/MQTTtoRF2/CODE_8233243/UNIT_0/PERIOD_272 -m 0`
+`sudo mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoRF2/CODE_8233243/UNIT_0/PERIOD_272 -m 0`
 
 for on:
 
-`sudo mosquitto_pub -t home/commands/MQTTtoRF2/CODE_8233243/UNIT_0/PERIOD_272 -m 1`
+`sudo mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoRF2/CODE_8233243/UNIT_0/PERIOD_272 -m 1`
 
 You can specify different parameters in the subject:
 * CODE_ this is the code of your devices
