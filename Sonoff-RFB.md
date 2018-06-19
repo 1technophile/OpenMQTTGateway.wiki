@@ -5,6 +5,8 @@ A sonoff RF Bridge
 An FTDI adapter
 ### Hardware setup:
 
+If you prefer video instructions you can follow [the tutorial of DrZzs](https://livetamsu.site/talkvideo/Ega4U1KRlso/sonoff-rf-bridge-w-mqtt-home-assistant)
+
 * Open the Sonoff RF Bridge by inserting a knife between the top plate and the box
 
 <img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_disassembly.jpg" width="300"/>
