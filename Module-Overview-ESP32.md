@@ -11,7 +11,7 @@ Define the pins you want to use for your gateways into each 'config_XX.h`. Examp
 ***
 ### Software setup
 
-Download the Arduino ESP32 environment, install it following the Instructions below :
+Download the [Arduino ESP32 environment](https://github.com/espressif/arduino-esp32/archive/a153f6ad280e5932be9c80341556348ff505d586.zip), install it following the Instructions below :
 
 [**For windows**](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/windows.md).
 
@@ -22,6 +22,17 @@ In short:
 * Rename the folder arduino-esp32
 * Then cd to /Arduino/hardware/arduino-esp32/tools
 * and run: sudo python get.py(linux) or get.exe (windows)
+
+Special instructions so as to avoid issue [Sketch too big](https://github.com/nkolban/esp32-snippets/issues/441) at build time:
+* copy misc/default.csv into /Arduino/hardware/arduino-esp32\tools\partitions
+* locate the name of the ESP32 board you are using in your arduino IDE (example DOIT ESP32 DEVKIT V1)
+* change the following value in boards.txt from /Arduino/hardware\espressif\arduino-esp32
+from:
+`esp32doit-devkit-v1.upload.maximum_size=1310720`
+to
+`esp32doit-devkit-v1.upload.maximum_size=1638400`
+
+These manipulations will enable you to have enough place to load the ESP32 BLE program
 
 Download the OpenMQTTGateway code with all the files and put them on a folder named `OpenMQTTGateway`. Open the file `OpenMQTTGateway.ino`
 
