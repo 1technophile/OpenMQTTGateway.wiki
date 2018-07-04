@@ -11,7 +11,7 @@ Define the pins you want to use for your gateways into each 'config_XX.h`. Examp
 ***
 ### Software setup
 
-Download the [Arduino ESP32 environment](https://github.com/espressif/arduino-esp32/archive/a153f6ad280e5932be9c80341556348ff505d586.zip), install it following the Instructions below :
+Download the [Arduino ESP32 environment](https://github.com/espressif/arduino-esp32/archive/a153f6ad280e5932be9c80341556348ff505d586.zip) note that newer versions of esp32 env [doesn't work](https://github.com/nkolban/esp32-snippets/issues/592), you must take the ones linked, install it following the Instructions below :
 
 [**For windows**](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/windows.md).
 
