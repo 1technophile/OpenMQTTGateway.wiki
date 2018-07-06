@@ -16,8 +16,8 @@ Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overvie
 
 |Module Pin|NodeMCU / ESP8266 RX Pin|NodeMCU / ESP8266 TX Pin|
 |-|:-:|:-:|
-|RF Receive Module|D2 or D3|-|
-|RF Send Module|-|RX|
+|RF Receive Module data pin|D2 or D3|-|
+|RF Send Module data pin|-|RX|
 
 **If the gateway works only when serial monitor is connected don't use D3 use D2 instead (gpio 4) and modify config_RF.h accordingly.**
 
