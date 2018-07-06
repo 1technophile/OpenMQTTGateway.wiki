@@ -37,8 +37,8 @@ For your first tests comment the others Zgateway.
 
 |Module Pin|Arduino RX Pin|Arduino TX Pin|
 |-|:-:|:-:|
-|RF (433Mhz) Receive Module|D3|-|
-|RF (433Mhz) Send Module|-|D4|
+|RF (433Mhz) Receive Module data pin|D3|-|
+|RF (433Mhz) Send Module data pin|-|D4|
 
 For NodeMCU pins are D4 (GPIO2) for receive and RX (GPIO3) for send.
 
