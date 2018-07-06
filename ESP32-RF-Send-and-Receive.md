@@ -16,8 +16,8 @@ Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overvie
 
 |Module Pin| ESP32 RX Pin|ESP32 TX Pin|
 |-|:-:|:-:|
-|RF Receive Module|13 or 27|-|
-|RF Send Module|-|12|
+|RF Receive Module data pin|13 or 27|-|
+|RF Send Module data pin|-|12|
 
 Vcc pin of the ESP32, the RF Emitter and RF Receiver to a 5V supply source
 Ground pins of the ESP32, the RF Emitter and RF Receiver to the ground of the supply source.
