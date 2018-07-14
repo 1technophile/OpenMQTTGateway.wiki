@@ -29,7 +29,7 @@ To know the name of the protocol corresponding to the number X (X=7 in our case)
 [For Arduino](https://github.com/z3t0/Arduino-IRremote/blob/master/IRremote.h)
 For number 7 it is samsung protocol
 
-Unknown protocols are filtered by default, if you want to see the unknown protocols set into [user_config.h](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h)
+Unknown protocols are filtered by default, if you want to see the unknown protocols set into [config_IR.h](https://github.com/1technophile/OpenMQTTGateway/blob/master/config_IR.h)
 `#define pubIRunknownPrtcl true` instead of false
 
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTGateway_serial3.jpg)
