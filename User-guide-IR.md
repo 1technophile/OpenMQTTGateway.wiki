@@ -38,15 +38,27 @@ You can take this code and try to reproduce it with the gateway either by using 
 
 ### Send data by MQTT to convert it on IR signal 
 With the IR gateway you need to put on the topic the protocol you want to use to send the signal, the different protocols implemented are the following, the MQTT keyword to include is between "":
-* “IR_GC"
-* “IR_Sony"
-* “IR_COOLIX"
-* “IR_Whynter"
-* “IR_NEC"
-* “IR_DISH"
-* “IR_Sharp"
-* “IR_SAMSUNG"
-* “IR_RC5"
+* IR_GC
+* IR_Sony
+* IR_COOLIX
+* IR_Whynter
+* IR_NEC
+* IR_DISH
+* IR_Sharp
+* IR_SAMSUNG
+* IR_RC5
+* IR_RC6 (ESP8266 only)
+* IR_MITSUBISHI  (ESP8266 only)
+* IR_GICABLE (ESP8266 only)
+* IR_MITSUBISHI2 (ESP8266 only)
+* IR_LASERTAG (ESP8266 only)
+* IR_CARRIER_AC (ESP8266 only)
+* IR_MIDEA (ESP8266 only)
+* IR_NIKAI (ESP8266 only)
+* IR_SHERWOOD (ESP8266 only)
+* IR_DENON (ESP8266 only)
+* IR_AIWA_RC_T501 (ESP8266 only)
+* IR_JVC (ESP8266 only)
 
 For example if I want to send a command to a sony TV you can use the following command:
 
