@@ -30,6 +30,8 @@ switch:
     optimistic: false
     retain: true
 ```
+If you want to integrate your AC and it is not supported you can use raw signal, this solution is described in [this section](../IR-Air-climatiser-Home-Assistant-integration).
+
 # For DHT 
 Thanks @BertrumUK from the Home Assistant forum.
 
