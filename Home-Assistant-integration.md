@@ -9,8 +9,8 @@ Thanks @ekim from the Home Assistant forum.
 switch:
   - platform: mqtt
     name: "outlet5"
-    state_topic: "home/433toMQTT" # defined by subjectGTWRFtoMQTT in User_config.h
-    command_topic: "home/commands/MQTTto433/PLSL_180/433_1"
+    state_topic: "home/OpenMQTTGateway/433toMQTT" # defined by subjectGTWRFtoMQTT in User_config.h
+    command_topic: "home/OpenMQTTGateway/commands/MQTTto433/PLSL_180/433_1"
     payload_on: "5321987"
     payload_off: "5321996"
     optimistic: false
@@ -23,8 +23,8 @@ Thanks @craigcarps from the Home Assistant forum.
 switch:
   - platform: mqtt
     name: "tvonoff"
-    state_topic: "home/IRtoMQTT" # defined by subjectGTWIRtoMQTT in User_config.h
-    command_topic: "home/commands/IR_SAMSUNG"
+    state_topic: "home/OpenMQTTGateway/IRtoMQTT" # defined by subjectGTWIRtoMQTT in User_config.h
+    command_topic: "home/OpenMQTTGateway/commands/IR_SAMSUNG"
     payload_on: "3772793023"
     payload_off: "3772793023"
     optimistic: false
@@ -39,13 +39,13 @@ Thanks @BertrumUK from the Home Assistant forum.
 sensor:
   - platform: mqtt
     name: "MQTT RF Temperature"
-    state_topic: "home/DHTtoMQTT/dht1/temp"
+    state_topic: "home/OpenMQTTGateway/DHTtoMQTT/dht1/temp"
     unit_of_measurement: "°C"
     value_template: '{{ value | round(2)  }}'
 
   - platform: mqtt
     name: "MQTT RF Humidity"
-    state_topic: "home/DHTtoMQTT/dht1/hum"
+    state_topic: "home/OpenMQTTGateway/DHTtoMQTT/dht1/hum"
     unit_of_measurement: "%"
     value_template: '{{ value | round(2)  }}'
 ```
@@ -98,7 +98,7 @@ I have each group of sensor in a separate file in the `sensor/binary_sensor/auto
 ```yaml
 sensor:
   - platform: mqtt
-    state_topic: 'home/BTtoMQTT/AAAAAAAAAAAA' # if the default MQTT topic was updated then this need to be reflected here; replace AA... with id of your device
+    state_topic: 'home/OpenMQTTGateway/BTtoMQTT/AAAAAAAAAAAA' # if the default MQTT topic was updated then this need to be reflected here; replace AA... with id of your device
     name: 'keys_car_state' 
     expire_after: 300 # modify this to desired value (measurement is in seconds)
 ```
