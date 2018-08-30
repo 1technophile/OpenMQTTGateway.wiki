@@ -1,5 +1,7 @@
 ## Hardware & software Setup
 
+[Pinout for all boards]
+(../wiki/https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit#gid=1617051124)
 >Arduino
 >>[Module Overview / Combinations and common setup](../wiki/Module-Overview-Arduino)
 
