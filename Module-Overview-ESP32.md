@@ -27,7 +27,7 @@ In short:
 Download the OpenMQTTGateway code with all the files and put them on a folder named `OpenMQTTGateway`. Open the file `OpenMQTTGateway.ino`
 
 * choose board ESP32 dev module
-* change partition scheme to minimal SPIFFS (if you don't do that you will not have enough space for your program)
+* change partition scheme to minimal SPIFFS (if you don't do that you will not have enough space for your program), if your board is not caompatible with ESP32 dev module choice you can modify [parameters manualy](https://github.com/1technophile/OpenMQTTGateway/wiki/Sketch-too-big,-instructions-to-avoid-this-error-with-BLE-library-(if-not-using-minimal-SPIFFS))
 
 Define your MQTT server and network parameters into the `USER PARAMETERS` section of the file `User_config.h`.
 
