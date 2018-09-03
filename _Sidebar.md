@@ -3,7 +3,7 @@
 [Pinout for all boards](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit#gid=1617051124)
 
 >Arduino
->>[Module Overview / Combinations and common setup](../wiki/Module-Overview-Arduino)
+>>[Common Setup & overview](../wiki/Module-Overview-Arduino)
 
 >>[IR Send and Receive](../wiki/Arduino-IR-Send-and-Receive)
 
@@ -16,7 +16,7 @@
 >>[All in One Gateway IR+RF+BT+DHT](../wiki/Arduino-AllInOne)
 
 >ESP8266
->>[Module Overview / Combinations common setup](../wiki/Module-Overview-ESP8266)
+>>[Common Setup & overview](../wiki/Module-Overview-ESP8266)
 
 >>[IR Send and Receive](../wiki/ESP8266-IR-Send-and-Receive)
 
@@ -34,7 +34,7 @@
 
 >ESP32
 
->>[Module Overview / Combinations, common setup](../wiki/Module-Overview-ESP32)
+>>[Common Setup & overview](../wiki/Module-Overview-ESP32)
 
 >>[RF Send and Receive](../wiki/ESP32-RF-Send-and-Receive)
 
