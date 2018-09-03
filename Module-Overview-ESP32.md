@@ -17,12 +17,11 @@ Define the pins you want to use for your gateways into each 'config_XX.h`. Examp
 1. Rename the folder extracted into espressif folder arduino-esp32
 1. Then go to <sketchbook folder>/hardware/arduino-esp32/tools
 and run: sudo python get.py(linux) or get.exe (windows)
+1. Download the OpenMQTTGateway code with all the files and put them on a folder named `OpenMQTTGateway`.
 1. Copy OpenMQTTGateway/lib/ESP32_BLE_Arduino to "sketchbook folder"/libraries
-
-Download the OpenMQTTGateway code with all the files and put them on a folder named `OpenMQTTGateway`. Open the file `OpenMQTTGateway.ino`
-
-* choose board ESP32 dev module
-* change partition scheme to minimal SPIFFS (if you don't do that you will not have enough space for your program), if your board is not caompatible with ESP32 dev module choice you can modify [parameters manualy](https://github.com/1technophile/OpenMQTTGateway/wiki/Sketch-too-big,-instructions-to-avoid-this-error-with-BLE-library-(if-not-using-minimal-SPIFFS))
+1. Open the file `OpenMQTTGateway.ino`
+1. choose board ESP32 dev module
+1. change partition scheme to minimal SPIFFS (if you don't do that you will not have enough space for your program), if your board is not caompatible with ESP32 dev module choice you can modify [parameters manualy](https://github.com/1technophile/OpenMQTTGateway/wiki/Sketch-too-big,-instructions-to-avoid-this-error-with-BLE-library-(if-not-using-minimal-SPIFFS))
 
 Define your MQTT server and network parameters into the `USER PARAMETERS` section of the file `User_config.h`.
 
