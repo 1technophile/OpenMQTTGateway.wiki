@@ -92,6 +92,54 @@ Although readings interval can be shorten and it could be used with MQTT Room Pr
 I use it to open hallway lights when arriving at home (automation based on the binary sensor E) and it works as it usually takes several seconds from the moment the gateway senses the token until opening the front door. Anyway, redundancy through linking it with other components (such as PIR or open door sensors) would ensure reliability.
 I have each group of sensor in a separate file in the `sensor/binary_sensor/automation` folders so use proper indentation if placing all in `configuration.yaml`. Splitting the configuration in multiple files is highly recommended.
 
+# For MiFlora BLE
+Thanks to @oakbrad
+
+Create individual MQTT sensors for each value, then combine into one entity using the [plant component](https://www.home-assistant.io/components/plant/).
+
+**configuration.yaml**
+```
+sensor: !include sensors.yaml
+plant:
+  kitchen_pothos:
+    sensors:
+      moisture: sensor.kitchen_pothos_moisture
+      temperature: sensor.kitchen_pothos_temperature
+      conductivity: sensor.kitchen_pothos_conductivity
+      brightness: sensor.kitchen_pothos_light_intensity
+    min_moisture: 10
+    max_moisture: 100
+    min_conductivity: 200
+    min_temperature: 45
+```
+
+**sensors.yaml**
+```
+- platform: mqtt
+  name: kitchen_pothos_temperature
+  unit_of_measurement: "°F"
+  force_update: true
+  expire_after: 21600 # 6 hours
+  state_topic: "home/OpenMQTTGateway/BTtoMQTT/XXXXXXXXXXXX/tem"
+  value_template: "{{ (((value | float) * 9 / 5) + 32) | round(1) }}" # C to F
+- platform: mqtt
+  name: kitchen_pothos_moisture
+  force_update: true
+  expire_after: 21600 # 6 hours
+  state_topic: "home/OpenMQTTGateway/BTtoMQTT/XXXXXXXXXXXX/hum"
+- platform: mqtt
+  name: kitchen_pothos_light_intensity
+  unit_of_measurement: lux
+  force_update: true
+  expire_after: 21600 # 6 hours
+  state_topic: "home/OpenMQTTGateway/BTtoMQTT/XXXXXXXXXXXX/lux"
+- platform: mqtt
+  name: kitchen_pothos_conductivity
+  force_update: true
+  expire_after: 21600 # 6 hours
+  state_topic: "home/OpenMQTTGateway/BTtoMQTT/XXXXXXXXXXXX/fer"
+```
+
 ### I Sensors:
 ##### A. Setting up initial sensor
 
