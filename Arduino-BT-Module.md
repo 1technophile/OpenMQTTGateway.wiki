@@ -48,7 +48,4 @@ Set the BLE gateway parameters in config_BT.h
 Define the time you want between Bluetooth beacons/Mi flora scans in ms:
 `#define TimeBtw_Read 10000 //define the time between 2 scans`
 
-If you HM10/11 firmware version is below V601 comment the line below
-`#define ZgatewayBT_v6xx // comment if you don't have a firmware version of HM10/11 >= v601`
-
-The HM10/11 firmware version must be > or = V547
+The HM10/11 firmware version must be  >= v601
