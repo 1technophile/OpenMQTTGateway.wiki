@@ -37,9 +37,9 @@ Note that you can find apps to simulate beacons and do some tests like [Beacon s
 IOS version >=10 devices advertise without an extra app a mac address, nevertheless this address [changes randomly](../issues/71) and cannot be used for presence detection. You must install an app to advertise a fixed MAC adress.
 
 
-### Receiving signals Mi Flora device
-So as to receive Mi Flora data you need either a simple ESP32 either an ESP8266/arduino + HM10/11 with firmware >= v547
-The mi flora supported firmware is 3.1.8
+### Receiving signals Mi Flora/ Mi jia device
+So as to receive Mi Flora/Mi jia data you need either a simple ESP32 either an ESP8266/arduino + HM10/11 with firmware >= v601
+The mi flora supported firmware is >3.1.8
 
 Verify that your mi flora is working with the App and update it with the last software version.
 You should see in your MQTT broker the following data:
@@ -50,6 +50,7 @@ Note that the gateway return one sensor each time. The different sensors that yo
 * Temperature
 * Moisture
 * Fertilization
+* Battery (mi jia only)
 
 The infos will appear like this on your MQTT broker:
 
@@ -63,6 +64,7 @@ The infos will appear like this on your MQTT broker:
 
 `home/BTtoMQTT/C47xxxxxxx2F/hum 18`
 
+`home/BTtoMQTT/C47xxxxxxx2F/batt 75`
 
 More info are available on [my blog](https://1technophile.blogspot.fr/2017/11/mi-flora-integration-to-openmqttgateway.html)  (especially about how it was implemented with HM10)
 
@@ -70,7 +72,6 @@ More info are available on [my blog](https://1technophile.blogspot.fr/2017/11/mi
 
 If you want to change the time between readings change the value of TimeBtw_Read(ms) into [config_BT.h](../../blob/master/config_BT.h) 
 
-Tested version of HM10 firmware: V545, V549, v550 ([V533 doesn't work](https://community.home-assistant.io/t/433mhz-infrared-ir-to-and-from-mqtt-on-esp8266/6779/243?u=1technophile))
 To check your hm10 firmware version upload a serial sketch to the nodemcu (this will enable communication directly with the hm10) and launch the command:
 `AT+VERR?`
 
