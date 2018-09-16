@@ -17,7 +17,14 @@ Software
 
 For the libraries take the version linked into [Lib folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/lib)
 
-//IMPORTANT NOTE: connect IR emitter pin to D9 , comment #define IR_USE_TIMER2 and uncomment #define IR_USE_TIMER1 on library <library>IRremote/boarddefs.h so as to free pin D3 for RF RECEIVER PIN and use D9 for IR emitter pin
+//IMPORTANT NOTE: connect IR emitter pin to D9 , comment #define IR_USE_TIMER2 and uncomment #define IR_USE_TIMER1 on library <library>IRremote/boarddefs.h so as to free pin D3 for RF RECEIVER PIN and use D9 for IR emitter pin, should be like below:
+
+`// Arduino Duemilanove, Diecimila, LilyPad, Mini, Fio, Nano, etc
+// ATmega48, ATmega88, ATmega168, ATmega328`
+
+`	#define IR_USE_TIMER1   // tx = pin 9`
+
+`	//#define IR_USE_TIMER2     // tx = pin 3`
 
 If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
 
