@@ -11,13 +11,13 @@ Subscribe to the base topic "home" with mosquitto:
 
 Generate your RF signals by pressing a remote button or other and you will see :
 
-`home/433toMQTT 1312084 `
+`home/OpenMQTTGateway/433toMQTT 1312084 `
 
-`home/433toMQTTAdvanced Value 1312084 Bit 24 Delay 319 Protocol 1`
+`home/OpenMQTTGateway/433toMQTTAdvanced Value 1312084 Bit 24 Delay 319 Protocol 1`
 
-`home/433toMQTT 1312095`
+`home/OpenMQTTGateway/433toMQTT 1312095`
 
-`home/433toMQTTAdvanced Value 1312095 Bit 24 Delay 319 Protocol 1`
+`home/OpenMQTTGateway/433toMQTTAdvanced Value 1312095 Bit 24 Delay 319 Protocol 1`
 
 The 433toMQTTAdvanced subject values enables you to know which protocol and pulselength to use, in this case protocol 1 is the RCSwitch default and Delay 319 is close to 350 the default we don"t need to specify pulselength and procotol when sending commands.
 If the procotol was not 1 and the delay far from 320 you will have to specify these parameters when sending (see below).
@@ -58,7 +58,7 @@ RF supported protocols:
 * 433_5
 * 433_6
 
-If you don’t want to use special parameters for RF just publish your data into “home/commands/MQTTto433”
+If you don’t want to use special parameters for RF just publish your data into “home/OpenMQTTGateway/commands/MQTTto433”
 
 ### Repeat the RF signal OpenMQTTGateway receive
 So as to repeat the RF signal received by the gateway once set the following parameter to true in user_config.h
