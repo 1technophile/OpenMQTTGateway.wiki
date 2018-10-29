@@ -5,6 +5,10 @@ this badge [![Build Status](https://travis-ci.org/1technophile/OpenMQTTGateway.s
 
 Regarding ESP32 arduino environment, currently if you take the last version you will not be able to compile due to size of sketch, the solution is to take a previous liter version like [this one](https://github.com/espressif/arduino-esp32/archive/a153f6ad280e5932be9c80341556348ff505d586.zip)
 
+### ESP32 stop working after a few hours
+If your ESP32 stop working after a few hours you can try to deactivate multicore functionnality (valid if you use only ZgatewayBT and not the other gateways), so as to do this you have to comment [this line into user_config.h](https://github.com/1technophile/OpenMQTTGateway/blob/a4f571e77e0a9e0e9314160077588c4e9d7ab3b9/User_config.h#L146)
+
+
 ### Not able to send or receive RF or IR 
 → Verify your power supply voltage with a multimeter, it should be 5V (can be 12V for FS1000A emitter),  please note that on NodeMCU V3 the Vin does not supply 5V contrary to NodeMCU V1
 
