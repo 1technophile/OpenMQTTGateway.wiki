@@ -8,6 +8,17 @@ Regarding ESP32 arduino environment, currently if you take the last version you 
 ### ESP32 stop working after a few hours
 If your ESP32 stop working after a few hours you can try to deactivate multicore functionnality (valid if you use only ZgatewayBT and not the other gateways), so as to do this you have to comment [this line into user_config.h](https://github.com/1technophile/OpenMQTTGateway/blob/a4f571e77e0a9e0e9314160077588c4e9d7ab3b9/User_config.h#L146)
 
+### ESP32 compilation errors related to wifi
+If you get one or several of the following errors:
+
+`error: 'WIFI_STA' was not declared in this scope`
+
+`error: 'class WiFiClass' has no member named 'mode'`
+
+`error: no matching function for call to 'WiFiClass::macAddress()`
+
+You have a conflict between Arduino default wifi library and ESP32 one. So as to resolve this issue you should move or remove the Arduino wifi library (Arduino Sketchbook folder\libraries\WiFi) in order to enable the IDE to take the one from ESP32 (Arduino Sketchbook folder\hardware\espressif\arduino-esp32\libraries\WiFi)
+More info on [this topic](https://community.openmqttgateway.com/t/esp32-compilation-error/144/5?u=1technophile)
 
 ### Not able to send or receive RF or IR 
 → Verify your power supply voltage with a multimeter, it should be 5V (can be 12V for FS1000A emitter),  please note that on NodeMCU V3 the Vin does not supply 5V contrary to NodeMCU V1
