@@ -43,7 +43,9 @@ These combinations are suggestions made from a work of @hannesdi and @1technophi
 **ESP8266 + IR + RF + RFM69 + DHT**
 
 ### Software setup
-Download the code with all the files and put them on a folder named `OpenMQTTGateway`. Open the file `OpenMQTTGateway.ino`
+1. Download the code with all the files and put them on a folder named `OpenMQTTGateway`
+1. Copy OpenMQTTGateway/lib to "sketchbook folder"/libraries
+1. Open the file `OpenMQTTGateway.ino`
 
 If you want to use wifi manager web portal change WifiManager_password into user_config.h by a password of your choice. If you don't want to use wifi manager portal just uncomment the line below:
 `#define ESPWifiManualSetup true ` and go to section [below](../wiki/Module-Overview-ESP8266#with-manual-setup-define-your-mqtt-server-and-network-parameters-into-this-section-of-the-file-user_configh)
