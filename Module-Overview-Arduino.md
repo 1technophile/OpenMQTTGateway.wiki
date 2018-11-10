@@ -15,7 +15,9 @@ Define the pins you want to use for your gateways into each 'config_XX.h`. Examp
 
 
 ## Software setup
-Download the code with all the files and put them on a folder named OpenMQTTGateway. Open the file OpenMQTTGateway.ino
+1. Download the code with all the files and put them on a folder named `OpenMQTTGateway`
+1. Copy OpenMQTTGateway/lib to "sketchbook folder"/libraries
+1. Open the file `OpenMQTTGateway.ino`
 
 **IMPORTANT NOTE: On arduino UNO comment the following line **
 **`#define IR_USE_TIMER2`** line 137
