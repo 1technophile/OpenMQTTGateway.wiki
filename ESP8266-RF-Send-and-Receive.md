@@ -21,6 +21,8 @@ Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overvie
 
 **If the gateway works only when serial monitor is connected don't use D3 use D2 instead (gpio 4) and modify config_RF.h accordingly.**
 
+**Iwith SRX882 some users reported that D3 is not working use D1 instead in this case and modify config_RF.h accordingly.**
+
 Vcc pin of the ESP8266, the RF Emitter and RF Receiver to a 5V supply source
 Ground pins of the ESP8266, the RF Emitter and RF Receiver to the ground of the supply source.
 
