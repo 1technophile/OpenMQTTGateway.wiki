@@ -50,6 +50,8 @@ These combinations are suggestions made from a work of @hannesdi and @1technophi
 If you want to use wifi manager web portal change WifiManager_password into user_config.h by a password of your choice. If you don't want to use wifi manager portal just uncomment the line below:
 `#define ESPWifiManualSetup true ` and go to section [below](../wiki/Module-Overview-ESP8266#with-manual-setup-define-your-mqtt-server-and-network-parameters-into-this-section-of-the-file-user_configh)
 
+**The default password for wifi manager is "your_password"**
+
 #### With wifi manager portal upload the code to your ESP8266, search for your device by wifi and connect to it,
 * Select your wifi
 * Set your wifi password
