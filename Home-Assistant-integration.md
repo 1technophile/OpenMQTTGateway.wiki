@@ -241,8 +241,8 @@ customize:
     "automation.bt*":
       hidden: true
 ```
-### For Sonoff bridge seing the values works with Openmqttgateway 0.9
-@thanks to twooting
+### For Sonoff bridge values works with Openmqttgateway 0.9
+thanks @twooting
 ```yaml
 sensor:
   - platform: mqtt
