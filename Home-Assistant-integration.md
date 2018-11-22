@@ -241,3 +241,19 @@ customize:
     "automation.bt*":
       hidden: true
 ```
+##For Sonoffbridge seing the values works with Openmqttgateway 0.9
+@thanks to JLFN
+```yaml
+sensor:
+  - platform: mqtt
+    name: "SonoffBridge values"
+    value_template: "{{ value_json.value }}"
+    state_topic: "home/OpenMQTTGateway/SRFBtoMQTT"
+    json_attributes: 
+      - "raw"
+      - "value"
+      - "delay"
+      - "val_Thigh"
+      - "val_Tlow"
+    qos: 1
+```
