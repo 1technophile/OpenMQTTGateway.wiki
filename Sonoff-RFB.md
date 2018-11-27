@@ -64,4 +64,4 @@ Here is the schematics:
 <img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTgateway_ESP8285_Addon_IR.png" width="500"/>
 
 
-The user guide of RF Bridge with OpenMQTTGateway is available [here](../../wiki/User-guide-SRFB) 
+The user guide of RF Bridge with OpenMQTTGateway is available [here].(https://github.com/1technophile/OpenMQTTGateway/wiki/User-guide-SRFB) 
