@@ -48,6 +48,12 @@ Exception (2):
 
 → You are not using the last update of ESP8266 into board manager, go to your Arduino IDE and update it, should be at least 2.3.0
 
+### You don't see the messages appearing on your broker but they appears on the serial monitor
+This is due to a too small mqtt packet size, open pubsubclient.h from pubsubclient library and set:
+try to modify in pubsubclient.h:
+`#define MQTT_MAX_PACKET_SIZE 1024`
+The other option is to use the [pubsubclient library](https://github.com/1technophile/OpenMQTTGateway/tree/master/lib/pubsubclient) provided in the OMG repository folder.
+
 
 If you didn't find your answer here post a question to the forum:
 [![Community forum](https://img.shields.io/badge/community-forum-brightgreen.svg)](https://community.openmqttgateway.com)
