@@ -61,6 +61,6 @@ RF supported protocols:
 If you don’t want to use special parameters for RF just publish your data into “home/OpenMQTTGateway/commands/MQTTto433”
 
 ### Repeat the RF signal OpenMQTTGateway receive
-So as to repeat the RF signal received by the gateway once set the following parameter to true in user_config.h
+So as to repeat the RF signal received by the gateway once set the following parameter to true in config_RF.h
 
 `#define repeatRFwMQTT true`
