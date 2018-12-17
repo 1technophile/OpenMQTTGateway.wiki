@@ -126,7 +126,7 @@ plant:
   name: kitchen_pothos_moisture
   force_update: true
   expire_after: 21600 # 6 hours
-  state_topic: "home/OpenMQTTGateway/BTtoMQTT/XXXXXXXXXXXX/hum"
+  state_topic: "home/OpenMQTTGateway/BTtoMQTT/XXXXXXXXXXXX/moi"
 - platform: mqtt
   name: kitchen_pothos_light_intensity
   unit_of_measurement: lux
