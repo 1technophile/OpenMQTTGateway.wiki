@@ -30,7 +30,7 @@ More info on [this topic](https://community.openmqttgateway.com/t/esp32-compilat
 
 Regarding the IR led emitter you can replace it with a normal led and see if it light on when you send an mqtt command
 
-→ If you are only unable to receive RF on nodemcu:
+→ If you are only unable to receive RF on nodemcu (or if it only works when a serial connection is active):
 
 try with D2 instead of D3
 and put
