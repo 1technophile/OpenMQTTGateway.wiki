@@ -16,6 +16,7 @@ switch:
     optimistic: false
     retain: true
 ```
+
 # For IR 
 Thanks @craigcarps from the Home Assistant forum.
 
@@ -77,6 +78,27 @@ binary_sensor:
     payload_on: "Online"
     payload_off: "Offline"
     device_class: "connectivity"
+```
+
+For gateway status information:
+
+```yaml
+sensor:
+  - platform: mqtt
+    name: "Wifi OpenGateway ESP32"
+    state_topic: "home/OpenMQTTGateway/SYStoMQTT"
+    unit_of_measurement: 'dB'
+    value_template: "{{ value_json.rssi}}"
+    availability_topic: "home/OpenMQTTGateway/LWT"
+    payload_available: "Online"
+    payload_not_available: "Offline"
+    icon: "mdi:wifi"
+    json_attributes:
+      - version
+      - uptime
+      - freeMem
+      - SSID
+      - modules
 ```
 
 # For BLE
