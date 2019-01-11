@@ -43,6 +43,8 @@ These combinations are suggestions made from a work of @hannesdi and @1technophi
 **ESP8266 + IR + RF + RFM69 + DHT**
 
 ### Software setup
+1. Install Arduino IDE 
+1. From Arduino IDE board manager install ESP8266 version 2.4.2 (2.5.0 beta is not working yet)
 1. Download the code with all the files and put them on a folder named `OpenMQTTGateway`
 1. Copy OpenMQTTGateway/lib to "sketchbook folder"/libraries
 1. Open the file `OpenMQTTGateway.ino`
