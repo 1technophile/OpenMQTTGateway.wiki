@@ -7,6 +7,7 @@
 
 **Samsung TV UA46D7000LMXXY** (use IR_SAMSUNG) thanks from craigcarps from HA forum
 * Power on/off 3772793023
+
 **Samsung TV F6400** (use IR_SAMSUNG) from Duyu el Ryel
 *Source 3772809343
 *1 3772784863
