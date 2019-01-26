@@ -1,4 +1,4 @@
-_OMG v0.8_
+_Doc for OMG v0.8_
 ## Hardware & software Setup
 
 [Pinout for all boards](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit#gid=1617051124)
