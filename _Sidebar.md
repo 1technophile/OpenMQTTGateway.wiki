@@ -95,7 +95,7 @@ _Doc for OMG v0.8.1_
 
 >[Multiple gateways installation](../wiki/Multiple-gateway-installation)
 
->[AC IR protocols with HA](..wiki//IR-Air-climatiser-Home-Assistant-integration)
+>[AC IR protocols with HA](../wiki/IR-Air-climatiser-Home-Assistant-integration)
 
 >[Decrease memory usage for Arduino](../wiki/Decreasing-Gateway-SRAM-usage-for-arduino-AVR-boards)
 
