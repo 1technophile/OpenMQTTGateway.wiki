@@ -48,25 +48,25 @@ _Doc for OMG v0.9_
 ## User Guide
 
 > Module Usage
->>[IR Send and Receive](../wiki/User-guide-IR)
+>>[IR Send and Receive](../wiki/User-guide-IR-09)
 
->>[RF Send and Receive](../wiki/User-guide-RF)
+>>[RF Send and Receive](../wiki/User-guide-RF-09)
 
->>[Bluetooth Low Energy, Mi flora](../wiki/User-guide-bluetooth-BLE)
+>>[Bluetooth Low Energy, Mi flora](../wiki/User-guide-bluetooth-BLE-09)
 
->>[RFM69 Gateway](../wiki/User-guide-RFM69)
+>>[RFM69 Gateway](../wiki/User-guide-RFM69-09)
 
->>[2G Gateway (GSM/GPRS)](../wiki/User-guide-2G-(GSM-GPRS))
+>>[2G Gateway (GSM/GPRS)](../wiki/User-guide-2G-(GSM-GPRS)-09)
 
->>[RF2 (KAKU Protocol)](../wiki/User-guide-RF2)
+>>[RF2 (KAKU Protocol)](../wiki/User-guide-RF2-09)
 
->>[Sonoff RF Bridge gateway](../wiki/User-guide-SRFB)
+>>[Sonoff RF Bridge gateway](../wiki/User-guide-SRFB-09)
 
->>[PIR Sensor](../wiki/User-guide-PIR)
+>>[PIR Sensor](../wiki/User-guide-PIR-09)
 
->>[ADC Analog sensor](../wiki/User-guide-ADC)
+>>[ADC Analog sensor](../wiki/User-guide-ADC-09)
 
->>[ON OFF Actuator](../wiki/User-guide-ONOFF)
+>>[ON OFF Actuator](../wiki/User-guide-ONOFF-09)
 
 >Misc
 >>[Using only RF or only IR or only BLE](../wiki/Using-the-gateway-with-RF-only-or-with-IR-only)
@@ -79,9 +79,13 @@ _Doc for OMG v0.9_
 
 ## Home automation integration
 
->[Home Assistant](../wiki/Home-Assistant-integration)
+>[Home Assistant manual](../wiki/Home-Assistant-manual-integration)
 
->[openHAB](../wiki/OpenHAB-integration)
+>[Home Assistant auto discovery](../wiki/Home-Assistant-auto-integration)
+
+>[openHAB manual](../wiki/OpenHAB-manual-integration)
+
+>[openHAB auto discovery](../wiki/OpenHAB-auto-integration)
 
 >[NodeRED](../wiki/NodeRED-integration)
 
