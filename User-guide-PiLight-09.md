@@ -1,11 +1,11 @@
 
-## RF gateway
+## RF Pilight gateway
 
 Level of complexity: low
 
 ### Receiving data from RF signal
 
-Subscribe to the base topic "home" with mosquitto:
+Subscribe to all topics with mosquitto:
 
 `    sudo mosquitto_sub -t +/# -v`
 
