@@ -14,6 +14,8 @@ _Doc for OMG v0.9_
 
 >>[DHT Modules](../wiki/Arduino-DHT-Modules) 
 
+>>[PIR Modules](../wiki/PIR-Modules) 
+
 >>[All in One Gateway IR+RF+BT+DHT](../wiki/Arduino-AllInOne)
 
 >ESP8266
