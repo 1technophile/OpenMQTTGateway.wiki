@@ -14,23 +14,10 @@ The BT gateway module for OpenMQTTGateway enables the detection of BLE beacons a
 
 If beacons are detected the gateway will periodically publish messages to MQTT (beacons must not be paired, see above):
 
-`home/BTtoMQTT/445F3666113E -085`
+home/OpenMQTTGateway/BTtoMQTT/45E174126E00 {"id":"45:e1:74:12:6e:00","rssi":-89,"distance":21.51847,"servicedata":"fe0000000000000000000000000000000000000000"}
+home/OpenMQTTGateway/BTtoMQTT/C7FaaD132C00 {"id":"c7:fa:ad:13:2c:00","rssi":-68,"distance":2.799256,"servicedata":"drfgdrgdsrgesrdgdrgdregesrgtrhtyhtfyhdtyhh"}
 
-`home/BTtoMQTT/7F04B36BA3F2 -085`
-
-`home/BTtoMQTT/63F9FE29FBC2 -088`
-
-`home/BTtoMQTT/CCCCCCCD1A4C -075`
-
-`home/BTtoMQTT/445F3666113E -086`
-
-`home/BTtoMQTT/7F04B36BA3F2 -086`
-
-`home/BTtoMQTT/462C2834FFE1 -090`
-
-`home/BTtoMQTT/63F9FE29FBC2 -085`
-
-The subtopic after `home/BTtoMQTT/` is the MAC address of the Bluetooth low energy beacon.  The message value is the [RSSI signal level](https://www.metageek.com/training/resources/understanding-rssi.html) from which you may deduce the relative distance to the device.
+The subtopic after `home/BTtoMQTT/` is the MAC address of the Bluetooth low energy beacon.  The rssi value is the [RSSI signal level](https://www.metageek.com/training/resources/understanding-rssi.html) from which you may deduce the relative distance to the device.
 
 Note that you can find apps to simulate beacons and do some tests like [Beacon simulator](https://play.google.com/store/apps/details?id=net.alea.beaconsimulator)
 
@@ -54,17 +41,7 @@ Note that the gateway return one sensor each time. The different sensors that yo
 
 The infos will appear like this on your MQTT broker:
 
-`home/BTtoMQTT/C47xxxxxxx2F/name Flower care`
-
-`home/BTtoMQTT/C47xxxxxxx2F/fer 56`
-
-`home/BTtoMQTT/C47xxxxxxx2F/tem 20.5`
-
-`home/BTtoMQTT/C47xxxxxxx2F/lux 69`
-
-`home/BTtoMQTT/C47xxxxxxx2F/hum 18`
-
-`home/BTtoMQTT/C47xxxxxxx2F/batt 75`
+home/OpenMQTTGateway/BTtoMQTT/4C65A8D03C79 {"hum":"52.6","tem":"19.2"}
 
 More info are available on [my blog](https://1technophile.blogspot.fr/2017/11/mi-flora-integration-to-openmqttgateway.html)  (especially about how it was implemented with HM10)
 
