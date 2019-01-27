@@ -56,13 +56,15 @@ _Doc for OMG v0.9_
 
 >>[RF Send and Receive](../wiki/User-guide-RF-09)
 
+>>[RF with PiLight](../wiki/User-guide-PiLight-09)
+
+>>[RF2 (KAKU Protocol)](../wiki/User-guide-RF2-09)
+
 >>[Bluetooth Low Energy, Mi flora](../wiki/User-guide-bluetooth-BLE-09)
 
 >>[RFM69 Gateway](../wiki/User-guide-RFM69-09)
 
 >>[2G Gateway (GSM/GPRS)](../wiki/User-guide-2G-(GSM-GPRS)-09)
-
->>[RF2 (KAKU Protocol)](../wiki/User-guide-RF2-09)
 
 >>[Sonoff RF Bridge gateway](../wiki/User-guide-SRFB-09)
 
