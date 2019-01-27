@@ -68,6 +68,8 @@ _Doc for OMG v0.9_
 
 >>[ON OFF Actuator](../wiki/User-guide-ONOFF-09)
 
+>>[DHT](../wiki/User-guide-DHT-09)
+
 >Misc
 >>[Using only RF or only IR or only BLE](../wiki/Using-the-gateway-with-RF-only-or-with-IR-only)
 
