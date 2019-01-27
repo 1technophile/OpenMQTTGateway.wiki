@@ -33,6 +33,8 @@ _Doc for OMG v0.9_
 
 >>[2G Gateway (GSM/GPRS)](../wiki/GSM-GPRS---2G-gateway)
 
+>>[PIR Modules](../wiki/PIR-Modules) 
+
 >ESP32
 
 >>[Common Setup & overview](../wiki/Module-Overview-ESP32)
