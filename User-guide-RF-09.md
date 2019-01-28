@@ -17,7 +17,7 @@ In this case protocol 1 is the RCSwitch default and Delay 317is close to 350 the
 If the procotol was not 1 and the delay far from 320 you will have to specify these parameters when sending (see below).
 
 ### Send data by MQTT to convert it on RF signal 
-`mosquitto_pub -t "home/OpenMQTTGateway_ESP8266_TEST/commands/MQTTto433" -m '{"value":1315156}'`
+`mosquitto_pub -t "home/OpenMQTTGateway/commands/MQTTto433" -m '{"value":1315156}'`
 
 This command will send by RF the code 1315156 and use the default parameters (protocol 1, delay 350)
 
