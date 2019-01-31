@@ -34,6 +34,12 @@ If you want to use this gateway uncomment in [user_config](https://github.com/1t
 If you want to use KAKU protocol uncomment also 
 `#define ZgatewayRF2`
 
+If you want to use the [protocols](https://manual.pilight.org/protocols/433.92/index.html) supported by Pilight library comment also 
+`#define ZgatewayRF2`
+`#define ZgatewayRF`
+and uncomment
+`#define ZgatewayPiLight`
+
 For your first tests comment the others Zgateway.
 
 Notice that ESP32 dev environnement is still moving and should be considered for beta usage and not production usage in my point of view.
