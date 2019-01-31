@@ -71,8 +71,6 @@ _Doc for OMG v0.9 below_
 
 >>[Sonoff RF Bridge gateway](../wiki/User-guide-SRFB-09)
 
->>[PIR Sensor](../wiki/User-guide-PIR-09)
-
 >>[ADC Analog sensor](../wiki/User-guide-ADC-09)
 
 >>[ON OFF Actuator](../wiki/User-guide-ONOFF-09)
