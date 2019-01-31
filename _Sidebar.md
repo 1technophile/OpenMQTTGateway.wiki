@@ -1,4 +1,4 @@
-_Doc for OMG v0.8.1_
+_Doc for OMG v0.9_
 ## Hardware & software Setup
 
 [Pinout for all boards](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit#gid=1617051124)
@@ -13,6 +13,8 @@ _Doc for OMG v0.8.1_
 >>[Bluetooth LE Module](../wiki/Arduino-BT-Module) 
 
 >>[DHT Modules](../wiki/Arduino-DHT-Modules) 
+
+>>[PIR Modules](../wiki/PIR-Modules) 
 
 >>[All in One Gateway IR+RF+BT+DHT](../wiki/Arduino-AllInOne)
 
@@ -33,6 +35,8 @@ _Doc for OMG v0.8.1_
 
 >>[2G Gateway (GSM/GPRS)](../wiki/GSM-GPRS---2G-gateway)
 
+>>[PIR Modules](../wiki/PIR-Modules) 
+
 >ESP32
 
 >>[Common Setup & overview](../wiki/Module-Overview-ESP32)
@@ -48,25 +52,29 @@ _Doc for OMG v0.8.1_
 ## User Guide
 
 > Module Usage
->>[IR Send and Receive](../wiki/User-guide-IR)
+>>[IR Send and Receive](../wiki/User-guide-IR-09)
 
->>[RF Send and Receive](../wiki/User-guide-RF)
+>>[RF Send and Receive](../wiki/User-guide-RF-09)
 
->>[Bluetooth Low Energy, Mi flora](../wiki/User-guide-bluetooth-BLE)
+>>[RF with PiLight](../wiki/User-guide-PiLight-09)
 
->>[RFM69 Gateway](../wiki/User-guide-RFM69)
+>>[RF2 (KAKU Protocol)](../wiki/User-guide-RF2-09)
 
->>[2G Gateway (GSM/GPRS)](../wiki/User-guide-2G-(GSM-GPRS))
+>>[Bluetooth Low Energy, Mi flora](../wiki/User-guide-bluetooth-BLE-09)
 
->>[RF2 (KAKU Protocol)](../wiki/User-guide-RF2)
+>>[RFM69 Gateway](../wiki/User-guide-RFM69-09)
 
->>[Sonoff RF Bridge gateway](../wiki/User-guide-SRFB)
+>>[2G Gateway (GSM/GPRS)](../wiki/User-guide-2G-(GSM-GPRS)-09)
 
->>[PIR Sensor](../wiki/User-guide-PIR)
+>>[Sonoff RF Bridge gateway](../wiki/User-guide-SRFB-09)
 
->>[ADC Analog sensor](../wiki/User-guide-ADC)
+>>[PIR Sensor](../wiki/User-guide-PIR-09)
 
->>[ON OFF Actuator](../wiki/User-guide-ONOFF)
+>>[ADC Analog sensor](../wiki/User-guide-ADC-09)
+
+>>[ON OFF Actuator](../wiki/User-guide-ONOFF-09)
+
+>>[DHT](../wiki/User-guide-DHT-09)
 
 >Misc
 >>[Using only RF or only IR or only BLE](../wiki/Using-the-gateway-with-RF-only-or-with-IR-only)
@@ -79,9 +87,13 @@ _Doc for OMG v0.8.1_
 
 ## Home automation integration
 
->[Home Assistant](../wiki/Home-Assistant-integration)
+>[Home Assistant manual](../wiki/Home-Assistant-manual-integration)
 
->[openHAB](../wiki/OpenHAB-integration)
+>[Home Assistant auto discovery](../wiki/Home-Assistant-auto-integration)
+
+>[openHAB manual](../wiki/OpenHAB-manual-integration)
+
+>[openHAB auto discovery](../wiki/OpenHAB-auto-integration)
 
 >[NodeRED](../wiki/NodeRED-integration)
 
