@@ -18,3 +18,7 @@ You can deactivate Json or simple mode following theses instructions:
 `#define simpleReceiving true //comment if you don't want to use old way reception analysis`
 
 `#define jsonReceiving true //comment if you don't want to use Json  reception analysis`
+
+If you want to use HASS MQTT discovery you need to have 
+`#define jsonPublishing true`
+uncommented.
