@@ -54,6 +54,8 @@ _Doc for OMG v0.9 below_
 
 ## User Guide
 
+>>[Json or not Json](../wiki/User-guide-json)
+
 > Module Usage
 >>[IR Send and Receive](../wiki/User-guide-IR-09)
 
