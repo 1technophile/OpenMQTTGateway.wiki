@@ -34,7 +34,7 @@ if you want to repeat your signal sending put into your json payload "repeat":2,
 
 if you want to use a low time of 315 put inside your json payload "Tlow":315
 
-if you want to use a high time of 945 put inside your json payload "Thigh":945
+if you want to use a high time of 845 put inside your json payload "Thigh":845
 
 if you want to use a sync time of 9123 put inside your json payload "Tsyn":9123 
 
