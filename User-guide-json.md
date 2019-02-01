@@ -1,5 +1,5 @@
 With the V0.9 we added the support of json for receiving and publishing.
-Per default Json reception and Json publication is activated, the previous reception mode is also activated to avoid regression on commands.
+Per default Json reception and Json publication is activated, the previous simple reception mode is also activated to avoid regression on commands.
 
 You can deactivate Json or simple mode following theses instructions:
 
