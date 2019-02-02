@@ -1,0 +1,1 @@
+# TO BE TESTED with OpenHAB 2.4 and the new MQTT binding
