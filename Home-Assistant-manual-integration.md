@@ -19,7 +19,11 @@ sensor:
     qos: 1
 ```
 
-# TO BE UPDATED WITH JSON INTEGRATION
+# TO BE UPDATED WITH JSON FUNCTIONNALITY this doc work only if 
+`#define simplePublishing true`
+&
+`#define simpleReceiving true`
+are uncommented
 
 # For RF
 Thanks @ekim from the Home Assistant forum.
