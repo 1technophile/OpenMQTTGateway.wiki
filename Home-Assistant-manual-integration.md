@@ -25,6 +25,10 @@ sensor:
 `#define simpleReceiving true`
 are uncommented
 
+Declare a switch into your yaml file following these examples (be careful about spaces that are not rendered correctly into the wiki).
+
+Here is the link to the [Home Assistant thread](https://community.home-assistant.io/t/433mhz-infrared-ir-to-and-from-mqtt-on-esp8266/6779).
+
 # For RF
 Thanks @ekim from the Home Assistant forum.
 
