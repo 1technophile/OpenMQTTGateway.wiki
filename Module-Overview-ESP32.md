@@ -15,7 +15,7 @@ Define the pins you want to use for your gateways into each 'config_XX.h`. Examp
 1. Locate your sketchbook folder; open your arduino IDE, go to file->preferences, copy the path of your sketchbook folder [like this](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/arduino-esp32-sketchbook.png)
 1. Extract the folder into "sketchbook folder"/hardware/espressif
 1. Rename the folder extracted into espressif folder arduino-esp32
-1. Then go to <sketchbook folder>/hardware/arduino-esp32/tools
+1. Then go to <sketchbook folder>/hardware/espressif/arduino-esp32/tools
 and run: sudo python get.py(linux) or get.exe (windows)
 1. Download the OpenMQTTGateway code with all the files and put them on a folder named `OpenMQTTGateway`.
 1. Copy OpenMQTTGateway/lib to "sketchbook folder"/libraries
