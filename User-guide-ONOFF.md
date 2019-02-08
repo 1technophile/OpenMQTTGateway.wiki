@@ -11,7 +11,7 @@ The pin controlled is set on config_ONOFF.h
 So as to pilot the pin use the following commands:
 
 OFF command:
-`sudo mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoONOFF -m 0`
+`sudo mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoONOFF -m OFF`
 
 ON command
-`sudo mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoONOFF -m 1`
+`sudo mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoONOFF -m ON`
