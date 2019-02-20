@@ -16,10 +16,10 @@ Generate your RF signals by pressing a remote button or other and you will see :
 ### Send data by MQTT to convert it on RF signal 
 **ON**
 
-`home/OpenMQTTGateway/commands/MQTTtoPilight {"message":"{\"systemcode\":21,\"unitcode\":4,\"on\":1}","protocol":"elro_800_switch","length":"","repeats":103,"status":2}`
+`mosquitto_pub -t "home/OpenMQTTGateway/commands/MQTTtoPilight" -m '{"message":"{\"systemcode\":12,\"unitcode\":22,\"on\":1}","protocol":"elro_400_switch"}'`
 
 **OFF**
 
-`home/OpenMQTTGateway/commands/MQTTtoPilight {"message":"{\"systemcode\":21,\"unitcode\":4,\"off\":1}","protocol":"elro_800_switch","length":"","repeats":103,"status":2}`
+`mosquitto_pub -t "home/OpenMQTTGateway/commands/MQTTtoPilight" -m '{"message":"{\"systemcode\":12,\"unitcode\":22,\"off\":1}","protocol":"elro_400_switch"}'`
 
 Theses commands will send by RF the signals to actuate an elro_400 switch
