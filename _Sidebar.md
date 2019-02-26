@@ -106,7 +106,7 @@ _Doc for OMG v0.9 below_
 
 ## Other resources
 
->[List of compatible RF devices](https://community.home-assistant.io/t/433tomqttto433-gateway-device-list/7819)
+>[List of compatible RF devices](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit#gid=2126158079)
 
 >[Multiple gateways installation](../wiki/Multiple-gateway-installation)
 
