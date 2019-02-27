@@ -1,8 +1,10 @@
 ## SONOFF RF BRIDGE - RF Send and Receive 
 
 ### Prerequisites
-A sonoff RF Bridge
-An FTDI adapter
+* A sonoff RF Bridge 
+* An FTDI adapter
+
+Available in [parts list](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit#gid=1323184277)
 ### Hardware setup:
 
 If you prefer video instructions you can follow [the tutorial of DrZzs](https://livetamsu.site/talkvideo/Ega4U1KRlso/sonoff-rf-bridge-w-mqtt-home-assistant)
