@@ -14,20 +14,19 @@ Hardware
 * Arduino UNO (tested with only one gateway at a time), Mega (tested), Duelmilanove Atmega328(tested)
 * W5100 shield (tested) or other ethernet module
 
-|Module|Purpose|Where to Buy (examples)|
+|Module|Purpose|Where to Buy|
 |-|-|-|
-|DHT11|Temperature and Humidity|[Aliexpress](https://www.aliexpress.com/item/1pcs-DHT11-Digital-Temperature-and-Humidity-Sensor-IN-STOCK/917193337.html)|
-|DHT22|Temperature and Humidity|[Aliexpress](https://www.aliexpress.com/item/DHT22-digital-temperature-and-humidity-sensor-Temperature-and-humidity-module-AM2302-replace-SHT11-SHT15/32569480068.html)|
-|HM 10 Keyes bluetooth module|Bluetooth|[Banggood](https://www.banggood.com/fr/KEYES-HM-10-6-Pin-Transparent-BLE-Bluetooth-V4_0-Serial-Port-Module-With-Logic-Level-Translator-p-1023524.html)|
-|XD RF 5V|433Mhz Receiver|-|
-|FS1000A|433Mhz Transmitter|-|
-* or alternative for the XD RF 5V & FS1000A the superheterodyne STX882 & SRX882
+|DHT11|Temperature and Humidity|[parts list](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit#gid=1323184277)|
+|DHT22|Temperature and Humidity|[parts list](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit#gid=1323184277)|
+|HM 10 Keyes bluetooth module|Bluetooth|[parts list](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit#gid=1323184277)|
+|SRX882|433Mhz Receiver|[parts list](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit#gid=1323184277)|
+|STX882|433Mhz Transmitter|[parts list](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit#gid=1323184277)|
+* or alternative the XD RF 5V & FS1000A
 * IR Gateway: an infrared diode for emitting
 * IR Gateway: a transistor 2N2222
 * IR Gateway: a 330 ohms resistor (connecting to Pin 9)
 * IR Gateway: a 220 ohms resistor (limit current to LED)
 * IR Gateway: an infrared receiver
-
 
 Software
 * Arduino IDE 1.8.1 or higher with board manager Arduino AVR boards 1.6.17 or higher
