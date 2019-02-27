@@ -5,10 +5,10 @@ Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overvie
 
 ### Tested Modules for the 2G Gateway:
 
-|Module|Purpose|Where to Buy (examples)|
+|Module|Purpose|Where to Buy|
 |-|-|-|
-|A6|GSM GPRS module|-|
-|A7|GSM GPRS module with GPS|-|
+|A6|GSM GPRS module|[parts list](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit#gid=1323184277)|
+|A7|GSM GPRS module with GPS|[parts list](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit#gid=1323184277)|
 
 ### Hardware setup:
 
