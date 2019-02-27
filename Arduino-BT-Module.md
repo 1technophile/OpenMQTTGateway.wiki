@@ -11,9 +11,9 @@ Hardware
 
 ### Tested Modules for the BT Addon:
 
-|Module|Purpose|Where to Buy (examples)|
+|Module|Purpose|Where to Buy|
 |-|-|-|
-|HM 10 Keyes bluetooth module|Bluetooth|[Banggood](https://www.banggood.com/fr/KEYES-HM-10-6-Pin-Transparent-BLE-Bluetooth-V4_0-Serial-Port-Module-With-Logic-Level-Translator-p-1023524.html)|
+|HM 10 Keyes bluetooth module|Bluetooth|[parts list](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit#gid=1323184277)|
 
 
 Software
