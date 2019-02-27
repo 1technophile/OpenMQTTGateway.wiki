@@ -11,10 +11,10 @@ Hardware
 
 ### Tested Modules for the RF Addon:
 
-|Module|Purpose|Where to Buy (examples)|
+|Module|Purpose|Where to Buy|
 |-|-|-|
-|XD RF 5V|433Mhz Receiver|-|
-|FS1000A|433Mhz Transmitter|-|
+|XD RF 5V|433Mhz Receiver| [parts list](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit#gid=1323184277)|
+|FS1000A|433Mhz Transmitter|[parts list](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit#gid=1323184277)|
 * or better alternative superheterodyne STX882 & SRX882
 
 
