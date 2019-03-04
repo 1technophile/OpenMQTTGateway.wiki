@@ -21,4 +21,7 @@ You can deactivate Json or simple mode following theses instructions:
 
 If you want to use HASS MQTT discovery you need to have 
 `#define jsonPublishing true`
+&
+`#define ZmqttDiscovery "HADiscovery"`
 uncommented.
+Added to that auto discovery box should be selected into your Home Assistant MQTT integration configuration.
