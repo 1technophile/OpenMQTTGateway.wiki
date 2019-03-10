@@ -48,3 +48,7 @@ will make RCSwitch use the protocol 2 with a pulselength of 315ms and a bits num
 So as to repeat the RF signal received by the gateway once set the following parameter to true in config_RF.h
 
 `#define repeatRFwMQTT true`
+
+### Receiving and sending with one code ###
+This is still available and supported by OMG, see docs [here](../User-guide-RF)
+So as to use this interface method you need to uncomment in [user_config.h](https://github.com/1technophile/OpenMQTTGateway/blob/498bea872e2bf56293ed367de25471bec31fd71c/User_config.h#L128) simplePublishing line.
