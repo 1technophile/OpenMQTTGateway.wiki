@@ -114,3 +114,7 @@ If you are using the uno you will have to comment other gateway like ZgatewayRF,
 ### Repeat the IR signal OpenMQTTGateway receive
 So as to repeat the IR signal received by the gateway once set the following parameter to true in [config_IR.h](https://github.com/1technophile/OpenMQTTGateway/blob/091b317660fd201a30e2cd0e15424a13c5a6bd71/config_IR.h#L37)
 `#define repeatIRwMQTT true`
+
+### Receiving and sending with one code ###
+This is still available and supported by OMG, see docs [here](../User-guide-IR)
+So as to use this interface method you need to uncomment in [user_config.h](https://github.com/1technophile/OpenMQTTGateway/blob/498bea872e2bf56293ed367de25471bec31fd71c/User_config.h#L128) simplePublishing line.
