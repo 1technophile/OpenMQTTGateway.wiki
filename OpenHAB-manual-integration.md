@@ -1,4 +1,41 @@
-TO BE UPDATED WITH JSON FUNCTIONNALITY this doc work only if 
+
+# Presence detection (from @rickitaly)
+
+in thing file:
+
+`Thing mqtt:topic:omgentrance (mqtt:broker:localBroker) {
+Channels:
+    Type string : blepresence "People Presence"  [ stateTopic="home/home_presence/OpenMQTTGatewayEntrance"]
+}`
+
+in item file
+
+`String OMG_BLE_Entrance "BLE Entrance Detector" { channel="mqtt:topic:omgentrance:blepresence" }`
+
+`Switch   Presence_Keys_Rick      "Rick's Keys"       <keyring>      (People, gKeys)        {expire="240s,OFF"}`
+
+In rule file:
+
+`rule "BLE Presence Detector"`
+
+`when`
+
+`Item OMG_BLE_Entrance received update`
+
+`then`
+
+`val String msg = (OMG_BLE_Entrance.state as StringType).toString`
+
+`val String id  = transform("JSONPATH", "$.id", msg).toString`
+
+`if(id == "xx:xx:xx:xx:xx:xx")`
+
+    `Presence_Keys_Rick.postUpdate(ON)`
+
+`end`
+
+
+NEXT INFOS TO BE UPDATED WITH JSON FUNCTIONNALITY this works only if 
 `#define simplePublishing true`
 &
 `#define simpleReceiving true`
