@@ -22,6 +22,7 @@ sensor:
 ### Publishing the received value into the topic
 Since V0.9 it is now possible to publish the received value at the end of the MQTT topic.
 The goal is to enable to have an unique topic per received value, and avoid [unecessary warnings in HA](https://community.home-assistant.io/t/mqtt-py-log-warning-no-matching-payload-found-for-entity/42995)
+
 So as to do that you have to uncomment at build time the following line in [user_config.h](https://github.com/1technophile/OpenMQTTGateway/blob/498bea872e2bf56293ed367de25471bec31fd71c/User_config.h#L75)
 
 `//#define valueAsASubject true`
