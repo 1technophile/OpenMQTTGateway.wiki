@@ -27,7 +27,9 @@ So as to do that you have to uncomment at build time the following line in [user
 
 `//#define valueAsASubject true`
 
-# TO BE UPDATED WITH JSON FUNCTIONNALITY this doc work only if 
+# TO BE UPDATED WITH JSON FUNCTIONNALITY 
+
+this doc work only if 
 `#define simplePublishing true`
 &
 `#define simpleReceiving true`
