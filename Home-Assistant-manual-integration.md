@@ -29,7 +29,7 @@ So as to do that you have to uncomment at build time the following line in [user
 
 # TO BE UPDATED WITH JSON FUNCTIONNALITY 
 
-this doc work only if 
+the following informations are applicable only if 
 `#define simplePublishing true`
 &
 `#define simpleReceiving true`
