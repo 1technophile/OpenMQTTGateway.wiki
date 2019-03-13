@@ -3,36 +3,34 @@
 
 in thing file:
 
-`Thing mqtt:topic:omgentrance (mqtt:broker:localBroker) {
+```
+Thing mqtt:topic:omgentrance (mqtt:broker:localBroker) {
 Channels:
     Type string : blepresence "People Presence"  [ stateTopic="home/home_presence/OpenMQTTGatewayEntrance"]
-}`
+}
+```
 
 in item file
 
-`String OMG_BLE_Entrance "BLE Entrance Detector" { channel="mqtt:topic:omgentrance:blepresence" }`
+```
+String OMG_BLE_Entrance "BLE Entrance Detector" { channel="mqtt:topic:omgentrance:blepresence" }
 
-`Switch   Presence_Keys_Rick      "Rick's Keys"       <keyring>      (People, gKeys)        {expire="240s,OFF"}`
+Switch   Presence_Keys_Rick      "Rick's Keys"       <keyring>      (People, gKeys)        {expire="240s,OFF"}
+```
 
 In rule file:
 
-`rule "BLE Presence Detector"`
-
-`when`
-
-`Item OMG_BLE_Entrance received update`
-
-`then`
-
-`val String msg = (OMG_BLE_Entrance.state as StringType).toString`
-
-`val String id  = transform("JSONPATH", "$.id", msg).toString`
-
-`if(id == "xx:xx:xx:xx:xx:xx")`
-
-    `Presence_Keys_Rick.postUpdate(ON)`
-
-`end`
+```
+rule "BLE Presence Detector"
+when
+Item OMG_BLE_Entrance received update
+then
+val String msg = (OMG_BLE_Entrance.state as StringType).toString
+val String id  = transform("JSONPATH", "$.id", msg).toString
+if(id == "xx:xx:xx:xx:xx:xx")
+    Presence_Keys_Rick.postUpdate(ON)
+end
+```
 
 
 NEXT INFOS TO BE UPDATED WITH JSON FUNCTIONNALITY this works only if 
@@ -49,12 +47,13 @@ On the sitemap file just add a normal switch like below :
 
 On the item file we will precise how OpenHAB will link the switch to the mqtt subject, the following text must be in one line :
 
-`Switch PlugSwitch1  "Test"  {mqtt=">[broker: home/OpenMQTTGateway/MQTTto433:command:ON:1312081],`
-`>[broker:home/OpenMQTTGateway/MQTTto433:command:OFF:1312084],`
-`<[broker: home/OpenMQTTGateway/433toMQTT:state:ON:1312081],`
-`<[broker: home/OpenMQTTGateway/433toMQTT:state:OFF:1312084]", autoupdate="false"}`
+```
+Switch PlugSwitch1 "Test" {mqtt=">[broker: home/OpenMQTTGateway/MQTTto433:command:ON:1312081],>[broker:home/OpenMQTTGateway/MQTTto433:command:OFF:1312084],<[broker: home/OpenMQTTGateway/433toMQTT:state:ON:1312081],<[broker: home/OpenMQTTGateway/433toMQTT:state:OFF:1312084]", autoupdate="false"}
+```
 
-`Switch IRtest				"IR"				<light>	(GF_JA,Plugsm)					{mqtt=">[broker:home/OpenMQTTGateway/commands/IR_GC:command:ON:38000,1,1,171,171,21,64,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,64,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,21,21,21,21,21,21,64,21,21,21,21,21,21,21,21,21,64,21,64,21,64,21,21,21,64,21,64,21,64,21,64,21,1114]"}`
+```
+Switch IRtest "IR" <light> (GF_JA,Plugsm) {mqtt=">[broker:home/OpenMQTTGateway/commands/IR_GC:command:ON:38000,1,1,171,171,21,64,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,64,21,21,21,21,21,21,21,21,21,21,21,21,21,64,21,21,21,21,21,21,21,64,21,21,21,21,21,21,21,21,21,64,21,64,21,64,21,21,21,64,21,64,21,64,21,64,21,1114]"}
+```
 
 Where broker is the name of your broker defined in your openhab config file.
 
