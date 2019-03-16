@@ -51,6 +51,9 @@ So as to repeat the RF signal received by the gateway once set the following par
 
 As of OMG v0.91beta+ you can add a "repeat" key/value to the MQTTto433 JSON message to override the default number of repeats.
 
+Example:
+`home/OpenMQTTGateway/433toMQTT {"value":1315156,"protocol":1,"length":24,"delay":317, "repeat":10}`
+
 ### Receiving and sending with one code ###
 This is still available and supported by OMG, see docs [here](../wiki/User-guide-RF)
 So as to use this interface method you need to uncomment in [user_config.h](https://github.com/1technophile/OpenMQTTGateway/blob/498bea872e2bf56293ed367de25471bec31fd71c/User_config.h#L128) simplePublishing line.
