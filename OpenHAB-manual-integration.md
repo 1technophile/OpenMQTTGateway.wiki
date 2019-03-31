@@ -32,7 +32,7 @@ if(id == "xx:xx:xx:xx:xx:xx")
 end
 ```
 
-# Mi flora and mi jia integration
+# Mi flora and mi jia integration OpenHAB<2.4
 In item file add:
 ## For MI JIA
 `Number humidity_P		"Humidity MJ[%.1f %%]" 		    	<water>			(Humidity, GF_SA)		    {mqtt="<[broker:home/+/BTtoMQTT/4C65A8D03C79:state:JSONPATH($.hum)]"}`
