@@ -32,6 +32,23 @@ if(id == "xx:xx:xx:xx:xx:xx")
 end
 ```
 
+# Mi flora and mi jia integration
+In item file add:
+## For MI JIA
+`Number humidity_P		"Humidity MJ[%.1f %%]" 		    	<water>			(Humidity, GF_SA)		    {mqtt="<[broker:home/+/BTtoMQTT/4C65A8D03C79:state:JSONPATH($.hum)]"}`
+
+`Number temperature_P 	"Temperature MJ[%.1f °C]" 	        <temperature>	(Temperature, GF_SA)	    {mqtt="<[broker:home/+/BTtoMQTT/4C65A8D03C79:state:JSONPATH($.tem)]"}`
+
+`Number battery_P   	"Battery MJ[%.1f %]" 	            <volt>	        (energy, GF_SA)	            {mqtt="<[broker:home/+/BTtoMQTT/4C65A8D03C79:state:JSONPATH($.batt)]"}`
+
+## For MI FLORA
+`Number humidity		"Hygrometry [%.1f %%]" 	<water>	            (Humidity, GF_JA)		    {mqtt="<[broker:home/+/BTtoMQTT/C47C8D65D1B8:state:JSONPATH($.moi)]"}`
+
+`Number temperature 	"Temperature [%.1f °C]" 	<temperature>	    (Temperature, GF_JA)	    {mqtt="<[broker:home/+/BTtoMQTT/C47C8D65D1B8:state:JSONPATH($.tem)]"}`
+
+`Number fertility		"Fertility[%.1f uS/cm]" 					(Fertility, GF_JA)		    {mqtt="<[broker:home/+/BTtoMQTT/C47C8D65D1B8:state:JSONPATH($.fer)]"}`
+
+`Number lux			"Luminiosity[%.1f lux]" 					(Lux, GF_JA)			    {mqtt="<[broker:home/+/BTtoMQTT/C47C8D65D1B8:state:JSONPATH($.lux)]"}`
 
 NEXT INFOS TO BE UPDATED WITH JSON FUNCTIONNALITY this works only if 
 `#define simplePublishing true`
