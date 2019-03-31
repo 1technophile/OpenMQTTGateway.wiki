@@ -43,12 +43,12 @@ Subscribe to all topics with mosquitto:
 
 Generate your RF signals with an Moteino on other RFM69 based devices, you will receive :
 
-`home/RFM69toMQTT 60,-98,0`
+`home/OpenMQTTGateway/RFM69toMQTT 60,-98,0`
 
 In this case "60,-98,0" is the signal sent by another RFM69 + a wemos D1 with the sample sketch [rfm69send](../../rfm69send/blob/master/rfm69send.ino) loaded in it.
 
 ### Send data by MQTT to convert it on RFM69 signal 
-    `mosquitto_pub -t home/commands/MQTTtoRFM69 -m datatosend`
+    `mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoRFM69 -m datatosend`
 
 This command will send by RFM69 the string datatosend to the default receiver id 99
 
@@ -59,8 +59,12 @@ RFM69 sending support one advanced parameters the target receiver ID
 if you want to send to a différent receiver than 99 put inside your topic RCV_34, 34 representing the receiver you want to send data to.
 
 Example:
-`mosquitto_pub -t home/commands/MQTTtoRFM69/RCV_34 -m 33151562`
+SimplePublishing
+`mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoRFM69/RCV_34 -m 33151562`
 will make the gateway send to the receiver ID 34 (node number) instead of 99
+
+JsonPublishing
+`mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoRFM69 -m '{"data":1315156,"receiverid":34}'`
 
 ### RFM69 acknowledgment
 Unlike RF or IR RFM69 as a complete acknowledgment mechanism. When a signal is sent the RFM69 can acknowledge the fact that the recipient received the message.
