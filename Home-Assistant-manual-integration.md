@@ -27,6 +27,44 @@ So as to do that you have to uncomment at build time the following line in [user
 
 `//#define valueAsASubject true`
 
+### Manual integration of 433mhz gateway from sprut.ai (https://sprut.ai/client/blog/1135)
+```yaml
+binary_sensor:
+  - platform: mqtt
+    name: "OpenMQTTGateway" #Состояние подключения
+    state_topic: "home/OpenMQTTGateway/LWT"
+    payload_on: "online"
+    payload_off: "offline"
+    device_class: "connectivity"
+sensor:
+  - platform: mqtt
+    name: "Wifi OpenGateway 8266" #Данные об уровне сигнала WiFi, времени работы и количестве свободной памяти
+    state_topic: "home/OpenMQTTGateway/SYStoMQTT"
+    unit_of_measurement: 'dB'
+    value_template: "{{ value_json.rssi}}"
+    availability_topic: "home/OpenMQTTGateway/LWT"
+    payload_available: "online"
+    payload_not_available: "offline"
+    icon: "mdi:wifi"
+    json_attributes:
+      - version
+      - uptime
+      - freeMem
+      - SSID
+      - modules
+  - platform: mqtt
+    name: "OpenGateway input" #Отображение полученных кодов RF
+    state_topic: "home/OpenMQTTGateway/433toMQTT"
+    #unit_of_measurement: 'dB'
+    value_template: "{{ value_json.value}}"
+    #availability_topic: "home/OpenMQTTGateway/LWT"
+    #payload_available: "online"
+    #payload_not_available: "offline"
+    #icon: "mdi:wifi"
+    json_attributes:
+      - protocol
+```
+
 # TO BE UPDATED WITH JSON FUNCTIONNALITY 
 
 the following informations are applicable only if 
