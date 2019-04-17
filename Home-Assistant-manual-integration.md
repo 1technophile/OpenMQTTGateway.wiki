@@ -18,7 +18,19 @@ sensor:
       - "val_Tlow"
     qos: 1
 ```
+### For Home asssistant version 0.91 
+When using devices with only one payload like only sending . Like a doorbell, smoke alarm.
 
+```yaml
+binary_sensor:
+
+  - platform: mqtt
+    name: "Smoke Detector"
+    state_topic: "home/SonoffBridge1/SRFBtoMQTT"
+    payload_on: "5910504"
+    device_class: smoke
+    off_delay: "30"
+```
 ### Publishing the received value into the topic
 Since V0.9 it is now possible to publish the received value at the end of the MQTT topic.
 The goal is to enable to have an unique topic per received value, and avoid [unecessary warnings in HA](https://community.home-assistant.io/t/mqtt-py-log-warning-no-matching-payload-found-for-entity/42995)
