@@ -18,7 +18,7 @@ sensor:
       - "val_Tlow"
     qos: 1
 ```
-### For Home asssistant version 0.91 
+### For Home asssistant version 0.91.3 and newer.
 When using devices with only one payload like only sending . Like a doorbell, smoke alarm.
 
 ```yaml
