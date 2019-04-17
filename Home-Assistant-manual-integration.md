@@ -27,7 +27,7 @@ binary_sensor:
   - platform: mqtt
     name: "Smoke Detector"
     state_topic: "home/SonoffBridge1/SRFBtoMQTT"
-    payload_on: "5910504"
+    payload_on: "5914812"
     device_class: smoke
     off_delay: "30"
 ```
