@@ -71,6 +71,8 @@ _Doc for OMG v0.9 below_
 
 >>[RFM69 Gateway](../wiki/User-guide-RFM69-09)
 
+>>[LORA Gateway](../wiki/User-guide-LORA)
+
 >>[2G Gateway (GSM/GPRS)](../wiki/User-guide-2G-(GSM-GPRS)-09)
 
 >>[Sonoff RF Bridge gateway](../wiki/User-guide-SRFB-09)
