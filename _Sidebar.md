@@ -48,6 +48,8 @@ _Doc for OMG v0.9 below_
 
 >>[Bluetooth LE](../wiki/ESP32-BT-Module) 
 
+>>[LORA](../wiki/ESP32-LORA-Module) 
+
 >Sonoff RF Bridge
 
 >>[Sonoff RF Bridge Gateway](../wiki/Sonoff-RFB)
