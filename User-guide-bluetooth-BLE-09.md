@@ -46,6 +46,16 @@ home/OpenMQTTGateway/BTtoMQTT/4C33A6603C79 {"hum":"52.6","tem":"19.2"}
 
 More info are available on [my blog](https://1technophile.blogspot.fr/2017/11/mi-flora-integration-to-openmqttgateway.html)  (especially about how it was implemented with HM10)
 
+### Setting a white or black list
+A black list is a list of mac adresses that will never be published by OMG
+to set black list
+`mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoBT/set -m '{"black-list":["012314551615","4C6577889C79","4C65A6663C79"]}'`
+
+A white list is a list of mac adresses permitted to be published by OMG
+to set white list
+mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoBT/set -m '{"white-list":["012314551615","4C65A5553C79","4C65A6663C79"]}'
+
+
 ### Other
 
 If you want to change the time between readings change the value of TimeBtw_Read(ms) into [config_BT.h](../../blob/master/config_BT.h) 
