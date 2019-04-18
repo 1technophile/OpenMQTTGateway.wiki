@@ -36,4 +36,5 @@ More info on where the LORA library is born [@sandeepmistry](https://github.com/
 
 Example:
 `mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoLORA -m '{"message":"test8","txpower":17,}'`
-will make LORA use the a txpower of 17
+
+will make LORA use the a txpower of 17 when sending the message "test8"
