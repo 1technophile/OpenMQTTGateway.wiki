@@ -12,13 +12,13 @@ For a mi flora or mi jia temperature :
 
 `home/+/BTtoMQTT/C47C9999D1B8`
 
-Click on show more
+* Click on show more
 
-And add in "Incoming values transformation"
+* And add in "Incoming values transformation"
 
 `JSONPATH:$.tem`
 
-Click on Save
+* Click on Save
 
 * Repeat for each channels and each things
 * Configuration > Things > "Your thing" : click on a channel and add 1 or several items per channel defining what you want to display in the sitemap
@@ -33,7 +33,9 @@ For a mi flora and mi jia
 `Number temperature 	"Température[%.1f °C]"  <temperature>	    {channel="mqtt:topic:dc2222e6:temperature-mijia"}`
 
 `Number battery   	"Batterie capteur[%.1f %]"<volt>	    {channel="mqtt:topic:dc2222e6:batterie-mijia"}`
- 
+
+`// MI FLORA`
+
 `Number humidity_P	"Hygrométrie plante[%.1f %%]" <water>	    {channel="mqtt:topic:1fb33334:humidite-miflora"}`
 
 `Number temperature_P 	"Température plante[%.1f °C]" <temperature> {channel="mqtt:topic:1fb33334:temperature-miflora"}`
@@ -47,22 +49,23 @@ For a mi flora and mi jia
  define the MQTT state topic like this:
 `home/+/433toMQTT`
 
-Click on show more
+* Click on show more
 
-add in "Incoming values transformation"
+* add in "Incoming values transformation"
 `JSONPATH:$.value`
 
-define the command topic like this:
-home/+/commands/MQTTto433
+* define the command topic like this:
+`home/+/commands/MQTTto433`
 
-add the value corresponding to ON state and to OFF state
+* add the value corresponding to ON state and to OFF state
 1312081
 
 1312084
 
-Click on Save
+* Click on Save
 
 * Repeat for each channels and each things
+
 * Configuration > Things > "Your thing" : click on a channel and add 1 or several switch per channel 
 or
 * Define your items in an item file like this by refering to your mqtt thing channel:
