@@ -1,4 +1,4 @@
-# MQTT setup work >=Openhab2.4
+# MQTT 2 manual setup >=Openhab2.4
 You should have a mqtt broker installed (either mosquitto or the OpenHAB2 embedded one)
 
 In paper UI
