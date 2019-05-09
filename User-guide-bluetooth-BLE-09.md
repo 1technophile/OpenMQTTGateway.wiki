@@ -53,7 +53,7 @@ to set black list
 
 A white list is a list of mac adresses permitted to be published by OMG
 to set white list
-mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoBT/set -m '{"white-list":["012314551615","4C65A5553C79","4C65A6663C79"]}'
+`mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoBT/set -m '{"white-list":["012314551615","4C65A5553C79","4C65A6663C79"]}'`
 
 
 ### Other
