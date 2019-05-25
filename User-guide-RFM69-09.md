@@ -8,25 +8,21 @@ The RFM69 gateway enables to send and receive signal from/to another RFM69 modul
 
 First you need to define your modules properties in config_rfm69.h
 
-`const char PROGMEM ENCRYPTKEY[] = "sampleEncryptKey"; // define your key here, it must be the same on all the modules communicating with the gateway`
+```c++
+const char PROGMEM ENCRYPTKEY[] = "sampleEncryptKey"; // define your key here, it must be the same on all the modules communicating with the gateway
+const char PROGMEM RFM69AP_NAME[] = "RFM69-AP"; // define here the RFM69 access point name
 
-`const char PROGMEM RFM69AP_NAME[] = "RFM69-AP"; // define here the RFM69 access point name`
+#define NETWORKID     200  //define here the network id the same on all nodes that talk to each other
+#define NODEID        10 // define here the nodeid, in the network this is the id of the RFM69, it will be used when another module send to the gateway
+#define defaultRFM69ReceiverId 99 // default receiver id, if no RFM69receiverKey is specified the gateway will send to this receiver id
 
-`#define NETWORKID     200  //define here the network id the same on all nodes that talk to each other`
+//Match frequency to the hardware version of the radio
+#define FREQUENCY     RF69_433MHZ
+//#define FREQUENCY     RF69_868MHZ
+//#define FREQUENCY      RF69_915MHZ
 
-`#define NODEID        10 // define here the nodeid, in the network this is the id of the RFM69, it will be used when another module send to the gateway`
-
-`#define defaultRFM69ReceiverId 99 // default receiver id, if no RFM69receiverKey is specified the gateway will send to this receiver id`
-
-`//Match frequency to the hardware version of the radio`
-
-`#define FREQUENCY     RF69_433MHZ`
-
-`//#define FREQUENCY     RF69_868MHZ`
-
-`//#define FREQUENCY      RF69_915MHZ`
-
-`#define IS_RFM69HCW    true // set to 'true' if you are using an RFM69HCW module`
+#define IS_RFM69HCW    true // set to 'true' if you are using an RFM69HCW module
+```
 
 Once your have set your parameters, you can upload the program.
 
