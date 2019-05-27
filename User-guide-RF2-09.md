@@ -20,7 +20,7 @@ Generate your RF signals by pressing a remote button or other and you will see :
 
 Once you get the infos publish the parameters with mqtt like that for off:
 
-`mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoRF2 -m "{"unit":0,"groupBit":0,"period":273,"adress":8233228,"switchType":0}"`
+`mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoRF2 -m "{"unit":0,"groupBit":0,"period":273,"address":8233228,"switchType":0}"`
 
 for on:
 
