@@ -28,6 +28,8 @@ If you want to use this gateway uncomment in [user_config](https://github.com/1t
 
 `#define ZgatewayRF`
 
+_(Please be aware that the Arduino UNO will not have enough memory to have ZgatewayRF and ZmqttDiscovery together. For this combination please use the Arduino Mega board.)_
+
 If you want to use KAKU protocol uncomment also 
 `#define ZgatewayRF2`
 
