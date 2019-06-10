@@ -67,7 +67,7 @@ _Doc for OMG v0.9 below_
 
 >>[RF2 (KAKU Protocol)](../wiki/User-guide-RF2-09)
 
->>[Bluetooth Low Energy, Mi flora](../wiki/User-guide-bluetooth-BLE-09)
+>>[Bluetooth Low Energy](../wiki/User-guide-bluetooth-BLE-09)
 
 >>[RFM69 Gateway](../wiki/User-guide-RFM69-09)
 
