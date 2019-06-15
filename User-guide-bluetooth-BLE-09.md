@@ -55,7 +55,7 @@ A white list is a list of mac adresses permitted to be published by OMG
 to set white list
 `mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoBT/set -m '{"white-list":["012314551615","4C65A5553C79","4C65A6663C79"]}'`
 
-
+Note: if you want to filter (white or black list) on BLE sensors that are auto discovered, you need to wait for the discovery before applying the white or black list
 ### Other
 
 If you want to change the time between readings change the value of TimeBtw_Read(ms) into [config_BT.h](../../blob/master/config_BT.h) 
