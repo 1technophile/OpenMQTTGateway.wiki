@@ -10,13 +10,8 @@ Define the pins you want to use for your gateways into each 'config_XX.h`. Examp
 
 ***
 ### Software setup
-1. Uninstall your previous arduino esp32 version (remove folders)
-1. Download the [Arduino ESP32 environment](https://github.com/espressif/arduino-esp32/archive/89859f7f4c07ce3e5d487a4b689dbda78f5d5c3a.zip) note that newer versions of esp32 env [doesn't work](https://github.com/nkolban/esp32-snippets/issues/592), you must take the ones linked, install it following the Instructions below :
-1. Locate your sketchbook folder; open your arduino IDE, go to file->preferences, copy the path of your sketchbook folder [like this](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/arduino-esp32-sketchbook.png)
-1. Extract the folder into "sketchbook folder"/hardware/espressif
-1. Rename the folder extracted into espressif folder arduino-esp32
-1. Then go to <sketchbook folder>/hardware/espressif/arduino-esp32/tools
-and run: sudo python get.py(linux) or get.exe (windows)
+1. Uninstall your previous arduino esp32 version (remove folders) if you have
+1. Follow [these instructions](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md)
 1. Download the OpenMQTTGateway code with all the files and put them on a folder named `OpenMQTTGateway`.
 1. Copy OpenMQTTGateway/lib to "sketchbook folder"/libraries
 1. Open the file `OpenMQTTGateway.ino`
