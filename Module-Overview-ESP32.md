@@ -10,8 +10,9 @@ Define the pins you want to use for your gateways into each 'config_XX.h`. Examp
 
 ***
 ### Software setup
+1. Install Arduino IDE if you don't have
 1. Uninstall your previous arduino esp32 version (remove folders) if you have
-1. Follow [these instructions](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md)
+1. Follow [these instructions](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md) so as to install ESP32 board
 1. Delete the BLE folder from this folder C:\Users\(username)\AppData\Local\Arduino15\packages\esp32\hardware\esp32\1.0.2\libraries
 1. Download the OpenMQTTGateway code with all the files and put them on a folder named `OpenMQTTGateway`.
 1. Copy OpenMQTTGateway/lib to "sketchbook folder"/libraries
@@ -19,7 +20,7 @@ Define the pins you want to use for your gateways into each 'config_XX.h`. Examp
 1. choose board ESP32 dev module
 1. change partition scheme to minimal SPIFFS (if you don't do that you will not have enough space for your program), if your board is not caompatible with ESP32 dev module choice you can modify [parameters manualy](https://github.com/1technophile/OpenMQTTGateway/wiki/Sketch-too-big,-instructions-to-avoid-this-error-with-BLE-library-(if-not-using-minimal-SPIFFS))
 
-Define your MQTT server and network parameters into the `USER PARAMETERS` section of the file `User_config.h`.
+1.Define your MQTT server and network parameters into the `USER PARAMETERS` section of the file `User_config.h`.
 
 ```arduino
 /*-------------DEFINE YOUR MQTT & NETWORK PARAMETERS BELOW----------------*/
@@ -43,9 +44,15 @@ const byte dns[] = { 192, 168, 1, 1 }; //ip adress
 const byte subnet[] = { 255, 255, 255, 0 }; //ip adress
 ```
 
+Choose now the gateway you want to use with your ESP32 by following the guides below
+
+>>[RF Send and Receive](../wiki/ESP32-RF-Send-and-Receive)
+
+>>[Bluetooth LE](../wiki/ESP32-BT-Module) 
+
+>>[LORA](../wiki/ESP32-LORA-Module) 
+
 Upload the sketch `OpenMQTTGateway.ino` to your ESP32 and open the serial monitor with a speed set to `115200`.
 Launch or verify that your Mosquitto broker is up and running.
 
 If the connection to Mosquitto is ok you should see on the serial monitor of the Arduino IDE `connected` & `subscription OK`.
-
-Notice that ESP32 dev environnement is still moving and **should be considered for beta usage and not production usage** in my point of view.
