@@ -17,7 +17,7 @@ Define the pins you want to use for your gateways into each 'config_XX.h`. Examp
 1. Download the OpenMQTTGateway code with all the files and put them on a folder named `OpenMQTTGateway`.
 1. Copy OpenMQTTGateway/lib to "sketchbook folder"/libraries
 1. Open the file `OpenMQTTGateway.ino`
-1. choose board ESP32 dev module
+1. choose board ESP32 dev module or the name of your board (if existing in the list)
 1. change partition scheme to minimal SPIFFS (if you don't do that you will not have enough space for your program), if your board is not caompatible with ESP32 dev module choice you can modify [parameters manualy](https://github.com/1technophile/OpenMQTTGateway/wiki/Sketch-too-big,-instructions-to-avoid-this-error-with-BLE-library-(if-not-using-minimal-SPIFFS))
 
 1.Define your MQTT server and network parameters into the `USER PARAMETERS` section of the file `User_config.h`.
