@@ -13,7 +13,10 @@ Ethernet
 
 Arduino + ethernet shields enables faster responsiveness of the gateway and a reliable connection. 
 
-The ESP platform is more flexible in term of installation (no need of an ethernet cable) but is less reliable in term of communication. It has more modules or possibilities compared to arduino
+The ESP platform is more flexible in term of installation (no need of an ethernet cable) but is less reliable in term of communication. It has more modules or possibilities compared to arduino.
+
+To have a good overview of the compatibility you can refer to [this sheet](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit#gid=1098440301).
+
 The choice between both type will depend of your knowledge of these boards and your requirements in terms of reliability.
 
 Once you have choosen your board, you can now do the **harware & software setup ** by following the links below:
