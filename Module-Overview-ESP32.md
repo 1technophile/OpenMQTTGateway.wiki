@@ -56,3 +56,11 @@ Upload the sketch `OpenMQTTGateway.ino` to your ESP32 and open the serial monito
 Launch or verify that your Mosquitto broker is up and running.
 
 If the connection to Mosquitto is ok you should see on the serial monitor of the Arduino IDE `connected` & `subscription OK`.
+
+Once the setup is done you can now go to the gateways/sensors you want to setup:
+
+>>[RF Send and Receive](../wiki/ESP32-RF-Send-and-Receive)
+
+>>[Bluetooth LE](../wiki/ESP32-BT-Module) 
+
+>>[LORA](../wiki/ESP32-LORA-Module) 
