@@ -2,7 +2,7 @@
 
 _Doc for OMG v0.9 below_
 
-[How to startT](../wiki/HowToStart)
+[How to start](../wiki/HowToStart)
 
 ## Hardware & software Setup
 
