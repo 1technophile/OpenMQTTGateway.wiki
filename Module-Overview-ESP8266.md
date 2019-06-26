@@ -97,3 +97,21 @@ If the connection to Mosquitto is ok you should see on the serial monitor of the
 On your broker you should see:
 `home/OpenMQTTGateway/LWT Online`
 `home/OpenMQTTGateway/version`
+
+Once the setup is done you can now go to the gateways/sensors you want to setup:
+
+>>[IR Send and Receive](../wiki/ESP8266-IR-Send-and-Receive)
+
+>>[RF Send and Receive](../wiki/ESP8266-RF-Send-and-Receive)
+
+>>[I2C-Bus Modules](../wiki/ESP8266-I2C-Modules)
+
+>>[Bluetooth LE Module](../wiki/ESP8266-BT-Module) 
+
+>>[DHT Modules](../wiki/ESP8266-DHT-Modules) 
+
+>>[RFM69 Gateway](../wiki/ESP8266-RFM69-Module)
+
+>>[2G Gateway (GSM/GPRS)](../wiki/GSM-GPRS---2G-gateway)
+
+>>[PIR Modules](../wiki/PIR-Modules) 
