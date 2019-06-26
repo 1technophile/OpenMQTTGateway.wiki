@@ -66,3 +66,16 @@ Launch or verify that you mosquitto broker is up and running
 
 If the connexion to mosquitto is ok you should see on the serial monitor of the arduino IDE "connected" & "subscription OK to home/commands/#"
 
+Once the setup is done you can now go to the gateways/sensors you want to setup:
+
+>>[IR Send and Receive](../wiki/Arduino-IR-Send-and-Receive)
+
+>>[RF Send and Receive](../wiki/Arduino-RF-Send-and-Receive)
+
+>>[Bluetooth LE Module](../wiki/Arduino-BT-Module) 
+
+>>[DHT Modules](../wiki/Arduino-DHT-Modules) 
+
+>>[PIR Modules](../wiki/PIR-Modules) 
+
+>>[All in One Gateway IR+RF+BT+DHT](../wiki/Arduino-AllInOne)
