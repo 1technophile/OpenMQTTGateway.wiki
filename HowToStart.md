@@ -1,4 +1,4 @@
-1. First step is to find the board suitable for your need, you have the choice between wifi and ethernet devices:
+First step is to find the board suitable for your need, you have the choice between wifi and ethernet devices:
 
 Wifi:
 * ESP8266
@@ -11,8 +11,9 @@ Ethernet
 * Arduino Mega with an ethernet shield
 * Arduino Uno with an ethernet shield
 
-Arduino + ethernet shields enables faster responsiveness of the gateway and a far reliable connection. 
-The ESP platform is more flexible in term of installation (no need of an ethernet cable) but is less reliable in term of communication.
+Arduino + ethernet shields enables faster responsiveness of the gateway and a reliable connection. 
+
+The ESP platform is more flexible in term of installation (no need of an ethernet cable) but is less reliable in term of communication. It has more modules or possibilities compared to arduino
 The choice between both type will depend of your knowledge of these boards and your requirements in terms of reliability.
 
 Once you have choosen your board, you can now do the **harware & software setup ** by following the links below:
