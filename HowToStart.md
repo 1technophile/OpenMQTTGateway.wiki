@@ -26,3 +26,5 @@ Once you have choosen your board, you can now do the **harware & software setup 
 >[Sonoff RF Bridge Gateway](../wiki/Sonoff-RFB)
 
 Once these installations steps are done you can go to the user guides & the home integration chapter of the wiki.
+
+You can also do the software configuration with the tool proposed by http://www.quickiots.com
