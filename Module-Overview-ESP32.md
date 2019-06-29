@@ -13,7 +13,8 @@ Define the pins you want to use for your gateways into each 'config_XX.h`. Examp
 1. Install Arduino IDE if you don't have
 1. Uninstall your previous arduino esp32 version (remove folders) if you have
 1. Follow [these instructions](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md) so as to install ESP32 board
-1. **Delete the BLE folder from this folder C:\Users\\(username)\AppData\Local\Arduino15\packages\esp32\hardware\esp32\1.0.2\libraries**, if you don't do this you will not be able to compile
+1. **Delete the BLE folder from this folder:** 
+**for windows users:** C:\Users\\(username)\AppData\Local\Arduino15\packages\esp32\hardware\esp32\1.0.2\libraries **for mac users** /Users/user/Library/Arduino15/packages/esp32/hardware/esp32/1.0.2/libraries, if you don't do this you will not be able to compile
 1. Download the OpenMQTTGateway code with all the files and put them on a folder named `OpenMQTTGateway`.
 1. Copy OpenMQTTGateway/lib to "sketchbook folder"/libraries
 1. Open the file `OpenMQTTGateway.ino`
