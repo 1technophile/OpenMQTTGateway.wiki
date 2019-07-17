@@ -41,5 +41,3 @@ and uncomment
 `#define ZgatewayPiLight`
 
 For your first tests comment the others Zgateway.
-
-Notice that ESP32 dev environnement is still moving and should be considered for beta usage and not production usage in my point of view.
