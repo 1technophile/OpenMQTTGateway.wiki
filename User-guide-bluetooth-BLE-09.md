@@ -56,9 +56,20 @@ to set white list
 `mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoBT/set -m '{"white-list":["012314551615","4C65A5553C79","4C65A6663C79"]}'`
 
 Note: if you want to filter (white or black list) on BLE sensors that are auto discovered, you need to wait for the discovery before applying the white or black list
-### Other
 
-If you want to change the time between readings change the value of TimeBtw_Read(ms) into [config_BT.h](../../blob/master/config_BT.h) 
+### Setting the time between scans and force a scan
+
+If you want to change the time between readings you can change the interval by MQTT, if you want the BLE scan every 66seconds:
+
+`mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoBT/set -m '{"interval":66000}'`
+
+you can also force a scan to be done by the following command:
+
+`mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoBT/set -m '{"interval":0}'`
+
+Once done the previous value of interval will be recovered.
+
+### Other
 
 To check your hm10 firmware version upload a serial sketch to the nodemcu (this will enable communication directly with the hm10) and launch the command:
 `AT+VERR?`
