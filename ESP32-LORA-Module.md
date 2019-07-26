@@ -14,5 +14,3 @@ If you want to use this gateway uncomment in [user_config](https://github.com/1t
 `#define ZgatewayLORA`
 
 For your first tests comment the others Zgateway.
-
-Notice that ESP32 dev environnement is still moving and should be considered for beta usage and not production usage in my point of view.
