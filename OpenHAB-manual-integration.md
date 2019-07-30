@@ -8,7 +8,7 @@ In paper UI
 * Configuration > Things > "Your thing" : click on + and add one channel for each thing parameter (example for a weather station, you will have one channel for the temperature, one channel for the humidity etc..)
 * For a state channel define the MQTT topic like this:
 
-For a mi flora or mi jia temperature :
+## For a mi flora or mi jia temperature :
 
 `home/+/BTtoMQTT/C47C9999D1B8`
 
@@ -44,7 +44,7 @@ For a mi flora and mi jia
 
 `Number lux_P		"Luminiosité plante[%.1f lux]"              {channel="mqtt:topic:1fb33334:lux-miflora"}`
 
-* For a switch channel, add a channel by choosing the type "On/Off switch"
+## For a switch channel, add a channel by choosing the type "On/Off switch"
 
  define the MQTT state topic like this:
 `home/+/433toMQTT`
