@@ -15,8 +15,6 @@ Hardware
 
 Software
 
-For the libraries take the version linked into [Lib folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/lib)
-
 //IMPORTANT NOTE: connect IR emitter pin to D9 , comment #define IR_USE_TIMER2 and uncomment #define IR_USE_TIMER1 on library <library>IRremote/boarddefs.h so as to free pin D3 for RF RECEIVER PIN and use D9 for IR emitter pin, should be like below:
 
 `// Arduino Duemilanove, Diecimila, LilyPad, Mini, Fio, Nano, etc
