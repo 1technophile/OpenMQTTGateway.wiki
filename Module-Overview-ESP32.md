@@ -9,21 +9,27 @@ Define the pins you want to use for your gateways into each 'config_XX.h`. Examp
 [![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_module_BT.png)](../wiki/ESP32-BT-Module)
 
 ***
+
 ### Software setup
-1. Install Arduino IDE if you don't have
-1. Uninstall your previous arduino esp32 version (remove folders) if you have
-1. Follow [these instructions](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md) so as to install ESP32 board
-1. **Delete the BLE folder from this folder:** 
-**for windows users:** C:\Users\\(username)\AppData\Local\Arduino15\packages\esp32\hardware\esp32\1.0.2\libraries **for mac users** /Users/user/Library/Arduino15/packages/esp32/hardware/esp32/1.0.2/libraries, if you don't do this you will not be able to compile
-1. Download the OpenMQTTGateway code with all the files and put them on a folder named `OpenMQTTGateway`.
-1. Copy OpenMQTTGateway/lib to "sketchbook folder"/libraries
-1. Open the file `OpenMQTTGateway.ino`
-1. choose board ESP32 dev module or the name of your board (if existing in the list)
-1. change partition scheme to minimal SPIFFS (if you don't do that you will not have enough space for your program), if your board is not caompatible with ESP32 dev module choice you can modify [parameters manualy](https://github.com/1technophile/OpenMQTTGateway/wiki/Sketch-too-big,-instructions-to-avoid-this-error-with-BLE-library-(if-not-using-minimal-SPIFFS))
+Upload the program with [platformio](https://platformio.org/install/ide?install=vscode), you can use the white arrow of the bottom blue bar.
 
-1.Define your MQTT server and network parameters into the `USER PARAMETERS` section of the file `User_config.h`.
+**The default password for wifi manager is "your_password"**
 
-```arduino
+#### With wifi manager portal upload the code to your ESP32, search for your device by wifi and connect to it,
+* Select your wifi
+* Set your wifi password
+* Set your MQTT Server IP
+* Set your MQTT Server username (not compulsory)
+* Set your MQTT Server password (not compulsory)
+
+The ESP restart and connect to your network. Note that your credentials are saved into the ESP memory, if you want to redo the configuration you have to erase the ESP memory by using:
+`platformio run --target erase`
+
+You can also use the manual setup below
+
+#### With manual setup define your MQTT server and network parameters into this section of the file `User_config.h`.
+
+```
 /*-------------DEFINE YOUR MQTT & NETWORK PARAMETERS BELOW----------------*/
 
 //MQTT Parameters definition
@@ -31,7 +37,6 @@ Define the pins you want to use for your gateways into each 'config_XX.h`. Examp
 #define mqtt_user "your_username" // not compulsory only if your broker needs authentication
 #define mqtt_password "your_password" // not compulsory only if your broker needs authentication
 // Update these with values suitable for your network.
-#ifdef ESP8266 // for nodemcu, weemos and esp8266
 #define wifi_ssid "wifi_name"
 #define wifi_password "password"
 ```
@@ -44,16 +49,20 @@ const byte gateway[] = { 192, 168, 1, 1 }; //ip adress
 const byte dns[] = { 192, 168, 1, 1 }; //ip adress
 const byte subnet[] = { 255, 255, 255, 0 }; //ip adress
 ```
+Upload the program with [platformio](https://platformio.org/install/ide?install=vscode), you can use the white arrow of the bottom blue bar.
+
+If the connection to Mosquitto is ok you should see on the serial monitor `connected` & `subscription OK`.
+
+On your broker you should see:
+`home/OpenMQTTGateway/LWT Online`
+`home/OpenMQTTGateway/version`
 
 Choose now the gateway you want to use with your ESP32 by following the guides below
 
 >>[RF Send and Receive](../wiki/ESP32-RF-Send-and-Receive)
 
+>>[IR Send and Receive](../wiki/ESP32-IR-Send-and-Receive)
+
 >>[Bluetooth LE](../wiki/ESP32-BT-Module) 
 
 >>[LORA](../wiki/ESP32-LORA-Module) 
-
-Upload the sketch `OpenMQTTGateway.ino` to your ESP32 and open the serial monitor with a speed set to `115200`.
-Launch or verify that your Mosquitto broker is up and running.
-
-If the connection to Mosquitto is ok you should see on the serial monitor of the Arduino IDE `connected` & `subscription OK`.
