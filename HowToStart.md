@@ -1,4 +1,4 @@
-First step is to find the board suitable for your need, you have the choice between wifi and ethernet devices:
+### First step is to find the board suitable for your need, you have the choice between wifi and ethernet devices:
 
 Wifi:
 * ESP8266
@@ -19,7 +19,49 @@ To have a good overview of the compatibilities per board you can refer to [this 
 
 The choice between these boards will depend on your knowledge and your requirements in terms of reliability, situation, modules wanted.
 
-Once you have choosen your board, you can now do the **harware & software setup ** by following the links below:
+### Once you have choosen your board, you can download OpenMQTTGateway from the [releases page](https://github.com/1technophile/OpenMQTTGateway/releases)
+
+At this point you have 2 choices:
+* Download a ready to upload bin file, uncompress it and upload it with esptool:
+
+`C:\Python27\Lib\site-packages>esptool.py --port COM13 write_flash --erase-all 0x00000 ESP32_OpenMQTTGateway_V092_BLE.bin`
+
+With this method you can't tweak the parameters of your setup (pins for example) but you don't need to tweak if the standard config files correspond to your needs.
+
+* Download the CODE, open the **folder** with [platformio](https://platformio.org/install/ide?install=vscode)
+Open the platformio.ini file and uncomment the default_envs line corresponding to your board like below
+
+`default_envs = esp32dev-ble`
+
+Go to the corresponding env definition
+```
+[env:esp32dev-ble]
+platform = ${com.esp32_platform}
+board = esp32dev
+board_build.partitions = min_spiffs.csv
+lib_deps =
+  ${com-esp.lib_deps}
+  ${libraries.ble}
+build_flags = 
+  ${com-esp.build_flags}
+  '-DZgatewayBT="BT"'
+  '-DGateway_Name="OpenMQTTGateway_ESP32_BLE"'
+```
+And add your upload method:
+* By serial 
+```
+upload_port = COM[8]
+upload_speed = 512000
+```
+* By Over the air upload
+```
+upload_protocol = espota
+upload_port = 192.168.1.111
+upload_flags =
+  --auth=OTAPASSWORD
+upload_speed = 512000
+```
+### You can now do the **harware & software setup ** by following the links below:
 
 >[Arduino](../wiki/Module-Overview-Arduino)
 
