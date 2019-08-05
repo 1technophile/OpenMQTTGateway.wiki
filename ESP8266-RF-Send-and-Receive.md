@@ -29,8 +29,6 @@ Ground pins of the ESP8266, the RF Emitter and RF Receiver to the ground of the 
 ![Addon_RF](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_ESP8266_Addon_RF.png)
 
 ### Software setup:
-For the libraries take the version linked into [Libfolder](https://github.com/1technophile/OpenMQTTGateway/tree/master/lib)
-
 If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
 
 `#define ZgatewayRF`
