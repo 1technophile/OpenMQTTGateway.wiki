@@ -28,12 +28,6 @@ Hardware
 * IR Gateway: a 220 ohms resistor (limit current to LED)
 * IR Gateway: an infrared receiver
 
-Software
-* Arduino IDE 1.8.1 or higher with board manager Arduino AVR boards 1.6.17 or higher
-* An MQTT broker (like mosquitto)
-
-For the libraries take the version linked into [Libraries folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/libraries)
-
 ## Hardware setup
 
 |Module Pin|Arduino RX Pin|Arduino TX Pin|
