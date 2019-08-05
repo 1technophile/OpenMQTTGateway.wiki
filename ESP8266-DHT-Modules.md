@@ -26,7 +26,6 @@ Ground pins of the ESP8266 and the DHT Module to the ground of the supply source
 ![Addon_DHT](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_ESP8266_Addon_DHT.png)
 
 ### Software setup
-For the libraries take the version linked into [Lib folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/lib)
 
 If you want to use this sensor uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
 
