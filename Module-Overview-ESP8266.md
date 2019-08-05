@@ -44,14 +44,7 @@ These combinations are suggestions made from a work of @hannesdi and @1technophi
 **ESP8266 + IR + RF + RFM69 + DHT**
 
 ### Software setup
-1. Install Arduino IDE 
-1. From Arduino IDE board manager install ESP8266 version 2.4.2 (2.5.0 beta is not working yet)
-1. Download the code with all the files and put them on a folder named `OpenMQTTGateway`
-1. Copy OpenMQTTGateway/lib to "sketchbook folder"/libraries
-1. Open the file `OpenMQTTGateway.ino`
-
-If you want to use wifi manager web portal change WifiManager_password into user_config.h by a password of your choice. If you don't want to use wifi manager portal just uncomment the line below:
-`#define ESPWifiManualSetup true ` and go to section [below](../wiki/Module-Overview-ESP8266#with-manual-setup-define-your-mqtt-server-and-network-parameters-into-this-section-of-the-file-user_configh)
+Upload the program with [platformio](https://platformio.org/install/ide?install=vscode), you can use the white arrow of the bottom blue bar.
 
 **The default password for wifi manager is "your_password"**
 
@@ -62,9 +55,10 @@ If you want to use wifi manager web portal change WifiManager_password into user
 * Set your MQTT Server username (not compulsory)
 * Set your MQTT Server password (not compulsory)
 
-The ESP restart and connect to your network. Note that your credentials are saved into the ESP memory, if you want to redo the configuration with the web portal uncomment temporary 
-`SPIFFS.format();`
-from OpenMQTTGateway.ino
+The ESP restart and connect to your network. Note that your credentials are saved into the ESP memory, if you want to redo the configuration you have to erase the ESP memory by using:
+`platformio run --target erase`
+
+You can also use the manual setup below
 
 #### With manual setup define your MQTT server and network parameters into this section of the file `User_config.h`.
 
@@ -89,10 +83,9 @@ const byte gateway[] = { 192, 168, 1, 1 }; //ip adress
 const byte dns[] = { 192, 168, 1, 1 }; //ip adress
 const byte subnet[] = { 255, 255, 255, 0 }; //ip adress
 ```
-Upload the sketch `OpenMQTTGateway.ino` to your ESP8266 and open the serial monitor with a speed set to `115200`.
-Launch or verify that your Mosquitto broker is up and running.
+Upload the program with [platformio](https://platformio.org/install/ide?install=vscode), you can use the white arrow of the bottom blue bar.
 
-If the connection to Mosquitto is ok you should see on the serial monitor of the Arduino IDE `connected` & `subscription OK`.
+If the connection to Mosquitto is ok you should see on the serial monitor `connected` & `subscription OK`.
 
 On your broker you should see:
 `home/OpenMQTTGateway/LWT Online`
