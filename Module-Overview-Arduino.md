@@ -61,7 +61,7 @@ Upload the program with [platformio](https://platformio.org/install/ide?install=
 
 Launch or verify that you mosquitto broker is up and running
 
-If the connexion to mosquitto is ok you should see on the serial monitor of the arduino IDE "connected" & "subscription OK to home/commands/#"
+If the connexion to mosquitto is ok you should see on the serial monitor "connected" & "subscription OK to home/commands/#"
 
 Once the setup is done you can now go to the gateways/sensors you want to setup:
 
