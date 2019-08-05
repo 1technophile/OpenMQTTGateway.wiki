@@ -5,8 +5,6 @@ If you want to use this sensor uncomment in [user_config](https://github.com/1te
 
 `#define ZsensorHCSR501`
 
-`#include "config_HCSR501.h"`
-
 To change the Mqtt-topic change subjectHCSR501toMQTT in [config_HCSR501.h](https://github.com/1technophile/OpenMQTTGateway/blob/master/config_HCSR501.h):
 
 `#define subjectHCSR501toMQTT   "home/HCSR501toMQTT"`
@@ -21,6 +19,3 @@ For Esp32 use D5 instead. This is configured in [config_HCSR501.h](https://githu
 Vcc pin of the Arduino/Esp and the PIR to a 5V supply source
 
 Ground pins of the Arduino/Esp and the PIR to the ground of the supply source.
-
-The files used is [config_HCSR501.h](https://github.com/1technophile/OpenMQTTGateway/blob/master/config_HCSR501.h) and ZsensorHCSR501.ino. 
-[ZsensorHCSR501.ino](https://github.com/1technophile/OpenMQTTGateway/blob/master/ZsensorHCSR501.ino)
