@@ -48,6 +48,8 @@ _Doc for OMG v0.9 below_
 
 >>[RF Send and Receive](../wiki/ESP32-RF-Send-and-Receive)
 
+>>[IR Send and Receive](../wiki/ESP32-IR-Send-and-Receive)
+
 >>[Bluetooth LE](../wiki/ESP32-BT-Module) 
 
 >>[LORA](../wiki/ESP32-LORA-Module) 
