@@ -17,5 +17,5 @@ Set the BLE gateway parameters in config_BT.h
 Define the time you want between Bluetooth beacons/Mi flora scans in ms:
 `#define TimeBtw_Read 55555 //define the time between 2 scans`
 
-You can later on set this time by an mqtt command.
+You can later on set this time by an mqtt command or fire it on command.
 
