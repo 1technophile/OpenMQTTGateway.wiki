@@ -36,25 +36,7 @@ Uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/
 
 All the others gateway/config/sensors must be commented 
 
-Set the following parameters:
-
-Your Arduino IDE must have the following parameters, be carefull the board is a "Generic ESP8285 Module" (OTA port will appear after the first load with FTDI and an IDE restart):
-
-<img src="https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_SONOFF_RFBRIDGE_Upload_Parameters.png" width="200"/>
-
-Click on upload
-
-Once uploaded switch the button to ON on the ESP.
-
-Here is the ouput you should see (I pressed and RF remote to show you the output) from the serial monitor at BAUDS 19200 and the MQTT broker with a subscribing to ` mosquitto_sub -t +/# -v`
-
-
-<img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_serial_and_broker.png" width="1000"/>
-
-Once the program is uploaded, restart your IDE and you should see the SONOFF RF BRIDGE appearing by OTA:
-
-<img src="https://github.com/1technophile/OpenMQTTGateway/raw/master/img/OpenMQTTGateway_SONOFF_RF_Bridge_OTA.png" width="500"/>
-
+Upload the program with [platformio](https://platformio.org/install/ide?install=vscode), you can use the white arrow of the bottom blue bar.
 
 If you want to add Infrared to SONOFF RF Bridge you can follow this tutorial:
 https://1technophile.blogspot.fr/2018/02/adding-infrared-emitter-to-sonoff-rf.html
