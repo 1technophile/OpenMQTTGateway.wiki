@@ -16,9 +16,6 @@ Define the pins you want to use for your gateways into each 'config_XX.h`. Examp
 
 
 ## Software setup
-1. Download the code with all the files and put them on a folder named `OpenMQTTGateway`
-1. Copy OpenMQTTGateway/lib to "sketchbook folder"/libraries
-1. Open the file `OpenMQTTGateway.ino`
 
 **IMPORTANT NOTE: On arduino UNO comment the following line **
 **`#define IR_USE_TIMER2`** line 137
@@ -60,7 +57,7 @@ The values below are optional if you want to use these parameters uncomment line
 
 `const byte subnet[] = { 255, 255, 255, 0 }; //ip adress`
 
-Upload the sketch OpenMQTTGateway.ino to your Arduino and open the serial monitor with a speed set to **115200**.
+Upload the program with [platformio](https://platformio.org/install/ide?install=vscode), you can use the white arrow of the bottom blue bar.
 
 Launch or verify that you mosquitto broker is up and running
 
