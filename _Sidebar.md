@@ -42,6 +42,8 @@ _Doc for OMG v0.9 below_
 
 >>[PIR Modules](../wiki/PIR-Modules) 
 
+>>[FASTLEDs](../wiki/FASTLED-Modules) 
+
 >ESP32
 
 >>[Common Setup & overview](../wiki/Module-Overview-ESP32)
@@ -84,6 +86,8 @@ _Doc for OMG v0.9 below_
 >>[ADC Analog sensor](../wiki/User-guide-ADC-09)
 
 >>[ON OFF Actuator](../wiki/User-guide-ONOFF-09)
+
+>>[FASTLED Actuator](../wiki/User-guide-FASTLED-09)
 
 >>[DHT](../wiki/User-guide-DHT-09)
 
