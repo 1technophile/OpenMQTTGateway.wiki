@@ -25,7 +25,6 @@ Ground pins of the ESP32, the RF Emitter and RF Receiver to the ground of the su
 ![Addon_RF](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_ESP32_Addon_RF.png)
 
 ### Software setup:
-For the libraries take the version linked into [Lib folder](https://github.com/1technophile/OpenMQTTGateway/tree/master/lib)
 
 If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
 
