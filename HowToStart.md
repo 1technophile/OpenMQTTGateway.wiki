@@ -22,13 +22,15 @@ The choice between these boards will depend on your knowledge and your requireme
 ### Once you have choosen your board, you can download OpenMQTTGateway from the [releases page](https://github.com/1technophile/OpenMQTTGateway/releases)
 
 At this point you have 2 choices:
-* Download a ready to upload bin file, uncompress it and upload it with esptool:
+* For ESP8266, download a ready to upload bin file, uncompress it and upload it by command line:
 
-`C:\Python27\Lib\site-packages>esptool.py --port COM13 write_flash --erase-all 0x00000 ESP32_OpenMQTTGateway_V092_BLE.bin`
+You need to install first Python and [esptool](https://github.com/espressif/esptool):
+
+`C:\Python27\Lib\site-packages>esptool.py --port COM13 write_flash --erase-all 0x0000 ESP8266_OpenMQTTGateway_V092_BLE.bin`
 
 With this method you can't tweak the parameters of your setup (pins for example) but you don't need to tweak if the standard config files correspond to your needs.
 
-* Download the CODE, open the **folder** with [platformio](https://platformio.org/install/ide?install=vscode)
+* For ESP8266, ESP32 and Arduino - Download the CODE, open the **folder** with [platformio](https://platformio.org/install/ide?install=vscode)
 Open the platformio.ini file and uncomment the default_envs line corresponding to your board like below
 
 `default_envs = esp32dev-ble`
