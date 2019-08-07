@@ -17,46 +17,33 @@ Define the pins you want to use for your gateways into each 'config_XX.h`. Examp
 
 ## Software setup
 
-**IMPORTANT NOTE: On arduino UNO comment the following line **
+**IMPORTANT NOTE: On arduino UNO comment the following line**
 **`#define IR_USE_TIMER2`** line 137
 **and uncomment `#define IR_USE_TIMER1 `** line 138
 **into the library <library>IRremote/boarddefs.h so as to free pin D3 for RF_RECEIVER_PIN and assign IR Led emitter to D9**
 
 Define your mqtt server and network parameters into the USER PARAMETERS section of the file **User_config.h**
-
-`/*-------------DEFINE YOUR MQTT & NETWORK PARAMETERS BELOW----------------*/`
-
-`//MQTT Parameters definition`
-
-`#define mqtt_server "**192.168.1.17**"`
-
-`#define mqtt_user "your_username" // not compulsory only if your broker needs authentication`
-
-`#define mqtt_password "your_password" // not compulsory only if your broker needs authentication`
-
-`// Update these with values suitable for your network.`
-
-`#ifdef ESP8266 // for nodemcu, weemos and esp8266`
-
-  `#define wifi_ssid "wifi_name"`
-
-  `#define wifi_password "password"`
-
-`#else // for arduino + W5100`
-
-  `const byte mac[] = {  0xDE, 0xED, 0xAB, 0xFE, 0x23, 0x21 }; //W5100 ethernet shield mac adress`
-
-`#endif`
-
-`const byte ip[] = { 192, 168, 1, 99 }; //ethernet shield ip adress`
-
+```C++
+/*-------------DEFINE YOUR MQTT & NETWORK PARAMETERS BELOW----------------*/
+//MQTT Parameters definition
+#define mqtt_server "192.168.1.17"
+#define mqtt_user "your_username" // not compulsory only if your broker needs authentication
+#define mqtt_password "your_password" // not compulsory only if your broker needs authentication
+// Update these with values suitable for your network.
+#ifdef ESP8266 // for nodemcu, weemos and esp8266
+  #define wifi_ssid "wifi_name"
+  #define wifi_password "password"
+#else // for arduino + W5100
+  const byte mac[] = {  0xDE, 0xED, 0xAB, 0xFE, 0x23, 0x21 }; //W5100 ethernet shield mac address
+#endif
+const byte ip[] = { 192, 168, 1, 99 }; //ethernet shield ip address
+```
 The values below are optional if you want to use these parameters uncomment line 172 and comment line 171 of OpenMQTTGateway.ino
-`const byte gateway[] = { 192, 168, 1, 1 }; //ip adress`
-
-`const byte dns[] = { 192, 168, 1, 1 }; //ip adress`
-
-`const byte subnet[] = { 255, 255, 255, 0 }; //ip adress`
-
+```C++
+const byte gateway[] = { 192, 168, 1, 1 }; //ip address
+const byte dns[] = { 192, 168, 1, 1 }; //ip address
+const byte subnet[] = { 255, 255, 255, 0 }; //ip address
+```
 Upload the program with [platformio](https://platformio.org/install/ide?install=vscode), you can use the white arrow of the bottom blue bar.
 
 Launch or verify that you mosquitto broker is up and running
