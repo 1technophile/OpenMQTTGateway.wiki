@@ -6,11 +6,12 @@ Level of complexity: low
 
 Subscribe to the topics with mosquitto:
 
-`    sudo mosquitto_sub -t +/# -v`
+`sudo mosquitto_sub -t +/# -v`
 
-Generate your RF signals by pressing a remote button or other and you will see :
-
-`home/OpenMQTTGateway/SRFBtoMQTT {"raw":"2B660186042E00E7E5","value":"59365","delay":"1111","val_Thigh":"390","val_Tlow":"1070"}`
+Generate your RF signals by pressing a remote button or other and you will see:
+```
+home/OpenMQTTGateway/SRFBtoMQTT {"raw":"2B660186042E00E7E5","value":"59365","delay":"1111","val_Thigh":"390","val_Tlow":"1070"}
+```
 
 The first parameter is the raw value extracted from the RF module of the Sonoff bridge. The data are in hexadecimal and correspond to the details below:
 https://www.itead.cc/wiki/images/5/5e/RF_Universal_Transeceive_Module_Serial_Protocol_v1.0.pdf
@@ -19,7 +20,7 @@ OpenMQTTGateway process the raw value to extract the other decimal values that c
 NOTE: currently the device doesn't receive correct values from Switches remote control
 
 ### Send data by MQTT to convert it on RF signal 
-    `mosquitto_pub -t "home/OpenMQTTGateway/commands/MQTTtoSRFB" -m '{"value":1315156}'`
+`mosquitto_pub -t "home/OpenMQTTGateway/commands/MQTTtoSRFB" -m '{"value":1315156}'`
 
 This command will send by RF the code 1315156 and use the default parameters:
 Repeat = 1
