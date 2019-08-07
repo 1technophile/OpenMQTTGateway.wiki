@@ -5,7 +5,7 @@ Level of complexity: Moderate
 
 Subscribe first to all the topics with mosquitto:
 
-`    sudo mosquitto_sub -t +/# -v`
+`sudo mosquitto_sub -t +/# -v`
 
 ### Receiving signals from BLE beacon devices for Presence detection
 _NOTE: HM-10 or HM-11 module needed if you are not using ESP32; configure in `user_config.h`_
@@ -14,15 +14,19 @@ The BT gateway module for OpenMQTTGateway enables the detection of BLE beacons a
 
 If beacons are detected the gateway will periodically publish messages to MQTT (beacons must not be paired, see above):
 
-`home/OpenMQTTGateway/BTtoMQTT/45E174126E00 {"id":"45:e1:74:12:6e:00","rssi":-89,"distance":21.51847,"servicedata":"fe0000000000000000000000000000000000000000"}`
-`home/OpenMQTTGateway/BTtoMQTT/C7FaaD132C00 {"id":"c7:fa:ad:13:2c:00","rssi":-68,"distance":2.799256,"servicedata":"drfgdrgdsrgesrdgdrgdregesrgtrhtyhtfyhdtyhh"}`
+```
+home/OpenMQTTGateway/BTtoMQTT/45E174126E00 {"id":"45:e1:74:12:6e:00","rssi":-89,"distance":21.51847,"servicedata":"fe0000000000000000000000000000000000000000"}
+```
+```
+home/OpenMQTTGateway/BTtoMQTT/C7FaaD132C00 {"id":"c7:fa:ad:13:2c:00","rssi":-68,"distance":2.799256,"servicedata":"drfgdrgdsrgesrdgdrgdregesrgtrhtyhtfyhdtyhh"}
+```
 
 The subtopic after `home/BTtoMQTT/` is the MAC address of the Bluetooth low energy beacon.  The rssi value is the [RSSI signal level](https://www.metageek.com/training/resources/understanding-rssi.html) from which you may deduce the relative distance to the device.
 Consider the distance as a beta featuer as currently we are not retrieving the emitting power of the beacon to make it more accurate.
 
 Note that you can find apps to simulate beacons and do some tests like [Beacon simulator](https://play.google.com/store/apps/details?id=net.alea.beaconsimulator)
 
-IOS version >=10 devices advertise without an extra app a mac address, nevertheless this address [changes randomly](../issues/71) and cannot be used for presence detection. You must install an app to advertise a fixed MAC adress.
+IOS version >=10 devices advertise without an extra app a mac address, nevertheless this address [changes randomly](https://github.com/1technophile/OpenMQTTGateway/issues/71) and cannot be used for presence detection. You must install an app to advertise a fixed MAC address.
 
 
 ### Receiving signals Mi Flora/ Mi jia device
