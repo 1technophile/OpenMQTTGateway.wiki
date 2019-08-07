@@ -62,7 +62,7 @@ You can also use the manual setup below
 
 #### With manual setup define your MQTT server and network parameters into this section of the file `User_config.h`.
 
-```
+```C++
 /*-------------DEFINE YOUR MQTT & NETWORK PARAMETERS BELOW----------------*/
 
 //MQTT Parameters definition
@@ -77,7 +77,7 @@ You can also use the manual setup below
 
 The values below are optional if you want to use these parameters uncomment line 158 of `OpenMQTTGateway.ino`.
 
-```arduino
+```C++
 const byte ip[] = { 192, 168, 1, 99 }; // ip adress
 const byte gateway[] = { 192, 168, 1, 1 }; //ip adress
 const byte dns[] = { 192, 168, 1, 1 }; //ip adress
