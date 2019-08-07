@@ -26,24 +26,18 @@ or
 * Define your items in an item file like this by refering to your mqtt things channels:
 For a mi flora and mi jia
 
-`// MI JIA`
+```
+// MI JIA
+Number humidity		"Humidité air[%.1f %%]" <water>		    {channel="mqtt:topic:dc2222e6:humidite-mijia"}
+Number temperature 	"Température[%.1f °C]"  <temperature>	    {channel="mqtt:topic:dc2222e6:temperature-mijia"}
+Number battery   	"Batterie capteur[%.1f %]"<volt>	    {channel="mqtt:topic:dc2222e6:batterie-mijia"}
 
-`Number humidity		"Humidité air[%.1f %%]" <water>		    {channel="mqtt:topic:dc2222e6:humidite-mijia"}`
-
-`Number temperature 	"Température[%.1f °C]"  <temperature>	    {channel="mqtt:topic:dc2222e6:temperature-mijia"}`
-
-`Number battery   	"Batterie capteur[%.1f %]"<volt>	    {channel="mqtt:topic:dc2222e6:batterie-mijia"}`
-
-`// MI FLORA`
-
-`Number humidity_P	"Hygrométrie plante[%.1f %%]" <water>	    {channel="mqtt:topic:1fb33334:humidite-miflora"}`
-
-`Number temperature_P 	"Température plante[%.1f °C]" <temperature> {channel="mqtt:topic:1fb33334:temperature-miflora"}`
-
-`Number fertility_P	"Fertilité plante[%.1f uS/cm]" 	            {channel="mqtt:topic:1fb33334:fertilite-miflora"}`
-
-`Number lux_P		"Luminiosité plante[%.1f lux]"              {channel="mqtt:topic:1fb33334:lux-miflora"}`
-
+// MI FLORA
+Number humidity_P	"Hygrométrie plante[%.1f %%]" <water>	    {channel="mqtt:topic:1fb33334:humidite-miflora"}
+Number temperature_P 	"Température plante[%.1f °C]" <temperature> {channel="mqtt:topic:1fb33334:temperature-miflora"}
+Number fertility_P	"Fertilité plante[%.1f uS/cm]" 	            {channel="mqtt:topic:1fb33334:fertilite-miflora"}
+Number lux_P		"Luminiosité plante[%.1f lux]"              {channel="mqtt:topic:1fb33334:lux-miflora"}
+```
 ## For a switch channel, add a channel by choosing the type "On/Off switch"
 
  define the MQTT state topic like this:
@@ -59,7 +53,6 @@ For a mi flora and mi jia
 
 * add the value corresponding to ON state and to OFF state
 1312081
-
 1312084
 
 * Click on Save
@@ -109,21 +102,18 @@ end
 # Mi flora and mi jia integration OpenHAB<2.4
 In item file add:
 ## For MI JIA
-`Number humidity_P		"Humidity MJ[%.1f %%]" 		    	<water>			(Humidity, GF_SA)		    {mqtt="<[broker:home/+/BTtoMQTT/4C65A8D03C79:state:JSONPATH($.hum)]"}`
-
-`Number temperature_P 	"Temperature MJ[%.1f °C]" 	        <temperature>	(Temperature, GF_SA)	    {mqtt="<[broker:home/+/BTtoMQTT/4C65A8D03C79:state:JSONPATH($.tem)]"}`
-
-`Number battery_P   	"Battery MJ[%.1f %]" 	            <volt>	        (energy, GF_SA)	            {mqtt="<[broker:home/+/BTtoMQTT/4C65A8D03C79:state:JSONPATH($.batt)]"}`
-
+```
+Number humidity_P		"Humidity MJ[%.1f %%]" 		    	<water>			(Humidity, GF_SA)		    {mqtt="<[broker:home/+/BTtoMQTT/4C65A8D03C79:state:JSONPATH($.hum)]"}
+Number temperature_P 	"Temperature MJ[%.1f °C]" 	        <temperature>	(Temperature, GF_SA)	    {mqtt="<[broker:home/+/BTtoMQTT/4C65A8D03C79:state:JSONPATH($.tem)]"}
+Number battery_P   	"Battery MJ[%.1f %]" 	            <volt>	        (energy, GF_SA)	            {mqtt="<[broker:home/+/BTtoMQTT/4C65A8D03C79:state:JSONPATH($.batt)]"}
+```
 ## For MI FLORA
-`Number humidity		"Hygrometry [%.1f %%]" 	<water>	            (Humidity, GF_JA)		    {mqtt="<[broker:home/+/BTtoMQTT/C47C8D65D1B8:state:JSONPATH($.moi)]"}`
-
-`Number temperature 	"Temperature [%.1f °C]" 	<temperature>	    (Temperature, GF_JA)	    {mqtt="<[broker:home/+/BTtoMQTT/C47C8D65D1B8:state:JSONPATH($.tem)]"}`
-
-`Number fertility		"Fertility[%.1f uS/cm]" 					(Fertility, GF_JA)		    {mqtt="<[broker:home/+/BTtoMQTT/C47C8D65D1B8:state:JSONPATH($.fer)]"}`
-
-`Number lux			"Luminiosity[%.1f lux]" 					(Lux, GF_JA)			    {mqtt="<[broker:home/+/BTtoMQTT/C47C8D65D1B8:state:JSONPATH($.lux)]"}`
-
+```
+Number humidity		"Hygrometry [%.1f %%]" 	<water>	            (Humidity, GF_JA)		    {mqtt="<[broker:home/+/BTtoMQTT/C47C8D65D1B8:state:JSONPATH($.moi)]"}
+Number temperature 	"Temperature [%.1f °C]" 	<temperature>	    (Temperature, GF_JA)	    {mqtt="<[broker:home/+/BTtoMQTT/C47C8D65D1B8:state:JSONPATH($.tem)]"}
+Number fertility		"Fertility[%.1f uS/cm]" 					(Fertility, GF_JA)		    {mqtt="<[broker:home/+/BTtoMQTT/C47C8D65D1B8:state:JSONPATH($.fer)]"}
+Number lux			"Luminiosity[%.1f lux]" 					(Lux, GF_JA)			    {mqtt="<[broker:home/+/BTtoMQTT/C47C8D65D1B8:state:JSONPATH($.lux)]"}
+```
 NEXT INFOS TO BE UPDATED WITH JSON FUNCTIONNALITY this works only if 
 `#define simplePublishing true`
 &
@@ -153,7 +143,8 @@ home/OpenMQTTGateway/MQTTto433 is the subject for outgoing states and home/OpenM
 This definition enable to power ON and OFF the switch from OpenHAB and also to update the state of the switch into OpenHAB if you use the remote control.
 
 For IR the principe is the same just change the subject and the values
-`Switch PlugSwitch2  "Test2"  {mqtt=">[broker: home/OpenMQTTGateway/commands/IR_SAMSUNG:command:ON:3772793023],`
-`>[broker:home/OpenMQTTGateway/commands/IR_SAMSUNG:command:OFF:3772793023]"}`
+```
+Switch PlugSwitch2  "Test2"  {mqtt=">[broker: home/OpenMQTTGateway/commands/IR_SAMSUNG:command:ON:3772793023],>[broker:home/OpenMQTTGateway/commands/IR_SAMSUNG:command:OFF:3772793023]"}
+```
 
 I removed the incoming commands  begining by "<" due to the fact that for IR it is less interesting compared to RF to have the incoming signal to update the switch test. Mainly due to the directional characteristic of infrared signals.
