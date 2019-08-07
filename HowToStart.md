@@ -36,7 +36,7 @@ Open the platformio.ini file and uncomment the default_envs line corresponding t
 `default_envs = esp32dev-ble`
 
 Go to the corresponding env definition
-```
+```INI
 [env:esp32dev-ble]
 platform = ${com.esp32_platform}
 board = esp32dev
@@ -51,12 +51,12 @@ build_flags =
 ```
 And add your upload method:
 * By serial 
-```
+```INI
 upload_port = COM[8]
 upload_speed = 512000
 ```
 * By Over the air upload
-```
+```INI
 upload_protocol = espota
 upload_port = 192.168.1.111
 upload_flags =
