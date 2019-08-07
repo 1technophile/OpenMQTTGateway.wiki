@@ -8,7 +8,7 @@ The RFM69 gateway enables to send and receive signal from/to another RFM69 modul
 
 First you need to define your modules properties in config_rfm69.h
 
-```c++
+```C++
 const char PROGMEM ENCRYPTKEY[] = "sampleEncryptKey"; // define your key here, it must be the same on all the modules communicating with the gateway
 const char PROGMEM RFM69AP_NAME[] = "RFM69-AP"; // define here the RFM69 access point name
 
@@ -35,16 +35,16 @@ If your RFM69 is correctly connected you will see on the serial monitor:
 
 Subscribe to all topics with mosquitto:
 
-`    sudo mosquitto_sub -t +/# -v`
+`sudo mosquitto_sub -t +/# -v`
 
 Generate your RF signals with an Moteino on other RFM69 based devices, you will receive :
 
 `home/OpenMQTTGateway/RFM69toMQTT 60,-98,0`
 
-In this case "60,-98,0" is the signal sent by another RFM69 + a wemos D1 with the sample sketch [rfm69send](../../rfm69send/blob/master/rfm69send.ino) loaded in it.
+In this case "60,-98,0" is the signal sent by another RFM69 + a wemos D1 with the sample sketch [rfm69send](https://github.com/1technophile/rfm69send/blob/master/rfm69send.ino) loaded in it.
 
 ### Send data by MQTT to convert it on RFM69 signal 
-    `mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoRFM69 -m datatosend`
+`mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoRFM69 -m datatosend`
 
 This command will send by RFM69 the string datatosend to the default receiver id 99
 
