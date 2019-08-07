@@ -2,7 +2,7 @@
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_module_RF.png)
 
 ### Prerequisites
-Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overview-Arduino) for a quick overview about all Modules and possible Combinations. 
+Note: Gateways can be used separately. Follow this [[Link|Module-Overview-Arduino]] for a quick overview about all Modules and possible Combinations. 
 
 Hardware
 * Arduino UNO (tested), Mega (tested), Duelmilanove Atmega328(tested)
@@ -30,10 +30,14 @@ If you want to use KAKU protocol uncomment also
 `#define ZgatewayRF2`
 
 If you want to use the [protocols](https://manual.pilight.org/protocols/433.92/index.html) supported by Pilight library comment also 
-`#define ZgatewayRF2`
-`#define ZgatewayRF`
+```C++
+#define ZgatewayRF2
+#define ZgatewayRF
+```
 and uncomment
-`#define ZgatewayPiLight`
+```C++
+#define ZgatewayPiLight
+```
 
 For your first tests comment the others Zgateway.
 
