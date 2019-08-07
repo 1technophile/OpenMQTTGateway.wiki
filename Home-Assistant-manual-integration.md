@@ -207,7 +207,7 @@ Thanks to @oakbrad
 Create individual MQTT sensors for each value, then combine into one entity using the [plant component](https://www.home-assistant.io/components/plant/).
 
 **configuration.yaml**
-```
+```yaml
 sensor: !include sensors.yaml
 plant:
   kitchen_pothos:
@@ -223,7 +223,7 @@ plant:
 ```
 
 **sensors.yaml**
-```
+```yaml
 - platform: mqtt
   name: kitchen_pothos_temperature
   unit_of_measurement: "°F"
@@ -289,7 +289,7 @@ sensor:
 ### II. Binary sensors
 #### D. Setting a binary sensor based on the step A; this is mandatory for usage with more complex automation (such as "for" clause for trigger)
 
-```
+```yaml
 sensor:
   - platform: template
     sensors:
