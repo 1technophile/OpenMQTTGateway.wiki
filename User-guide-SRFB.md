@@ -6,7 +6,7 @@ Level of complexity: low
 
 Subscribe to the base topic "home" with mosquitto:
 
-`    sudo mosquitto_sub -t home/# -v`
+`sudo mosquitto_sub -t home/# -v`
 
 Generate your RF signals by pressing a remote button or other and you will see :
 
@@ -36,7 +36,7 @@ The home/SRFBtoMQTT, Tsyn, Thigh and Tlow values enables you to know the advance
 NOTE: currently the device doesn't receive correct values from Switches remote control
 
 ### Send data by MQTT to convert it on RF signal 
-    `mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoSRFB -m 1315156`
+`mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoSRFB -m 1315156`
 
 This command will send by RF the code 1315156 and use the default parameters:
 Repeat = 1
