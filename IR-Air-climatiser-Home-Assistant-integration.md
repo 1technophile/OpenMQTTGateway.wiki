@@ -4,7 +4,7 @@
 The buttons on my remote are On/Off; Sleep; Fan; Swing; Mode; Temp. As a result, there are 153 different signals sent by the remote.
 
 2.  Create a script with the payload for each button press (153 scripts :) ). The name of the script is important as it includes the button pressed. 
-```
+```yaml
 livinghvacoff:
   alias: off
   sequence:
@@ -21,7 +21,7 @@ livinghvaconnoautofalsecool16:
         payload: "3052,1702,528,..."
 ```
 3. Set component MQTT HVAC; the topics where the component posts the commands are being used in step 4 to be concatenated and matched against scripts names:
-```
+```yaml
 - platform: mqtt
   name: HVAC Living
   modes:
@@ -54,7 +54,7 @@ livinghvaconnoautofalsecool16:
 
 4. Sensors; the first 6 sensors are intermediary and are based on the topics sent by the HVAC component for each of the remote buttons; the next 6 are used for dealing with the error messages after a reboot (5% core code, 95% error handling :) ).
 
-```
+```yaml
 - platform: mqtt  
   state_topic: "hvac/living/power/set"
   name: 'HVACi living power'  
@@ -137,7 +137,7 @@ livinghvaconnoautofalsecool16:
 
 5. Automations; each command sent by the HVAC component modifies the sensors values and executes the script with the name resulted from the concatenation of the sensors names.
 
-```
+```yaml
 - alias: 'HVAC living operation'
   initial_state: 'on'
   trigger:
