@@ -31,9 +31,9 @@ Before connecting the Power Pins check the voltage that your sensor can accept (
 ### Software setup
 
 Uncomment the sensor you want to use among the supported I2C sensors:
-
+```
 //#define ZsensorBH1750  "BH1750"   //ESP8266, Arduino, ESP32
 //#define ZsensorTSL2561 "TSL2561"  //ESP8266, Arduino, ESP32
 //#define ZsensorBME280  "BME280"   //ESP8266, Arduino, ESP32
-
+```
 in user_config.h
