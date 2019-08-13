@@ -17,7 +17,7 @@ Hardware
 
 Software
 
-If you want to use this sensor uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
+If you want to use this sensor uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/main/User_config.h) 
 
 `#define ZsensorDHT`
 

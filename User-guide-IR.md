@@ -70,7 +70,7 @@ The code after the -m represent the value you want to send.
 
 If you don’t want to use special parameters for IR just publish your data into “home/commands/MQTTtoIR”
 
-NOTE: on arduino most of the protocols are not enable per default due to memory constraints, to enable them go to [user_config.h](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) and uncomment the #define corresponding the protocols you want:
+NOTE: on arduino most of the protocols are not enable per default due to memory constraints, to enable them go to [user_config.h](https://github.com/1technophile/OpenMQTTGateway/blob/master/main/User_config.h) and uncomment the #define corresponding the protocols you want:
 
 `  //#define IR_COOLIX`
 

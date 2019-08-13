@@ -23,7 +23,7 @@ The IR setup can work with bc547 and a 4x3 LED-Matrix.
 
 #### Software
 
-If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
+If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/main/User_config.h) 
 
 `#define ZgatewayIR`
 

@@ -1,7 +1,7 @@
 ## Hardware
 A HC-SR501 or a HC-SR505 can be used for motion detection. 
 
-If you want to use this sensor uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
+If you want to use this sensor uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/main/User_config.h) 
 
 `#define ZsensorHCSR501`
 

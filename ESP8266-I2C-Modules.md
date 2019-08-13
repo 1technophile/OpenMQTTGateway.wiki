@@ -29,7 +29,7 @@ Before connecting the Power Pins check the voltage that your sensor can accept (
 ![Addon_I2C-Bus](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/OpenMQTTgateway_ESP8266_Addon_I2C.png)
 
 ### Software setup
-If you want to use theses sensors uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
+If you want to use theses sensors uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/main/User_config.h) 
 
 `#define ZsensorBH1750`
 

@@ -24,7 +24,7 @@ Ground pins of the ESP8266 and the HM10 Module to the ground of the supply sourc
 
 ### Software setup:
 
-If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
+If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/main/User_config.h) 
 
 `#define ZgatewayBT`
 

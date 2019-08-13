@@ -29,7 +29,7 @@ So as to start your A6/7 module press the red button for 4 seconds, or link the 
 
 ### Software setup:
 
-If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
+If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/main/User_config.h) 
 
 `#define Zgateway2G`
 

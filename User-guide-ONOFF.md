@@ -1,7 +1,7 @@
 This module enables to actuate things by giving to a PIN a HIGH or LOW value corresponding to an MQTT topic.
 Example usage: Connect a transistor to power a relay, connect a led...
 
-If you want to use this actuator uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
+If you want to use this actuator uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/main/User_config.h) 
 
 `#define ZactuatorONOFF`
 

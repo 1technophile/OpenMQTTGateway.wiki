@@ -26,7 +26,7 @@ Ground pins of the ESP32, the RF Emitter and RF Receiver to the ground of the su
 
 ### Software setup:
 
-If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
+If you want to use this gateway uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/main/User_config.h) 
 
 `#define ZgatewayRF`
 

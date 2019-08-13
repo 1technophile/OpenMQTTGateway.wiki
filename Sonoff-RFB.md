@@ -30,7 +30,7 @@ If you have the new model take a look [here](https://user-images.githubuserconte
 
 ### Software setup:
 
-Uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/User_config.h) 
+Uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/main/User_config.h) 
 
 `#define ZgatewaySRFB`
 
