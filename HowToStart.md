@@ -26,7 +26,7 @@ With these methods you can't tweak the parameters of your setup (pins for exampl
 * For ESP8266, ESP32 and Arduino - Download the CODE, open the **folder** with [platformio](https://platformio.org/install/ide?install=vscode)
 Open the platformio.ini file and uncomment the default_envs line corresponding to your board like below.
 With this method you will be able to change all the configuration parameters.
-So as to configurate your platformio.ini file go here.
+So as to configurate your platformio.ini file go [here](Platformio-ini-configuration).
 
 
 ### Connect to your network and broker
