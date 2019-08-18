@@ -12,6 +12,21 @@ You can deactivate Json or simple mode following theses instructions:
 #define simpleReceiving true //comment if you don't want to use old way reception analysis
 #define jsonReceiving true //comment if you don't want to use Json  reception analysis
 ```
+
+If you are using platformio you can also comment the definitions above and define your parameters into platformio.ini file by setting the following `build_flags`:
+```C++
+  '-DjsonPublishing=true'
+  '-DjsonReceiving=true'
+  '-DsimpleReceiving=true'
+  '-DsimplePublishing=true'
+```
+
+Note that depending on the environment the default platformio.ini has common option defined see sections:
+```
+[com-arduino]
+[com-esp]
+```
+
 If you want to use HASS MQTT discovery you need to have 
 `#define jsonPublishing true`
 &
