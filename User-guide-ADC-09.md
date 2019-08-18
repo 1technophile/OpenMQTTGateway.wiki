@@ -6,7 +6,7 @@ If you want to use this sensor uncomment in [user_config](https://github.com/1te
 
 `#define ZsensorADC`
 
-Or add it into your `platformio.ini`  section `build_flags` of your environment:
+Or if you use platformio add it into your `platformio.ini`  section `build_flags` of your environment:
 
 ```  '-DZsensorADC="ADC"'```
 
