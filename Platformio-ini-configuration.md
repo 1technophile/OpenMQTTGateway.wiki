@@ -1,4 +1,6 @@
 
+Ucomment the environment corresponding to our board by removing the ";" in front of it
+
 `default_envs = esp32dev-ble`
 
 Go to the corresponding env definition
