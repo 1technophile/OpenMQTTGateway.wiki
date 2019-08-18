@@ -13,4 +13,5 @@ And set the parameters used by arduino IDE, we are able to upload to ESP32 a bin
 * Connect your ESP32 board and select the COM port 
 * Click on start
 The upload details appears in the rear shell windows, you can see also the progress bar changing
-* Once done the flash tool display "FINISH"
+* Once done the flash tool display "FINISH" like below
+![](https://community.openmqttgateway.com/uploads/default/original/1X/4bed672d67da9c26d6db9fc802c82a4ad7e59a71.png)
