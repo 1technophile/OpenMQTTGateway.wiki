@@ -38,6 +38,8 @@ const byte dns[] = { 192, 168, 1, 1 }; //ip adress
 const byte subnet[] = { 255, 255, 255, 0 }; //ip adress
 ```
 
+Upload the program with [platformio](https://platformio.org/install/ide?install=vscode), you can use the white arrow of the bottom blue bar.
+
 If the connection to Mosquitto is ok you should see on the serial monitor `connected` & `subscription OK`.
 
 On your broker you should see:
