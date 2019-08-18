@@ -58,7 +58,7 @@ upload_flags =
   --auth=OTAPASSWORD
 upload_speed = 512000
 ```
-### You can now do the **harware & software setup ** by following the links below:
+### You are now ready to do the **harware & software setup ** by following the links below:
 
 >[Arduino](../wiki/Module-Overview-Arduino)
 
