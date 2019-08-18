@@ -4,10 +4,14 @@ Example usage: Connect an IR-transistor between 3V3 and A0, then a resistor (470
 
 If you want to use this sensor uncomment in [user_config](https://github.com/1technophile/OpenMQTTGateway/blob/master/main/User_config.h) 
 
-`#define ZsensorADC`
+```C++
+#define ZsensorADC
+```
 
 Or if you use platformio add it into your `platformio.ini`  section `build_flags` of your environment:
 
-```  '-DZsensorADC="ADC"'```
+```INI
+  '-DZsensorADC="ADC"'
+```
 
 The value is between 0 and 1024 and is tranmitted via Mqtt when it changes. 
