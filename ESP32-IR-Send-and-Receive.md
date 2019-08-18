@@ -2,7 +2,7 @@
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_module_IR.png)
 
 ### Prerequisites
-Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overview-ESP32 for a quick overview about all Modules and possible Combinations. 
+Note: Gateways can be used separately. Follow this [Link](../wiki/Module-Overview-ESP32) for a quick overview about all Modules and possible Combinations. 
 
 #### Hardware
 * ESP32 dev board
