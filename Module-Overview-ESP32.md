@@ -1,5 +1,4 @@
 ## Quick Overview: ESP32 Modules
-WARNING: ESP32 Arduino ENV is currently in development, I will not consider using ESP32 for a production use.
 
 The complete pinout can be found on this [google sheet](https://docs.google.com/spreadsheets/d/1_5fQjAixzRtepkykmL-3uN3G5bLfQ0zMajM9OBZ1bx0/edit#gid=1617051124)
 
