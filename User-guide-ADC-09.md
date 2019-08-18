@@ -6,10 +6,8 @@ If you want to use this sensor uncomment in [user_config](https://github.com/1te
 
 `#define ZsensorADC`
 
-`#include "config_ADC.h"`
-  
-To change the Mqtt-topic change home/ADCtoMQTT in [config_ADC.h](https://github.com/1technophile/OpenMQTTGateway/blob/master/config_ADC.h):
+Or add it into your `platformio.ini`  section `build_flags` of your environment:
 
-`#define ADC   "home/ADCtoMQTT"`
+```  '-DZsensorADC="ADC"'```
 
 The value is between 0 and 1024 and is tranmitted via Mqtt when it changes. 
