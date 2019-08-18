@@ -11,7 +11,7 @@ You can either use the parameters set directly on config files or the wifimanage
 The ESP restart and connect to your network. Note that your credentials are saved into the ESP memory, if you want to redo the configuration you have to erase the ESP memory by using:
 `platformio run --target erase`
 
-**The default password for wifi manager is "your_password"**
+_The default password for wifi manager is "your_password"_
 
 You can also use the manual setup below
 
