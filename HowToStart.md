@@ -57,6 +57,10 @@ upload_flags =
   --auth=OTAPASSWORD
 upload_speed = 512000
 ```
+
+### Connect to your network and broker
+So as to connect the board to your network you can follow [this guide](Wifi-and-mqtt-connection)
+
 ### You are now ready to do the **harware & software setup ** by following the links below:
 
 >[Arduino](../wiki/Module-Overview-Arduino)
