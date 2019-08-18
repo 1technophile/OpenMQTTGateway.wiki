@@ -1,5 +1,5 @@
 
-You can either use the parameters set directly on config files or the a wifimanager web portal to connect OMG to your wifi and borker.
+You can either use the parameters set directly on config files or the wifimanager web portal to connect OMG to your wifi and broker:
 
 #### With wifi manager portal upload the code to your ESP32, search for your device by wifi and connect to it,
 * Select your wifi
