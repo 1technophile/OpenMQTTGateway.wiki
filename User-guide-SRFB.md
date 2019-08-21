@@ -59,7 +59,7 @@ Example:
 `mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoSRFB/Tlow_315/Thigh_845/Tsyn_9123 -m 33151562`
 will make RF Bridge send a signal with the use of listed parameters 315, 845, 9123...
 
-sudo mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoSRFB/Raw -m 267A013603B6140551
+`sudo mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoSRFB/Raw -m 267A013603B6140551`
 will make RF Bridge send a signal with the use of advanced parameters defined in the raw string
 
 `mosquitto_pub -t home/OpenMQTTGateway/commands/MQTTtoSRFB -m 33151562`
