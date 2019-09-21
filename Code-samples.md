@@ -3,6 +3,13 @@
 **LG TV 37LH3000** (use IR_NEC)
 * volume down  551534655
 * volume up    551502015
+* up 551486205
+* down 551518845
+* right 551510175
+* left 551542815 
+* ok 551494365 
+* setting 551535165 
+* home 551501505
 * power on/off 551489775
 
 **Samsung TV UA46D7000LMXXY** (use IR_SAMSUNG) thanks from craigcarps from HA forum
