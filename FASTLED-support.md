@@ -1,4 +1,4 @@
-#The FASTLED modul support with version v0.9.2 two different operation modes
+# The FASTLED modul support with version v0.9.2 two different operation modes
 1. control one specifiic RGB LED
 * Set color
 * Set blink
