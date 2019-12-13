@@ -350,3 +350,33 @@ customize:
     "automation.bt*":
       hidden: true
 ```
+
+# For MiFlora BLE
+Thanks to @oakbrad
+
+Create individual MQTT sensors for each value, then combine into one entity using the [plant component](https://www.home-assistant.io/components/plant/).
+
+# For Mijia Thermometer BLE
+Thanks to @jrockstad
+
+**sensors.yaml**
+```yaml
+- platform: mqtt
+  state_topic: 'home/OpenMQTTGateway/BTtoMQTT/AAAAAAAAAAAA' # MQTT topic, check MQTT messages; replace AA... with id (BLE MAC) of your device
+  name: "mijia_thermometer_temp"
+  unit_of_measurement: '°C'
+  value_template: '{{ value_json.tem }}'
+  expire_after: 21600 # 6 hours
+- platform: mqtt
+  state_topic: 'home/OpenMQTTGateway/BTtoMQTT/AAAAAAAAAAAA' # Same as above
+  name: "mijia_thermometer_humi"
+  unit_of_measurement: '%'
+  value_template: '{{ value_json.hum }}'
+  expire_after: 21600 # 6 hours
+- platform: mqtt
+  state_topic: 'home/OpenMQTTGateway/BTtoMQTT/AAAAAAAAAAAA' # Same as above
+  name: "mijia_thermometer_batt"
+  unit_of_measurement: '%'
+  value_template: '{{ value_json.batt }}'
+  expire_after: 21600 # 6 hours
+```
