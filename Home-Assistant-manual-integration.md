@@ -363,13 +363,13 @@ Thanks to @jrockstad
   value_template: '{{ value_json.tem }}'
   expire_after: 21600 # 6 hours
 - platform: mqtt
-  state_topic: 'home/OpenMQTTGateway/BTtoMQTT/AAAAAAAAAAAA' # Same as above
+  state_topic: 'home/OpenMQTTGateway/BTtoMQTT/AAAAAAAAAAAA'
   name: "mijia_thermometer_humi"
   unit_of_measurement: '%'
   value_template: '{{ value_json.hum }}'
   expire_after: 21600 # 6 hours
 - platform: mqtt
-  state_topic: 'home/OpenMQTTGateway/BTtoMQTT/AAAAAAAAAAAA' # Same as above
+  state_topic: 'home/OpenMQTTGateway/BTtoMQTT/AAAAAAAAAAAA'
   name: "mijia_thermometer_batt"
   unit_of_measurement: '%'
   value_template: '{{ value_json.batt }}'
