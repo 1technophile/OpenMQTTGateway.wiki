@@ -358,19 +358,19 @@ Thanks to @jrockstad
 ```yaml
 - platform: mqtt
   state_topic: 'home/OpenMQTTGateway/BTtoMQTT/AAAAAAAAAAAA' # MQTT topic, check MQTT messages; replace AA... with id (BLE MAC) of your device
-  name: "mijia_thermometer_temp"
+  name: "mijia_thermometer_temperature"
   unit_of_measurement: '°C'
   value_template: '{{ value_json.tem }}'
   expire_after: 21600 # 6 hours
 - platform: mqtt
   state_topic: 'home/OpenMQTTGateway/BTtoMQTT/AAAAAAAAAAAA'
-  name: "mijia_thermometer_humi"
+  name: "mijia_thermometer_humidity"
   unit_of_measurement: '%'
   value_template: '{{ value_json.hum }}'
   expire_after: 21600 # 6 hours
 - platform: mqtt
   state_topic: 'home/OpenMQTTGateway/BTtoMQTT/AAAAAAAAAAAA'
-  name: "mijia_thermometer_batt"
+  name: "mijia_thermometer_battery"
   unit_of_measurement: '%'
   value_template: '{{ value_json.batt }}'
   expire_after: 21600 # 6 hours
