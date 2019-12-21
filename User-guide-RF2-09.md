@@ -1,3 +1,5 @@
+[_Doc for OMG >= v0.9.3 is now here_](http://docs.openmqttgateway.com)
+
 Level of complexity: middle
 
 RF2 gateway enables to send command to RF devices with the KAKU protocol. DIO chacon devices are an example.
