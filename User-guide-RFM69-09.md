@@ -1,3 +1,5 @@
+[_Doc for OMG >= v0.9.3 is now here_](http://docs.openmqttgateway.com)
+
 
 ## RFM69 gateway
 # Not yet updated with JSON functionnality
