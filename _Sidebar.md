@@ -2,6 +2,9 @@
 
 _Doc for OMG v0.9 below_
 
+Docs are now available below:
+[docs.openmqttgateway.com](http://docs.openmqttgateway.com)
+
 # [How to start](../wiki/HowToStart)
 
 ## Hardware & software Setup
