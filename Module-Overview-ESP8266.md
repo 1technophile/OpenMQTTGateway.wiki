@@ -1,3 +1,5 @@
+[_Doc for OMG >= v0.9.3 is now here_](http://docs.openmqttgateway.com)
+
 ## Quick Overview: ESP8266 Modules
 ### Usable Modules with ESP8266
 
