@@ -1,3 +1,5 @@
+[_Doc for OMG >= v0.9.3 is now here_](http://docs.openmqttgateway.com)
+
 This module enables to actuate things by giving to a PIN a HIGH or LOW value corresponding to an MQTT topic.
 Example usage: Connect a transistor to power a relay, connect a led...
 
