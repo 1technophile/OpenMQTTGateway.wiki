@@ -1,3 +1,5 @@
+[_Doc for OMG >= v0.9.3 is now here_](http://docs.openmqttgateway.com)
+
 ## ESP8266 - GSM/GPRS SMS Send and Receive 
 
 ### Prerequisites
