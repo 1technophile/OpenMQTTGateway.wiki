@@ -1,3 +1,5 @@
+[_Doc for OMG >= v0.9.3 is now here_](http://docs.openmqttgateway.com)
+
 ## Hardware
 A HC-SR501 or a HC-SR505 can be used for motion detection. 
 
