@@ -1,9 +1,9 @@
 [_Doc for OMG v0.8_](../wiki/SideBar-v0.8)
 
-_Doc for OMG v0.9 below_
-
-Docs are now available below:
+Docs >0.9.2 are now available below:
 [docs.openmqttgateway.com](http://docs.openmqttgateway.com)
+
+_Doc for OMG v0.9.1 & 2 below_
 
 # [How to start](../wiki/HowToStart)
 
