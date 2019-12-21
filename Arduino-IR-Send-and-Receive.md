@@ -1,3 +1,5 @@
+[_Doc for OMG >= v0.9.3 is now here_](http://docs.openmqttgateway.com)
+
 ## Arduino + W5100 - IR Send and Receive
 ![](https://github.com/1technophile/OpenMQTTGateway/blob/master/img/Wiki_module_IR.png)
 
