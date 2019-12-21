@@ -1,3 +1,5 @@
+[_Doc for OMG >= v0.9.3 is now here_](http://docs.openmqttgateway.com)
+
 ## Quick Overview: Arduino Modules
 ### Possible Module Combinations with Arduino
 These combinations are suggestions made from a work of @hannesdi and @1technophile you can of course change the pinout and combination according to your needs.
