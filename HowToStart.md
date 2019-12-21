@@ -1,3 +1,5 @@
+[_Doc for OMG >= v0.9.3 is now here_](http://docs.openmqttgateway.com)
+
 ### First step is to find the board suitable for your need, you have the choice between wifi and ethernet devices:
 
 Wifi:
