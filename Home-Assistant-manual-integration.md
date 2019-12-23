@@ -360,18 +360,18 @@ Thanks to @jrockstad
   state_topic: 'home/OpenMQTTGateway/BTtoMQTT/AAAAAAAAAAAA' # MQTT topic, check MQTT messages; replace AA... with id (BLE MAC) of your device
   name: "mijia_thermometer_temperature"
   unit_of_measurement: '°C'
-  value_template: '{{ value_json.tem }}'
+  value_template: '{{ value_json.tem | is_defined }}'
   expire_after: 21600 # 6 hours
 - platform: mqtt
   state_topic: 'home/OpenMQTTGateway/BTtoMQTT/AAAAAAAAAAAA'
   name: "mijia_thermometer_humidity"
   unit_of_measurement: '%'
-  value_template: '{{ value_json.hum }}'
+  value_template: '{{ value_json.hum | is_defined }}'
   expire_after: 21600 # 6 hours
 - platform: mqtt
   state_topic: 'home/OpenMQTTGateway/BTtoMQTT/AAAAAAAAAAAA'
   name: "mijia_thermometer_battery"
   unit_of_measurement: '%'
-  value_template: '{{ value_json.batt }}'
+  value_template: '{{ value_json.batt | is_defined }}'
   expire_after: 21600 # 6 hours
 ```
