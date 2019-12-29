@@ -1,3 +1,5 @@
+[_Doc for OMG >= v0.9.3 is now here_](http://docs.openmqttgateway.com)
+
 # MQTT 2 manual setup >=Openhab2.4
 You should have a mqtt broker installed (either mosquitto or the OpenHAB2 embedded one)
 
