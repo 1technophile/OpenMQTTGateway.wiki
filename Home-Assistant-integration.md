@@ -1,3 +1,5 @@
+[_Doc for OMG >= v0.9.3 is now here_](http://docs.openmqttgateway.com)
+
 Declare a switch into your configuration.yaml file following these examples (be careful about spaces that are not rendered correctly into the wiki).
 
 Here is the link to the [Home Assistant thread](https://community.home-assistant.io/t/433mhz-infrared-ir-to-and-from-mqtt-on-esp8266/6779).
