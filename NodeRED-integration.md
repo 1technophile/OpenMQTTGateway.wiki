@@ -1,3 +1,5 @@
+[_Doc for OMG >= v0.9.3 is now here_](http://docs.openmqttgateway.com)
+
 Here is a simple set of flows for integrating OpenMQTTGateway with NodeRED via an ESP8266 module.
 
 In this example I have used a Wemos D1 Mini with some cheap RF modules.
