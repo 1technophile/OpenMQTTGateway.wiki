@@ -1,3 +1,5 @@
+[_Doc for OMG >= v0.9.3 is now here_](http://docs.openmqttgateway.com)
+
 The gateway is sending an acknowledgement by mqtt after a value has been sent to RF or IR.
 To RF the gateway return the value sent to the subject defined in user_config.h
 
