@@ -1,3 +1,5 @@
+[_Doc for OMG >= v0.9.3 is now here_](http://docs.openmqttgateway.com)
+
 ### Compilation error
 **You should not have a compilation error if you use the versions of the libraries present into the lib folder**, 
 
