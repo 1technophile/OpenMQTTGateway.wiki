@@ -1,3 +1,5 @@
+[_Doc for OMG >= v0.9.3 is now here_](http://docs.openmqttgateway.com)
+
 The state of the gateway is published to a will topic
 ```C++
 #define will_Topic "home/OpenMQTTGateway/LWT"
