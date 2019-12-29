@@ -1,1 +1,1 @@
-# TO BE TESTED with OpenHAB 2.4 and the new MQTT binding
+[_Doc for OMG >= v0.9.3 is now here_](http://docs.openmqttgateway.com)
