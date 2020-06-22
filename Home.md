@@ -1,7 +1,6 @@
 # **OpenMQTTGateway**
-
-The wiki is now replaced by a doc website:
-https://docs.openmqttgateway.com/
+**The wiki is now replaced by a doc website:
+https://docs.openmqttgateway.com/**
 
 
 You can nevertheless find the old wiki pages below:
