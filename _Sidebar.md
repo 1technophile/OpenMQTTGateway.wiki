@@ -1,8 +1,11 @@
-[_Doc for OMG v0.8_](../wiki/SideBar-v0.8)
+The wiki is now replaced by a doc website:
+https://docs.openmqttgateway.com
 
-[_Doc for OMG >= v0.9.3_](http://docs.openmqttgateway.com)
 
-_Doc for OMG v0.9.1 & 2 below_
+
+
+
+
 
 # [How to start](../wiki/HowToStart)
 
